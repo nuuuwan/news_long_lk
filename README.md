@@ -2,10 +2,12 @@
 
 *Long-Form Articles & Opinions*
 
-Last Updated **2026-11-30 06:24:36**
+Last Updated **2026-11-30 18:12:08**
 
 ## 2026-11-30
 
+* [Turning Government Setbacks into a Comeback](data/articles/turning-government-setba.969dd22e/README.md) `dailymirror.lk`
+* [Sri Lanka between IMF Discipline and the Struggle for Alternatives](data/articles/sri-lanka-between-imf-di.7c09d569/README.md) `dailymirror.lk`
 * [What Budget 2027 means for Sri Lanka’s international trade](data/articles/what-budget-2027-means-f.63dafc10/README.md) `ft.lk`
 * [Income Tax 25/26 Return filing: Grace period extension move pragmatic](data/articles/income-tax-25-26-return.ec2dc684/README.md) `ft.lk`
 * [Advocata Institute urges single Gross Revenue Tax for gaming industry](data/articles/advocata-institute-urges.c7504893/README.md) `ft.lk`
