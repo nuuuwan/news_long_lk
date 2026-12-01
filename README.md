@@ -2,10 +2,15 @@
 
 *Long-Form Articles & Opinions*
 
-Last Updated **2026-12-01 06:38:43**
+Last Updated **2026-12-01 18:21:28**
 
 ## 2026-12-01
 
+* [Change of Governments no impact on Indo-Lanka bilateral ties now- outgoing Indian envoy -Santosh Jha](data/articles/change-of-governments-no.fa55454a/README.md) `dailymirror.lk`
+* [World Bank warning: Sri Lanka will reach “aged status” in 2030](data/articles/world-bank-warning-sri-l.6fe603d2/README.md) `dailymirror.lk`
+* [Filling Income Tax Returns Online](data/articles/filling-income-tax-retur.07947d15/README.md) `dailymirror.lk`
+* [Commemorations should not further divide the people](data/articles/commemorations-should-no.fbf9ee63/README.md) `dailymirror.lk`
+* [Interview with  Buddhika Pathirana: ‘I am actively engaged in politics’](data/articles/interview-with-buddhika.f7fa677e/README.md) `dailymirror.lk`
 * [Can Sri Lanka grow other crops on paddy land without risking rice supply?](data/articles/can-sri-lanka-grow-other.393d3b8c/README.md) `ft.lk`
 * [Sri Lanka’s two-thirds majority: Iron discipline or one-party rule?](data/articles/sri-lanka-s-two-thirds-m.37728686/README.md) `ft.lk`
 * [Fragile illusion: ‘Stabilisation’ alone won’t save Sri Lanka in 2027](data/articles/fragile-illusion-stabili.4b78e34d/README.md) `ft.lk`
@@ -245,6 +250,7 @@ Last Updated **2026-12-01 06:38:43**
 * [Why should people have to adapt to technology?](data/articles/why-should-people-have-t.469ea6c8/README.md) `ft.lk`
 * [2027 Budget should strengthen external sector capacity](data/articles/2027-budget-should-stren.70e1cee5/README.md) `ft.lk`
 * [The capital order and the political economy of PSTA and POCA](data/articles/the-capital-order-and-th.0953b647/README.md) `ft.lk`
+* [The startup Tau Robotics is sending humanoid robots to clean San Francisco homes. They still need lots of human guidance, but they’re learning.](data/articles/the-startup-tau-robotics.9552db00/README.md) `technologyreview.com`
 * [Trump’s midterm rout: A lesson in the limits of a superpower](data/articles/trump-s-midterm-rout-a-l.401da83e/README.md) `dailymirror.lk`
 * [Midterms deliver  wake-up call to America’s two major parties](data/articles/midterms-deliver-wake-up.6c1636ab/README.md) `dailymirror.lk`
 * [TIN numbers : What ails the government?](data/articles/tin-numbers-what-ails-th.7f8c30b8/README.md) `dailymirror.lk`
