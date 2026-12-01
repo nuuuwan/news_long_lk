@@ -2,7 +2,15 @@
 
 *Long-Form Articles & Opinions*
 
-Last Updated **2026-11-30 18:12:08**
+Last Updated **2026-12-01 06:38:43**
+
+## 2026-12-01
+
+* [Can Sri Lanka grow other crops on paddy land without risking rice supply?](data/articles/can-sri-lanka-grow-other.393d3b8c/README.md) `ft.lk`
+* [Sri Lanka’s two-thirds majority: Iron discipline or one-party rule?](data/articles/sri-lanka-s-two-thirds-m.37728686/README.md) `ft.lk`
+* [Fragile illusion: ‘Stabilisation’ alone won’t save Sri Lanka in 2027](data/articles/fragile-illusion-stabili.4b78e34d/README.md) `ft.lk`
+* [Golden Jubilee for Jaffna  University Economics Department: Retrospect and prospects](data/articles/golden-jubilee-for-jaffn.fc7e0d15/README.md) `ft.lk`
+* [Everybody saw the signs: Psychology of undetected employee fraud](data/articles/everybody-saw-the-signs.24fc5338/README.md) `ft.lk`
 
 ## 2026-11-30
 
