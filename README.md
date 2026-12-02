@@ -2,7 +2,7 @@
 
 *Long-Form Articles & Opinions*
 
-Last Updated **2026-12-01 18:21:28**
+Last Updated **2026-12-02 06:34:38**
 
 ## 2026-12-01
 
