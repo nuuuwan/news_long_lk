@@ -2,7 +2,15 @@
 
 *Long-Form Articles & Opinions*
 
-Last Updated **2026-12-02 06:34:38**
+Last Updated **2026-12-02 18:21:22**
+
+## 2026-12-02
+
+* [Reconstructing the notion of innovation in Sri Lanka: When indigenous technological development becomes necessity](data/articles/reconstructing-the-notio.106510dd/README.md) `ft.lk`
+* [Shenzhen outlook guides Asia-Pacific progress, China’s commitment underpins global prosperity](data/articles/shenzhen-outlook-guides.ebc0c818/README.md) `ft.lk`
+* [Shenzhen and the promise of an inclusive multipolar world](data/articles/shenzhen-and-the-promise.eec08814/README.md) `ft.lk`
+* [Tax compliance through simplification, not intimidation](data/articles/tax-compliance-through-s.3ae8d903/README.md) `ft.lk`
+* [Inflation, growth and  Central Bank independence](data/articles/inflation-growth-and-cen.dc982370/README.md) `ft.lk`
 
 ## 2026-12-01
 
@@ -455,6 +463,7 @@ Last Updated **2026-12-02 06:34:38**
 * [Key income tax deadlines before December ends](data/articles/key-income-tax-deadlines.6740c1ea/README.md) `ft.lk`
 * [Sri Lanka’s essential oil industry: Opportunities, challenges, and future directions in the global fragrance and flavour value chain](data/articles/sri-lanka-s-essential-oi.70dbdc67/README.md) `ft.lk`
 * [From Factory Data to Trusted Action: Putting Agentic AI to Work in Manufacturing](data/articles/from-factory-data-to-tru.8728172f/README.md) `hbr.org`
+* [Biotechnology and health](data/articles/biotechnology-and-health.c9d6e588/README.md) `technologyreview.com`
 * [Another IMF Programme: What Is Missing in Sri Lanka’s Growth Story?](data/articles/another-imf-programme-wh.74a8ab85/README.md) `dailymirror.lk`
 * [Sanctions on ICC: Trump’s new world order is nasty, brutish, and dystopian](data/articles/sanctions-on-icc-trump-s.1fe4eb8f/README.md) `dailymirror.lk`
 * [Save Kavantissa the tusker!](data/articles/save-kavantissa-the-tusk.1de85a14/README.md) `dailymirror.lk`
