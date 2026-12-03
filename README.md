@@ -2,10 +2,14 @@
 
 *Long-Form Articles & Opinions*
 
-Last Updated **2026-12-03 06:37:31**
+Last Updated **2026-12-03 18:22:36**
 
 ## 2026-12-03
 
+* [Women’s  empowerment through cricket](data/articles/women-s-empowerment-thro.fd2b3f99/README.md) `dailymirror.lk`
+* [Sri Lanka should end  culture of cruelty in classrooms](data/articles/sri-lanka-should-end-cul.d85c60ee/README.md) `dailymirror.lk`
+* [Uncovering the truth of Black July, 43 years on](data/articles/uncovering-the-truth-of.30c67fdd/README.md) `dailymirror.lk`
+* [Why Has CMC Overlooked This Drain?](data/articles/why-has-cmc-overlooked-t.ca18f013/README.md) `dailymirror.lk`
 * [From empires to algorithms](data/articles/from-empires-to-algorith.3037418c/README.md) `ft.lk`
 * [Sri Lanka’s missed launch windows in wake of China’s historic Shenzhou-24 space mission](data/articles/sri-lanka-s-missed-launc.a28acfd3/README.md) `ft.lk`
 * [Unlocking the South Asian cinema corridor: Building strategic bridge between Indian and Sri Lankan cinema](data/articles/unlocking-the-south-asia.18028b40/README.md) `ft.lk`
@@ -14,6 +18,7 @@ Last Updated **2026-12-03 06:37:31**
 
 ## 2026-12-02
 
+* [Beyond borders and rivalries: How young Sri Lankans see South Asia](data/articles/beyond-borders-and-rival.a2aee603/README.md) `dailymirror.lk`
 * [Reconstructing the notion of innovation in Sri Lanka: When indigenous technological development becomes necessity](data/articles/reconstructing-the-notio.106510dd/README.md) `ft.lk`
 * [Shenzhen outlook guides Asia-Pacific progress, China’s commitment underpins global prosperity](data/articles/shenzhen-outlook-guides.ebc0c818/README.md) `ft.lk`
 * [Shenzhen and the promise of an inclusive multipolar world](data/articles/shenzhen-and-the-promise.eec08814/README.md) `ft.lk`
