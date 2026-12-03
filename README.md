@@ -2,7 +2,15 @@
 
 *Long-Form Articles & Opinions*
 
-Last Updated **2026-12-02 18:21:22**
+Last Updated **2026-12-03 06:37:31**
+
+## 2026-12-03
+
+* [From empires to algorithms](data/articles/from-empires-to-algorith.3037418c/README.md) `ft.lk`
+* [Sri Lanka’s missed launch windows in wake of China’s historic Shenzhou-24 space mission](data/articles/sri-lanka-s-missed-launc.a28acfd3/README.md) `ft.lk`
+* [Unlocking the South Asian cinema corridor: Building strategic bridge between Indian and Sri Lankan cinema](data/articles/unlocking-the-south-asia.18028b40/README.md) `ft.lk`
+* [Best of Harry Jayawardena and Merrill Fernando](data/articles/best-of-harry-jayawarden.db2ad1f6/README.md) `ft.lk`
+* [On record: At 70](data/articles/on-record-at-70.c49049ea/README.md) `ft.lk`
 
 ## 2026-12-02
 
