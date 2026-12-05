@@ -2,7 +2,14 @@
 
 *Long-Form Articles & Opinions*
 
-Last Updated **2026-12-05 06:19:54**
+Last Updated **2026-12-05 18:09:46**
+
+## 2026-12-05
+
+* [Israel’s conditions on  ISF troops  keeps Gazans trapped](data/articles/israel-s-conditions-on-i.1abaf36a/README.md) `dailymirror.lk`
+* [The strike reveals  inconvenient truths](data/articles/the-strike-reveals-incon.4e5bf473/README.md) `dailymirror.lk`
+* [Will the Beira ever get cleaned?](data/articles/will-the-beira-ever-get.4f3fa5ed/README.md) `dailymirror.lk`
+* [Cut the Coat According to the Cloth](data/articles/cut-the-coat-according-t.828e060c/README.md) `dailymirror.lk`
 
 ## 2026-12-04
 
