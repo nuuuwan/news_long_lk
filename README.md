@@ -2,7 +2,14 @@
 
 *Long-Form Articles & Opinions*
 
-Last Updated **2026-12-06 18:08:38**
+Last Updated **2026-12-07 06:23:21**
+
+## 2026-12-07
+
+* [Beyond the 8-night ceiling: Operational blueprint for Sri Lanka’s $ 10 b tourism goal](data/articles/beyond-the-8-night-ceili.58de25f3/README.md) `ft.lk`
+* [‘When President says he’s not going to change a letter in the agreement, you might as well let IMF run this country’](data/articles/when-president-says-he.ce80ded3/README.md) `ft.lk`
+* [Beyond trillions of rupees are men and women with hearts and brains](data/articles/beyond-trillions-of-rupe.69a625ea/README.md) `ft.lk`
+* [Beyond tax compliance: Why gender matters in understanding the willingness and ability to pay](data/articles/beyond-tax-compliance-wh.b3e55c20/README.md) `ft.lk`
 
 ## 2026-12-05
 
