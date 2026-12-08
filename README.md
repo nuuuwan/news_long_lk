@@ -2,10 +2,14 @@
 
 *Long-Form Articles & Opinions*
 
-Last Updated **2026-12-08 06:18:43**
+Last Updated **2026-12-08 18:11:45**
 
 ## 2026-12-08
 
+* [Inactive since 2014: SAARC - Laudable effort, but its foundation was weak](data/articles/inactive-since-2014-saar.5399029b/README.md) `dailymirror.lk`
+* [PC Elections: A Democratic Obligation That Can No Longer Be Postponed](data/articles/pc-elections-a-democrati.de85996b/README.md) `dailymirror.lk`
+* [Regulating Private Tuition in Sri Lanka](data/articles/regulating-private-tuiti.122d0009/README.md) `dailymirror.lk`
+* [A commendable step by  COPE](data/articles/a-commendable-step-by-co.895c3c2b/README.md) `dailymirror.lk`
 * [Water tariffs are enough, except for the debt](data/articles/water-tariffs-are-enough.7a376604/README.md) `ft.lk`
 * [Growth deadlock: Diagnosing  Sri Lanka’s detour from knowledge economy and charting way forward - Part II](data/articles/growth-deadlock-diagnosi.f679087e/README.md) `ft.lk`
 * [Sri Lanka beyond IMF:  Stay, leave or rewrite the rules?](data/articles/sri-lanka-beyond-imf-sta.8fdfd251/README.md) `ft.lk`
@@ -14,6 +18,7 @@ Last Updated **2026-12-08 06:18:43**
 
 ## 2026-12-07
 
+* [Don’t Poison Our People! Food Safety Before Profits. Blacklist Rogue Importers and Exporters](data/articles/don-t-poison-our-people.c7730f8a/README.md) `dailymirror.lk`
 * [Who Owns a Song: The Creator’s  Rights and Singer’s Rights](data/articles/who-owns-a-song-the-crea.1f119ce2/README.md) `dailymirror.lk`
 * [Bravo Vijitha Herath! You deserve credit](data/articles/bravo-vijitha-herath-you.6a8ce5b2/README.md) `dailymirror.lk`
 * [Long history of institutional subservience: Central Bank-IMF Washington Nexus](data/articles/long-history-of-institut.330d1b4d/README.md) `dailymirror.lk`
