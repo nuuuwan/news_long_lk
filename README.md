@@ -2,7 +2,17 @@
 
 *Long-Form Articles & Opinions*
 
-Last Updated **2026-12-09 06:20:53**
+Last Updated **2026-12-09 18:16:41**
+
+## 2026-12-09
+
+* [Building people’s trust  on Judiciary and getting rid of backlogs](data/articles/building-people-s-trust.c8eb1483/README.md) `dailymirror.lk`
+* [Death of the media:  What can the government  do to stall it?](data/articles/death-of-the-media-what.71b72c62/README.md) `dailymirror.lk`
+* [Reconciliation is not rehabilitation of terrorism](data/articles/reconciliation-is-not-re.cafdeb59/README.md) `ft.lk`
+* [Govt. seeking non-debt IMF program after EFF ends in March: A response](data/articles/govt-seeking-non-debt-im.eeb79f68/README.md) `ft.lk`
+* [Due process and drama](data/articles/due-process-and-drama.90c9b241/README.md) `ft.lk`
+* [Whither entrepreneurship: Extraordinary rewards impossible without risk-taking](data/articles/whither-entrepreneurship.63bb7e3c/README.md) `ft.lk`
+* [Budget 2027: Making housing finance truly inclusive for Sri Lankan migrant workers](data/articles/budget-2027-making-housi.21dbdb4a/README.md) `ft.lk`
 
 ## 2026-12-08
 
@@ -497,6 +507,7 @@ Last Updated **2026-12-09 06:20:53**
 ## 2026-10-19
 
 * [An exclusive interview with Nick Cammarata, the researcher whose 26,000-word viral blog post has AI safety folks celebrating.](data/articles/an-exclusive-interview-w.e7a08d8b/README.md) `technologyreview.com`
+* [Climate change and energy](data/articles/climate-change-and-energ.1d00f470/README.md) `technologyreview.com`
 * [Prevention of Organised Crime Bill: Flooding the zone?](data/articles/prevention-of-organised.084b9922/README.md) `ft.lk`
 * [Sri Lanka’s terror law could cost it a trade lifeline](data/articles/sri-lanka-s-terror-law-c.6488349d/README.md) `ft.lk`
 * [Ajantha Dharmasiri’s Management Musings: Building bridge from reality to results](data/articles/ajantha-dharmasiri-s-man.5ac2cee9/README.md) `ft.lk`
