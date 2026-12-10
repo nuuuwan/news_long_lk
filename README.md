@@ -2,10 +2,11 @@
 
 *Long-Form Articles & Opinions*
 
-Last Updated **2026-12-10 06:29:19**
+Last Updated **2026-12-10 18:18:49**
 
 ## 2026-12-10
 
+* [THE PRICE OF A COMEBACK](data/articles/the-price-of-a-comeback.eec4fb31/README.md) `dailymirror.lk`
 * [When landslide warning comes, where do we go?](data/articles/when-landslide-warning-c.9d1ca9fe/README.md) `ft.lk`
 * [After 17 IMF programs, who will fix cause of our foreign exchange crises?](data/articles/after-17-imf-programs-wh.588b8a9c/README.md) `ft.lk`
 * [$ 350-400 m bottleneck: Why building logistics facility inside Port of Colombo is costly mistake – Part 2](data/articles/350-400-m-bottleneck-wh.1f929781/README.md) `ft.lk`
@@ -14,6 +15,10 @@ Last Updated **2026-12-10 06:29:19**
 
 ## 2026-12-09
 
+* [How to Make Education Reforms Work in Sri Lanka?](data/articles/how-to-make-education-re.c87f7a41/README.md) `dailymirror.lk`
+* [Is this the end of Archchuna the politician?](data/articles/is-this-the-end-of-archc.d5560622/README.md) `dailymirror.lk`
+* [Doctors,  why punish  poor patients?](data/articles/doctors-why-punish-poor.aced5a70/README.md) `dailymirror.lk`
+* [The race to protect heritage monuments amidst climate change](data/articles/the-race-to-protect-heri.0dec44f9/README.md) `dailymirror.lk`
 * [Building people’s trust  on Judiciary and getting rid of backlogs](data/articles/building-people-s-trust.c8eb1483/README.md) `dailymirror.lk`
 * [Death of the media:  What can the government  do to stall it?](data/articles/death-of-the-media-what.71b72c62/README.md) `dailymirror.lk`
 * [Reconciliation is not rehabilitation of terrorism](data/articles/reconciliation-is-not-re.cafdeb59/README.md) `ft.lk`
