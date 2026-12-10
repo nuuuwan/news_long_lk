@@ -2,7 +2,15 @@
 
 *Long-Form Articles & Opinions*
 
-Last Updated **2026-12-09 18:16:41**
+Last Updated **2026-12-10 06:29:19**
+
+## 2026-12-10
+
+* [When landslide warning comes, where do we go?](data/articles/when-landslide-warning-c.9d1ca9fe/README.md) `ft.lk`
+* [After 17 IMF programs, who will fix cause of our foreign exchange crises?](data/articles/after-17-imf-programs-wh.588b8a9c/README.md) `ft.lk`
+* [$ 350-400 m bottleneck: Why building logistics facility inside Port of Colombo is costly mistake – Part 2](data/articles/350-400-m-bottleneck-wh.1f929781/README.md) `ft.lk`
+* [ADB urges governments to prepare for 2027 food, fuel price pressures](data/articles/adb-urges-governments-to.be820901/README.md) `ft.lk`
+* [Economic establishment and coming storm](data/articles/economic-establishment-a.e88216ae/README.md) `ft.lk`
 
 ## 2026-12-09
 
