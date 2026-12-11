@@ -2,10 +2,15 @@
 
 *Long-Form Articles & Opinions*
 
-Last Updated **2026-12-11 06:27:30**
+Last Updated **2026-12-11 18:16:45**
 
 ## 2026-12-11
 
+* [The ‘crouching tiger, hidden dragon’ of cyber-crime today](data/articles/the-crouching-tiger-hidd.acecdece/README.md) `ft.lk`
+* [Twin cyclones on opposite sides of equator:  A rare meteorological phenomenon](data/articles/twin-cyclones-on-opposit.02576dcd/README.md) `ft.lk`
+* [Why climate disclosure matters for  Sri Lanka’s financial sector development](data/articles/why-climate-disclosure-m.4c6fd423/README.md) `ft.lk`
+* [Trade as an engine of growth: How to make FTAs work for Sri Lanka](data/articles/trade-as-an-engine-of-gr.61f1f77d/README.md) `ft.lk`
+* [Sri Lanka’s migration dividend has a cost we rarely count](data/articles/sri-lanka-s-migration-di.07a5e67d/README.md) `ft.lk`
 * [Counting the cost, not yet the value](data/articles/counting-the-cost-not-ye.864c50f2/README.md) `ft.lk`
 
 ## 2026-12-10
