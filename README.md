@@ -2,7 +2,11 @@
 
 *Long-Form Articles & Opinions*
 
-Last Updated **2026-12-10 18:18:49**
+Last Updated **2026-12-11 06:27:30**
+
+## 2026-12-11
+
+* [Counting the cost, not yet the value](data/articles/counting-the-cost-not-ye.864c50f2/README.md) `ft.lk`
 
 ## 2026-12-10
 
