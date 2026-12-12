@@ -2,7 +2,15 @@
 
 *Long-Form Articles & Opinions*
 
-Last Updated **2026-12-11 18:16:45**
+Last Updated **2026-12-12 06:28:00**
+
+## 2026-12-12
+
+* [How Ajay Banga is refreshing World Bank to make it count](data/articles/how-ajay-banga-is-refres.60bce458/README.md) `ft.lk`
+* [Forgotten youth of Sri Lanka](data/articles/forgotten-youth-of-sri-l.78e59e5f/README.md) `ft.lk`
+* [Open letter to United Nations High Commissioner For Human Rights](data/articles/open-letter-to-united-na.bdc2fa0f/README.md) `ft.lk`
+* [The ghosts of Balasingham, 20 years on](data/articles/the-ghosts-of-balasingha.c18434a8/README.md) `ft.lk`
+* [A ‘balanced’ perspective? A short commentary on the documentary, Teardrop Nation](data/articles/a-balanced-perspective-a.4d246910/README.md) `ft.lk`
 
 ## 2026-12-11
 
