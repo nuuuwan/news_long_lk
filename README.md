@@ -2,10 +2,14 @@
 
 *Long-Form Articles & Opinions*
 
-Last Updated **2026-12-15 06:27:22**
+Last Updated **2026-12-15 18:18:50**
 
 ## 2026-12-15
 
+* [WHERE DOES A STREET CAT GO IN A CYCLONE?](data/articles/where-does-a-street-cat.fca3a4de/README.md) `dailymirror.lk`
+* [Human Rights at 78 A Global Promise Under Growing Threat](data/articles/human-rights-at-78-a-glo.48f7ed49/README.md) `dailymirror.lk`
+* [Where do we stand in terms of disaster preparedness?](data/articles/where-do-we-stand-in-ter.879db042/README.md) `dailymirror.lk`
+* [Significance of AKD’s participation at India’s Republic Day celebrations](data/articles/significance-of-akd-s-pa.7c2a8c1b/README.md) `dailymirror.lk`
 * [Beyond price: Building global trust in Sri Lankan rubber products](data/articles/beyond-price-building-gl.dc2a5753/README.md) `ft.lk`
 * [Power of a receipt](data/articles/power-of-a-receipt.d15d6a04/README.md) `ft.lk`
 * [Strengthening political stability: Building trust, good governance and sustainable democracy](data/articles/strengthening-political.3398e8c0/README.md) `ft.lk`
