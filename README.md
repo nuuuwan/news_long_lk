@@ -2,7 +2,13 @@
 
 *Long-Form Articles & Opinions*
 
-Last Updated **2026-12-14 18:18:48**
+Last Updated **2026-12-15 06:27:22**
+
+## 2026-12-15
+
+* [Beyond price: Building global trust in Sri Lankan rubber products](data/articles/beyond-price-building-gl.dc2a5753/README.md) `ft.lk`
+* [Power of a receipt](data/articles/power-of-a-receipt.d15d6a04/README.md) `ft.lk`
+* [Strengthening political stability: Building trust, good governance and sustainable democracy](data/articles/strengthening-political.3398e8c0/README.md) `ft.lk`
 
 ## 2026-12-14
 
