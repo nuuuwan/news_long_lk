@@ -2,7 +2,14 @@
 
 *Long-Form Articles & Opinions*
 
-Last Updated **2026-12-15 18:18:50**
+Last Updated **2026-12-16 06:18:57**
+
+## 2026-12-16
+
+* [Datacentres and other discontents-in-waiting](data/articles/datacentres-and-other-di.0e88cdbe/README.md) `ft.lk`
+* [Beyond IMF stabilisation: Urgent need for national production and productivity agenda](data/articles/beyond-imf-stabilisation.4ab1c5ef/README.md) `ft.lk`
+* [Beyond remittances: Sri Lanka’s new strategy to reconnect global diaspora and empower migrant workers](data/articles/beyond-remittances-sri-l.fd2eff46/README.md) `ft.lk`
+* [Sri Lanka’s trust test: Can accredited testing unlock stronger food exports?](data/articles/sri-lanka-s-trust-test-c.e55a452b/README.md) `ft.lk`
 
 ## 2026-12-15
 
