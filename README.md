@@ -2,11 +2,15 @@
 
 *Long-Form Articles & Opinions*
 
-Last Updated **2026-12-16 06:18:57**
+Last Updated **2026-12-16 18:09:16**
 
 ## 2026-12-16
 
+* [Colonialism was a net positive to Sri Lanka. Why vote against it?](data/articles/colonialism-was-a-net-po.344e3d69/README.md) `dailymirror.lk`
+* [The joy of Christmas somehow seems missing](data/articles/the-joy-of-christmas-som.0325c2b3/README.md) `dailymirror.lk`
+* [Discipline is a virtue](data/articles/discipline-is-a-virtue.c7e40e5c/README.md) `dailymirror.lk`
 * [Datacentres and other discontents-in-waiting](data/articles/datacentres-and-other-di.0e88cdbe/README.md) `ft.lk`
+* [Datacentres and other discontents-in-waiting](data/articles/datacentres-and-other-di.13ee3913/README.md) `ft.lk`
 * [Beyond IMF stabilisation: Urgent need for national production and productivity agenda](data/articles/beyond-imf-stabilisation.4ab1c5ef/README.md) `ft.lk`
 * [Beyond remittances: Sri Lanka’s new strategy to reconnect global diaspora and empower migrant workers](data/articles/beyond-remittances-sri-l.fd2eff46/README.md) `ft.lk`
 * [Sri Lanka’s trust test: Can accredited testing unlock stronger food exports?](data/articles/sri-lanka-s-trust-test-c.e55a452b/README.md) `ft.lk`
@@ -208,6 +212,7 @@ Last Updated **2026-12-16 06:18:57**
 * [Orange the World Dutch ambassador urges  men  to join  fight on violence against women](data/articles/orange-the-world-dutch-a.8fd39101/README.md) `dailymirror.lk`
 * [Anuradhapura: Protecting our ancient water civilisation,  archaeological heritage and national land](data/articles/anuradhapura-protecting.473e2c90/README.md) `dailymirror.lk`
 * [‘Destructors’ take different forms in different countries](data/articles/destructors-take-differ.40434cbe/README.md) `dailymirror.lk`
+* [Artificial intelligence](data/articles/artificial-intelligence.20ed3c7d/README.md) `technologyreview.com`
 * [Sri Lanka’s Budget 2027: From economic recovery to better livelihoods](data/articles/sri-lanka-s-budget-2027.c6ccbcd4/README.md) `ft.lk`
 * [Stop financial bleeding before expanding SriLankan Airlines](data/articles/stop-financial-bleeding.121cf543/README.md) `ft.lk`
 * [Seizing new opportunities in China’s development, writing a new chapter in China-Sri Lanka cooperation](data/articles/seizing-new-opportunitie.8ea1801c/README.md) `ft.lk`
