@@ -2,7 +2,15 @@
 
 *Long-Form Articles & Opinions*
 
-Last Updated **2026-12-16 18:09:16**
+Last Updated **2026-12-17 06:16:40**
+
+## 2026-12-17
+
+* [The two-tier toll booth: How banks reward rich while squeezing ordinary savers, small businesses](data/articles/the-two-tier-toll-booth.85b98b39/README.md) `ft.lk`
+* [Cleveland paradox for  Sri Lanka: Why America and China must cooperate in AI age](data/articles/cleveland-paradox-for-sr.bc542969/README.md) `ft.lk`
+* [Sri Lanka’s Digital ID: Modernisation must not outrun privacy, democracy and public trust](data/articles/sri-lanka-s-digital-id-m.6a7477d2/README.md) `ft.lk`
+* [2028: Sri Lanka’s 80th year of  Independence — call for year of tolerance](data/articles/2028-sri-lanka-s-80th-ye.3d8a0433/README.md) `ft.lk`
+* [Kowshalya Narendran’s declaration, Navi Pillay’s unfinished business, Balasingham’s third wave](data/articles/kowshalya-narendran-s-de.67f11d22/README.md) `ft.lk`
 
 ## 2026-12-16
 
@@ -39,6 +47,7 @@ Last Updated **2026-12-16 18:09:16**
 
 ## 2026-12-12
 
+* [Avengers: Doomsday: Two-thirds of Colombo’s opening-day seats gone as the first shows begin](data/articles/avengers-doomsday-two-th.b60e1416/README.md) `dailymirror.lk`
 * [Avengers: Doomsday: More than half of Colombo’s opening-day seats gone, five days before release](data/articles/avengers-doomsday-more-t.e0c8add7/README.md) `dailymirror.lk`
 * [Netanyahu out, Eisenkot no dove](data/articles/netanyahu-out-eisenkot-n.90bf834a/README.md) `dailymirror.lk`
 * [Remembering the dead or glorifying terrorism?](data/articles/remembering-the-dead-or.d90bd050/README.md) `dailymirror.lk`
