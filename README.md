@@ -2,10 +2,14 @@
 
 *Long-Form Articles & Opinions*
 
-Last Updated **2026-12-17 06:16:40**
+Last Updated **2026-12-17 18:09:16**
 
 ## 2026-12-17
 
+* [What slower economic growth means for Sri Lanka this Christmas](data/articles/what-slower-economic-gro.5a65b5f1/README.md) `dailymirror.lk`
+* [Understanding ethnic conflict through Kowsalya’s statement](data/articles/understanding-ethnic-con.8821f052/README.md) `dailymirror.lk`
+* [Better Late Than Never: A Lesson for the Inland Revenue](data/articles/better-late-than-never-a.b8f7656e/README.md) `dailymirror.lk`
+* [The unquiet “groves of academe”  Scholars are at risk across the world, study finds](data/articles/the-unquiet-groves-of-ac.42943447/README.md) `dailymirror.lk`
 * [The two-tier toll booth: How banks reward rich while squeezing ordinary savers, small businesses](data/articles/the-two-tier-toll-booth.85b98b39/README.md) `ft.lk`
 * [Cleveland paradox for  Sri Lanka: Why America and China must cooperate in AI age](data/articles/cleveland-paradox-for-sr.bc542969/README.md) `ft.lk`
 * [Sri Lanka’s Digital ID: Modernisation must not outrun privacy, democracy and public trust](data/articles/sri-lanka-s-digital-id-m.6a7477d2/README.md) `ft.lk`
