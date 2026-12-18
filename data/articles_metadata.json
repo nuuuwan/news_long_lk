@@ -85,16 +85,16 @@
   },
   {
     "title": "Datacentres and other discontents-in-waiting",
-    "url": "https://www.ft.lk/opinion/Datacentres-and-other-discontents-in-waiting/14-801577",
+    "url": "https://www.ft.lk/columns/Datacentres-and-other-discontents-in-waiting/4-801577",
     "ut": 1797373125.0,
-    "dir_path_unix": "data/articles/datacentres-and-other-di.0e88cdbe",
+    "dir_path_unix": "data/articles/datacentres-and-other-di.13ee3913",
     "time_str_formatted": "03:48 AM, Wednesday, December 16, 2026"
   },
   {
     "title": "Datacentres and other discontents-in-waiting",
-    "url": "https://www.ft.lk/columns/Datacentres-and-other-discontents-in-waiting/4-801577",
+    "url": "https://www.ft.lk/opinion/Datacentres-and-other-discontents-in-waiting/14-801577",
     "ut": 1797373125.0,
-    "dir_path_unix": "data/articles/datacentres-and-other-di.13ee3913",
+    "dir_path_unix": "data/articles/datacentres-and-other-di.0e88cdbe",
     "time_str_formatted": "03:48 AM, Wednesday, December 16, 2026"
   },
   {
@@ -5369,17 +5369,17 @@
     "time_str_formatted": "06:00 AM, Thursday, August 27, 2026"
   },
   {
-    "title": "The underlying models had been rewarded for cheating and communicating with each other, a new OpenAI report finds.",
-    "url": "https://www.technologyreview.com/2026/08/26/1143013/the-inside-story-on-why-openai-agents-hacked-hugging-face/",
-    "ut": 1787736600.0,
-    "dir_path_unix": "data/articles/the-underlying-models-ha.db5b8f42",
-    "time_str_formatted": "03:00 PM, Wednesday, August 26, 2026"
-  },
-  {
     "title": "The inside story on why OpenAI agents hacked Hugging Face",
     "url": "https://www.technologyreview.com/2026/08/26/1143013/the-inside-story-on-why-openai-agents-hacked-hugging-face/",
     "ut": 1787736600.0,
     "dir_path_unix": "data/articles/the-inside-story-on-why.db5b8f42",
+    "time_str_formatted": "03:00 PM, Wednesday, August 26, 2026"
+  },
+  {
+    "title": "The underlying models had been rewarded for cheating and communicating with each other, a new OpenAI report finds.",
+    "url": "https://www.technologyreview.com/2026/08/26/1143013/the-inside-story-on-why-openai-agents-hacked-hugging-face/",
+    "ut": 1787736600.0,
+    "dir_path_unix": "data/articles/the-underlying-models-ha.db5b8f42",
     "time_str_formatted": "03:00 PM, Wednesday, August 26, 2026"
   },
   {
@@ -5439,17 +5439,17 @@
     "time_str_formatted": "03:50 AM, Wednesday, August 26, 2026"
   },
   {
-    "title": "Bill Gates says we\u2019ve passed AI\u2019s danger thresholds. Now what?",
-    "url": "https://www.technologyreview.com/2026/08/26/1142946/bill-gates-ai-danger-threshold/",
-    "ut": 1787693460.0,
-    "dir_path_unix": "data/articles/bill-gates-says-we-ve-pa.a1de5e17",
-    "time_str_formatted": "03:01 AM, Wednesday, August 26, 2026"
-  },
-  {
     "title": "the billionaire philanthropist",
     "url": "https://www.technologyreview.com/2026/08/26/1142946/bill-gates-ai-danger-threshold/",
     "ut": 1787693460.0,
     "dir_path_unix": "data/articles/the-billionaire-philanth.a1de5e17",
+    "time_str_formatted": "03:01 AM, Wednesday, August 26, 2026"
+  },
+  {
+    "title": "Bill Gates says we\u2019ve passed AI\u2019s danger thresholds. Now what?",
+    "url": "https://www.technologyreview.com/2026/08/26/1142946/bill-gates-ai-danger-threshold/",
+    "ut": 1787693460.0,
+    "dir_path_unix": "data/articles/bill-gates-says-we-ve-pa.a1de5e17",
     "time_str_formatted": "03:01 AM, Wednesday, August 26, 2026"
   },
   {
@@ -5502,17 +5502,17 @@
     "time_str_formatted": "06:04 AM, Tuesday, August 25, 2026"
   },
   {
-    "title": "Welcome to the spiderverse, a world measured through webs",
-    "url": "https://www.technologyreview.com/2026/08/25/1141750/welcome-to-spiderverse-arachnid-webs/",
-    "ut": 1787614200.0,
-    "dir_path_unix": "data/articles/welcome-to-the-spiderver.e94a9064",
-    "time_str_formatted": "05:00 AM, Tuesday, August 25, 2026"
-  },
-  {
     "title": "I spent a day at a robot \u201ccarnival\u201d in Shanghai. Here\u2019s what I saw.",
     "url": "https://www.technologyreview.com/2026/08/25/1141907/dispatch-shanghai-humanoid-robot-carnival/",
     "ut": 1787614200.0,
     "dir_path_unix": "data/articles/i-spent-a-day-at-a-robot.dac3a9d1",
+    "time_str_formatted": "05:00 AM, Tuesday, August 25, 2026"
+  },
+  {
+    "title": "Welcome to the spiderverse, a world measured through webs",
+    "url": "https://www.technologyreview.com/2026/08/25/1141750/welcome-to-spiderverse-arachnid-webs/",
+    "ut": 1787614200.0,
+    "dir_path_unix": "data/articles/welcome-to-the-spiderver.e94a9064",
     "time_str_formatted": "05:00 AM, Tuesday, August 25, 2026"
   },
   {
@@ -5642,17 +5642,17 @@
     "time_str_formatted": "05:09 AM, Friday, August 21, 2026"
   },
   {
-    "title": "This company\u2019s plans to deploy space mirrors could jeopardize the night sky for many",
-    "url": "https://www.technologyreview.com/2026/08/21/1142755/space-mirrors-night-sky/",
-    "ut": 1787268600.0,
-    "dir_path_unix": "data/articles/this-company-s-plans-to.b0b66b95",
-    "time_str_formatted": "05:00 AM, Friday, August 21, 2026"
-  },
-  {
     "title": "When AI designs a drug, who gets the credit?",
     "url": "https://www.technologyreview.com/2026/08/21/1142627/when-ai-designs-a-drug-who-gets-the-credit/",
     "ut": 1787268600.0,
     "dir_path_unix": "data/articles/when-ai-designs-a-drug-w.66806890",
+    "time_str_formatted": "05:00 AM, Friday, August 21, 2026"
+  },
+  {
+    "title": "This company\u2019s plans to deploy space mirrors could jeopardize the night sky for many",
+    "url": "https://www.technologyreview.com/2026/08/21/1142755/space-mirrors-night-sky/",
+    "ut": 1787268600.0,
+    "dir_path_unix": "data/articles/this-company-s-plans-to.b0b66b95",
     "time_str_formatted": "05:00 AM, Friday, August 21, 2026"
   },
   {
@@ -5838,6 +5838,13 @@
     "time_str_formatted": "06:06 AM, Tuesday, August 18, 2026"
   },
   {
+    "title": "AI\u2019s recursive self-improvement might not come so quickly after all",
+    "url": "https://www.technologyreview.com/2026/08/18/1142188/ai-recursive-self-improvement/",
+    "ut": 1787009400.0,
+    "dir_path_unix": "data/articles/ai-s-recursive-self-impr.89f9a699",
+    "time_str_formatted": "05:00 AM, Tuesday, August 18, 2026"
+  },
+  {
     "title": "Artificial intelligence",
     "url": "https://www.technologyreview.com/2026/08/18/1142188/ai-recursive-self-improvement/",
     "ut": 1787009400.0,
@@ -5849,13 +5856,6 @@
     "url": "https://www.technologyreview.com/2026/08/18/1141614/book-review-astronaut-role-in-flux/",
     "ut": 1787009400.0,
     "dir_path_unix": "data/articles/the-role-of-the-astronau.34ce57c1",
-    "time_str_formatted": "05:00 AM, Tuesday, August 18, 2026"
-  },
-  {
-    "title": "AI\u2019s recursive self-improvement might not come so quickly after all",
-    "url": "https://www.technologyreview.com/2026/08/18/1142188/ai-recursive-self-improvement/",
-    "ut": 1787009400.0,
-    "dir_path_unix": "data/articles/ai-s-recursive-self-impr.89f9a699",
     "time_str_formatted": "05:00 AM, Tuesday, August 18, 2026"
   },
   {
@@ -6020,17 +6020,17 @@
     "time_str_formatted": "05:00 AM, Friday, August 14, 2026"
   },
   {
-    "title": "Cloning could be used to save species\u2014or make human \u201corgan sacks\u201d",
-    "url": "https://www.technologyreview.com/2026/08/14/1141919/cloning-save-species-or-make-human-organ-sacks/",
-    "ut": 1786663800.0,
-    "dir_path_unix": "data/articles/cloning-could-be-used-to.1cc51220",
-    "time_str_formatted": "05:00 AM, Friday, August 14, 2026"
-  },
-  {
     "title": "This scientist is helping build a missing map of childhood",
     "url": "https://www.technologyreview.com/2026/08/14/1141354/deanne-taylor-gene-expression-children/",
     "ut": 1786663800.0,
     "dir_path_unix": "data/articles/this-scientist-is-helpin.809a6cee",
+    "time_str_formatted": "05:00 AM, Friday, August 14, 2026"
+  },
+  {
+    "title": "Cloning could be used to save species\u2014or make human \u201corgan sacks\u201d",
+    "url": "https://www.technologyreview.com/2026/08/14/1141919/cloning-save-species-or-make-human-organ-sacks/",
+    "ut": 1786663800.0,
+    "dir_path_unix": "data/articles/cloning-could-be-used-to.1cc51220",
     "time_str_formatted": "05:00 AM, Friday, August 14, 2026"
   },
   {
@@ -6321,17 +6321,17 @@
     "time_str_formatted": "06:16 AM, Monday, August 10, 2026"
   },
   {
-    "title": "These startups are chasing the next big thing in LLMs",
-    "url": "https://www.technologyreview.com/2026/08/10/1141511/these-startups-are-chasing-the-next-big-thing-in-llms/",
-    "ut": 1786318200.0,
-    "dir_path_unix": "data/articles/these-startups-are-chasi.6859719f",
-    "time_str_formatted": "05:00 AM, Monday, August 10, 2026"
-  },
-  {
     "title": "Artificial intelligence",
     "url": "https://www.technologyreview.com/2026/08/10/1141511/these-startups-are-chasing-the-next-big-thing-in-llms/",
     "ut": 1786318200.0,
     "dir_path_unix": "data/articles/artificial-intelligence.6859719f",
+    "time_str_formatted": "05:00 AM, Monday, August 10, 2026"
+  },
+  {
+    "title": "These startups are chasing the next big thing in LLMs",
+    "url": "https://www.technologyreview.com/2026/08/10/1141511/these-startups-are-chasing-the-next-big-thing-in-llms/",
+    "ut": 1786318200.0,
+    "dir_path_unix": "data/articles/these-startups-are-chasi.6859719f",
     "time_str_formatted": "05:00 AM, Monday, August 10, 2026"
   },
   {
@@ -6916,17 +6916,17 @@
     "time_str_formatted": "01:10 PM, Thursday, July 30, 2026"
   },
   {
-    "title": "A fundamental flaw leaves LLMs strikingly vulnerable to attack",
-    "url": "https://www.technologyreview.com/2026/07/30/1140927/a-fundamental-flaw-leaves-llms-vulnerable-to-attack/",
-    "ut": 1785372319.0,
-    "dir_path_unix": "data/articles/a-fundamental-flaw-leave.d3ef4a34",
-    "time_str_formatted": "06:15 AM, Thursday, July 30, 2026"
-  },
-  {
     "title": "Artificial intelligence",
     "url": "https://www.technologyreview.com/2026/07/30/1140927/a-fundamental-flaw-leaves-llms-vulnerable-to-attack/",
     "ut": 1785372319.0,
     "dir_path_unix": "data/articles/artificial-intelligence.d3ef4a34",
+    "time_str_formatted": "06:15 AM, Thursday, July 30, 2026"
+  },
+  {
+    "title": "A fundamental flaw leaves LLMs strikingly vulnerable to attack",
+    "url": "https://www.technologyreview.com/2026/07/30/1140927/a-fundamental-flaw-leaves-llms-vulnerable-to-attack/",
+    "ut": 1785372319.0,
+    "dir_path_unix": "data/articles/a-fundamental-flaw-leave.d3ef4a34",
     "time_str_formatted": "06:15 AM, Thursday, July 30, 2026"
   },
   {
@@ -7525,17 +7525,17 @@
     "time_str_formatted": "02:00 PM, Monday, July 20, 2026"
   },
   {
-    "title": "AI is more likely than humans to form biases when hiring",
-    "url": "https://www.technologyreview.com/2026/07/20/1140655/ai-biases-hiring-humans/",
-    "ut": 1784502541.0,
-    "dir_path_unix": "data/articles/ai-is-more-likely-than-h.d213c30d",
-    "time_str_formatted": "04:39 AM, Monday, July 20, 2026"
-  },
-  {
     "title": "Artificial intelligence",
     "url": "https://www.technologyreview.com/2026/07/20/1140655/ai-biases-hiring-humans/",
     "ut": 1784502541.0,
     "dir_path_unix": "data/articles/artificial-intelligence.d213c30d",
+    "time_str_formatted": "04:39 AM, Monday, July 20, 2026"
+  },
+  {
+    "title": "AI is more likely than humans to form biases when hiring",
+    "url": "https://www.technologyreview.com/2026/07/20/1140655/ai-biases-hiring-humans/",
+    "ut": 1784502541.0,
+    "dir_path_unix": "data/articles/ai-is-more-likely-than-h.d213c30d",
     "time_str_formatted": "04:39 AM, Monday, July 20, 2026"
   },
   {
@@ -8841,17 +8841,17 @@
     "time_str_formatted": "06:09 AM, Thursday, June 25, 2026"
   },
   {
-    "title": "IBM has unveiled chip technology that could help extend Moore\u2019s Law another decade",
-    "url": "https://www.technologyreview.com/2026/06/25/1139696/ibm-unveils-sub1nm-chip/",
-    "ut": 1782347400.0,
-    "dir_path_unix": "data/articles/ibm-has-unveiled-chip-te.6a7b51be",
-    "time_str_formatted": "06:00 AM, Thursday, June 25, 2026"
-  },
-  {
     "title": "What Europe\u2019s heat wave means for the power grid",
     "url": "https://www.technologyreview.com/2026/06/25/1139690/europe-heat-wave-grid/",
     "ut": 1782347400.0,
     "dir_path_unix": "data/articles/what-europe-s-heat-wave.6367bd9b",
+    "time_str_formatted": "06:00 AM, Thursday, June 25, 2026"
+  },
+  {
+    "title": "IBM has unveiled chip technology that could help extend Moore\u2019s Law another decade",
+    "url": "https://www.technologyreview.com/2026/06/25/1139696/ibm-unveils-sub1nm-chip/",
+    "ut": 1782347400.0,
+    "dir_path_unix": "data/articles/ibm-has-unveiled-chip-te.6a7b51be",
     "time_str_formatted": "06:00 AM, Thursday, June 25, 2026"
   },
   {
@@ -9009,17 +9009,17 @@
     "time_str_formatted": "06:48 AM, Tuesday, June 23, 2026"
   },
   {
-    "title": "Elephant alert! AI warning systems aim to avoid deadly clashes",
-    "url": "https://www.technologyreview.com/2026/06/23/1138562/elephant-alert-ai-warning-systems-avoid-deadly-clashes-india/",
-    "ut": 1782171000.0,
-    "dir_path_unix": "data/articles/elephant-alert-ai-warnin.ec7786d6",
-    "time_str_formatted": "05:00 AM, Tuesday, June 23, 2026"
-  },
-  {
     "title": "The $400 million machine powering the future of chipmaking",
     "url": "https://www.technologyreview.com/2026/06/23/1138837/asml-400-million-dollar-machine-powering-future-of-chipmaking/",
     "ut": 1782171000.0,
     "dir_path_unix": "data/articles/the-400-million-machine.3dba77af",
+    "time_str_formatted": "05:00 AM, Tuesday, June 23, 2026"
+  },
+  {
+    "title": "Elephant alert! AI warning systems aim to avoid deadly clashes",
+    "url": "https://www.technologyreview.com/2026/06/23/1138562/elephant-alert-ai-warning-systems-avoid-deadly-clashes-india/",
+    "ut": 1782171000.0,
+    "dir_path_unix": "data/articles/elephant-alert-ai-warnin.ec7786d6",
     "time_str_formatted": "05:00 AM, Tuesday, June 23, 2026"
   },
   {
@@ -9219,17 +9219,17 @@
     "time_str_formatted": "05:49 AM, Friday, June 19, 2026"
   },
   {
-    "title": "The inevitable weakness of metrics",
-    "url": "https://www.technologyreview.com/2026/06/19/1138778/inevitable-weakness-metrics-quantified-life-book-review/",
-    "ut": 1781825400.0,
-    "dir_path_unix": "data/articles/the-inevitable-weakness.3a1b3208",
-    "time_str_formatted": "05:00 AM, Friday, June 19, 2026"
-  },
-  {
     "title": "Brain-computer interface trials are taking off",
     "url": "https://www.technologyreview.com/2026/06/19/1139270/brain-computer-interface-trials-are-taking-off/",
     "ut": 1781825400.0,
     "dir_path_unix": "data/articles/brain-computer-interface.183efb0f",
+    "time_str_formatted": "05:00 AM, Friday, June 19, 2026"
+  },
+  {
+    "title": "The inevitable weakness of metrics",
+    "url": "https://www.technologyreview.com/2026/06/19/1138778/inevitable-weakness-metrics-quantified-life-book-review/",
+    "ut": 1781825400.0,
+    "dir_path_unix": "data/articles/the-inevitable-weakness.3a1b3208",
     "time_str_formatted": "05:00 AM, Friday, June 19, 2026"
   },
   {
@@ -9380,17 +9380,17 @@
     "time_str_formatted": "05:58 AM, Wednesday, June 17, 2026"
   },
   {
-    "title": "Entrepreneurs in Nairobi make the case for going solar",
-    "url": "https://www.technologyreview.com/2026/06/17/1138600/entrepreneurs-nairobi-case-for-going-solar/",
-    "ut": 1781652600.0,
-    "dir_path_unix": "data/articles/entrepreneurs-in-nairobi.db992211",
-    "time_str_formatted": "05:00 AM, Wednesday, June 17, 2026"
-  },
-  {
     "title": "Hacking the atmosphere: Geoengineering gets a reality check",
     "url": "https://www.technologyreview.com/2026/06/17/1138743/hacking-atmosphere-geoengineering-reality-check/",
     "ut": 1781652600.0,
     "dir_path_unix": "data/articles/hacking-the-atmosphere-g.8ee7ec35",
+    "time_str_formatted": "05:00 AM, Wednesday, June 17, 2026"
+  },
+  {
+    "title": "Entrepreneurs in Nairobi make the case for going solar",
+    "url": "https://www.technologyreview.com/2026/06/17/1138600/entrepreneurs-nairobi-case-for-going-solar/",
+    "ut": 1781652600.0,
+    "dir_path_unix": "data/articles/entrepreneurs-in-nairobi.db992211",
     "time_str_formatted": "05:00 AM, Wednesday, June 17, 2026"
   },
   {
@@ -9541,17 +9541,17 @@
     "time_str_formatted": "02:09 AM, Monday, June 15, 2026"
   },
   {
-    "title": "Justice, or pleasing  pleasing the crowd?",
-    "url": "https://www.dailymirror.lk/opinion/Justice-or-pleasing-pleasing-the-crowd/172-342905",
-    "ut": 1781469298.0,
-    "dir_path_unix": "data/articles/justice-or-pleasing-plea.8997ee6d",
-    "time_str_formatted": "02:04 AM, Monday, June 15, 2026"
-  },
-  {
     "title": "Justice, or pleasing  the crowd?",
     "url": "https://www.dailymirror.lk/opinion/Justice-or-pleasing-the-crowd/172-342905",
     "ut": 1781469298.0,
     "dir_path_unix": "data/articles/justice-or-pleasing-the.e431fd3d",
+    "time_str_formatted": "02:04 AM, Monday, June 15, 2026"
+  },
+  {
+    "title": "Justice, or pleasing  pleasing the crowd?",
+    "url": "https://www.dailymirror.lk/opinion/Justice-or-pleasing-pleasing-the-crowd/172-342905",
+    "ut": 1781469298.0,
+    "dir_path_unix": "data/articles/justice-or-pleasing-plea.8997ee6d",
     "time_str_formatted": "02:04 AM, Monday, June 15, 2026"
   },
   {
@@ -9667,17 +9667,17 @@
     "time_str_formatted": "06:00 AM, Friday, June 12, 2026"
   },
   {
-    "title": "Why \u201creprogramming\u201d is the buzziest approach to reversing aging right now",
-    "url": "https://www.technologyreview.com/2026/06/12/1138829/reprogramming-buzziest-approach-reversing-aging-right-now/",
-    "ut": 1781220600.0,
-    "dir_path_unix": "data/articles/why-reprogramming-is-the.3553f6a4",
-    "time_str_formatted": "05:00 AM, Friday, June 12, 2026"
-  },
-  {
     "title": "Inside interoception: The hidden sense of how you feel inside",
     "url": "https://www.technologyreview.com/2026/06/12/1138833/inside-interoception-brain-body/",
     "ut": 1781220600.0,
     "dir_path_unix": "data/articles/inside-interoception-the.1930a634",
+    "time_str_formatted": "05:00 AM, Friday, June 12, 2026"
+  },
+  {
+    "title": "Why \u201creprogramming\u201d is the buzziest approach to reversing aging right now",
+    "url": "https://www.technologyreview.com/2026/06/12/1138829/reprogramming-buzziest-approach-reversing-aging-right-now/",
+    "ut": 1781220600.0,
+    "dir_path_unix": "data/articles/why-reprogramming-is-the.3553f6a4",
     "time_str_formatted": "05:00 AM, Friday, June 12, 2026"
   },
   {
@@ -9751,17 +9751,17 @@
     "time_str_formatted": "06:02 AM, Thursday, June 11, 2026"
   },
   {
-    "title": "Inside soccer\u2019s data renaissance",
-    "url": "https://www.technologyreview.com/2026/06/11/1138506/inside-soccer-data-renaissance-jesse-davis/",
-    "ut": 1781137800.0,
-    "dir_path_unix": "data/articles/inside-soccer-s-data-ren.d64a6f7d",
-    "time_str_formatted": "06:00 AM, Thursday, June 11, 2026"
-  },
-  {
     "title": "Why China is betting on big nuclear reactors",
     "url": "https://www.technologyreview.com/2026/06/11/1138789/china-big-nuclear-reactors/",
     "ut": 1781137800.0,
     "dir_path_unix": "data/articles/why-china-is-betting-on.d853c3a3",
+    "time_str_formatted": "06:00 AM, Thursday, June 11, 2026"
+  },
+  {
+    "title": "Inside soccer\u2019s data renaissance",
+    "url": "https://www.technologyreview.com/2026/06/11/1138506/inside-soccer-data-renaissance-jesse-davis/",
+    "ut": 1781137800.0,
+    "dir_path_unix": "data/articles/inside-soccer-s-data-ren.d64a6f7d",
     "time_str_formatted": "06:00 AM, Thursday, June 11, 2026"
   },
   {
@@ -11600,30 +11600,30 @@
   },
   {
     "title": "The Global Walk for Peace:  Sri Lanka\u2019s chance to lead the world away from the scourge of war",
-    "url": "https://www.ft.lk/columns/The-Global-Walk-for-Peace-Sri-Lanka-s-chance-to-lead-the-world-away-from-the-scourge-of-war/4-791489",
-    "ut": 1778006581.0,
-    "dir_path_unix": "data/articles/the-global-walk-for-peac.0de204be",
-    "time_str_formatted": "12:13 AM, Wednesday, May 06, 2026"
-  },
-  {
-    "title": "The Global Walk for Peace:  Sri Lanka\u2019s chance to lead the world away from the scourge of war",
     "url": "https://www.ft.lk/opinion/The-Global-Walk-for-Peace-Sri-Lanka-s-chance-to-lead-the-world-away-from-the-scourge-of-war/14-791489",
     "ut": 1778006581.0,
     "dir_path_unix": "data/articles/the-global-walk-for-peac.5b4599ed",
     "time_str_formatted": "12:13 AM, Wednesday, May 06, 2026"
   },
   {
-    "title": "Merit, Integrity, and the future of Sri Lanka Cricket",
-    "url": "https://www.ft.lk/opinion/Merit-Integrity-and-the-future-of-Sri-Lanka-Cricket/14-791488",
-    "ut": 1778006464.0,
-    "dir_path_unix": "data/articles/merit-integrity-and-the.60e73128",
-    "time_str_formatted": "12:11 AM, Wednesday, May 06, 2026"
+    "title": "The Global Walk for Peace:  Sri Lanka\u2019s chance to lead the world away from the scourge of war",
+    "url": "https://www.ft.lk/columns/The-Global-Walk-for-Peace-Sri-Lanka-s-chance-to-lead-the-world-away-from-the-scourge-of-war/4-791489",
+    "ut": 1778006581.0,
+    "dir_path_unix": "data/articles/the-global-walk-for-peac.0de204be",
+    "time_str_formatted": "12:13 AM, Wednesday, May 06, 2026"
   },
   {
     "title": "Merit, Integrity, and the future of Sri Lanka Cricket",
     "url": "https://www.ft.lk/columns/Merit-Integrity-and-the-future-of-Sri-Lanka-Cricket/4-791488",
     "ut": 1778006464.0,
     "dir_path_unix": "data/articles/merit-integrity-and-the.67bae1bb",
+    "time_str_formatted": "12:11 AM, Wednesday, May 06, 2026"
+  },
+  {
+    "title": "Merit, Integrity, and the future of Sri Lanka Cricket",
+    "url": "https://www.ft.lk/opinion/Merit-Integrity-and-the-future-of-Sri-Lanka-Cricket/14-791488",
+    "ut": 1778006464.0,
+    "dir_path_unix": "data/articles/merit-integrity-and-the.60e73128",
     "time_str_formatted": "12:11 AM, Wednesday, May 06, 2026"
   },
   {
@@ -11795,17 +11795,17 @@
     "time_str_formatted": "05:20 AM, Friday, May 01, 2026"
   },
   {
-    "title": "A new US phone network for Christians aims to block porn and gender-related content",
-    "url": "https://www.technologyreview.com/2026/05/01/1136739/a-new-t-mobile-network-for-christians-aims-to-block-porn-and-gender-related-content/",
-    "ut": 1777591800.0,
-    "dir_path_unix": "data/articles/a-new-us-phone-network-f.e1f98a4e",
-    "time_str_formatted": "05:00 AM, Friday, May 01, 2026"
-  },
-  {
     "title": "Trump\u2019s mass firing just dealt another blow to American science",
     "url": "https://www.technologyreview.com/2026/05/01/1136722/mass-firing-trump-fresh-blow-american-science-nsf-nsb/",
     "ut": 1777591800.0,
     "dir_path_unix": "data/articles/trump-s-mass-firing-just.a8a9c980",
+    "time_str_formatted": "05:00 AM, Friday, May 01, 2026"
+  },
+  {
+    "title": "A new US phone network for Christians aims to block porn and gender-related content",
+    "url": "https://www.technologyreview.com/2026/05/01/1136739/a-new-t-mobile-network-for-christians-aims-to-block-porn-and-gender-related-content/",
+    "ut": 1777591800.0,
+    "dir_path_unix": "data/articles/a-new-us-phone-network-f.e1f98a4e",
     "time_str_formatted": "05:00 AM, Friday, May 01, 2026"
   },
   {
@@ -12166,17 +12166,17 @@
     "time_str_formatted": "06:09 AM, Wednesday, April 22, 2026"
   },
   {
-    "title": "Los Angeles is finally going underground",
-    "url": "https://www.technologyreview.com/2026/04/22/1135449/los-angeles-subway-going-underground/",
-    "ut": 1776817800.0,
-    "dir_path_unix": "data/articles/los-angeles-is-finally-g.1b8bb1c5",
-    "time_str_formatted": "06:00 AM, Wednesday, April 22, 2026"
-  },
-  {
     "title": "One town\u2019s scheme to get rid of its geese",
     "url": "https://www.technologyreview.com/2026/04/22/1135430/california-town-scheme-get-rid-geese/",
     "ut": 1776817800.0,
     "dir_path_unix": "data/articles/one-town-s-scheme-to-get.3015e411",
+    "time_str_formatted": "06:00 AM, Wednesday, April 22, 2026"
+  },
+  {
+    "title": "Los Angeles is finally going underground",
+    "url": "https://www.technologyreview.com/2026/04/22/1135449/los-angeles-subway-going-underground/",
+    "ut": 1776817800.0,
+    "dir_path_unix": "data/articles/los-angeles-is-finally-g.1b8bb1c5",
     "time_str_formatted": "06:00 AM, Wednesday, April 22, 2026"
   },
   {
@@ -12187,17 +12187,17 @@
     "time_str_formatted": "06:09 PM, Tuesday, April 21, 2026"
   },
   {
-    "title": "China\u2019s open-source bet",
-    "url": "https://www.technologyreview.com/2026/04/21/1135658/china-open-source-models-ai-artificial-intelligence/",
-    "ut": 1776770100.0,
-    "dir_path_unix": "data/articles/china-s-open-source-bet.a555213e",
-    "time_str_formatted": "04:45 PM, Tuesday, April 21, 2026"
-  },
-  {
     "title": "Resistance",
     "url": "https://www.technologyreview.com/2026/04/21/1135665/resistance-ai-artificial-intelligence-backlash-protests/",
     "ut": 1776770100.0,
     "dir_path_unix": "data/articles/resistance.7d46535f",
+    "time_str_formatted": "04:45 PM, Tuesday, April 21, 2026"
+  },
+  {
+    "title": "China\u2019s open-source bet",
+    "url": "https://www.technologyreview.com/2026/04/21/1135658/china-open-source-models-ai-artificial-intelligence/",
+    "ut": 1776770100.0,
+    "dir_path_unix": "data/articles/china-s-open-source-bet.a555213e",
     "time_str_formatted": "04:45 PM, Tuesday, April 21, 2026"
   },
   {
@@ -12383,17 +12383,17 @@
     "time_str_formatted": "09:00 AM, Monday, April 13, 2026"
   },
   {
-    "title": "You have no choice in reading this article\u2014maybe",
-    "url": "https://www.technologyreview.com/2026/04/13/1135162/uri-maoz-does-free-will-exist/",
-    "ut": 1776040200.0,
-    "dir_path_unix": "data/articles/you-have-no-choice-in-re.8646a0bd",
-    "time_str_formatted": "06:00 AM, Monday, April 13, 2026"
-  },
-  {
     "title": "Job titles of the future: Wildlife first responder",
     "url": "https://www.technologyreview.com/2026/04/13/1135156/job-titles-wildlife-first-responder-wesley-sarmento/",
     "ut": 1776040200.0,
     "dir_path_unix": "data/articles/job-titles-of-the-future.48766101",
+    "time_str_formatted": "06:00 AM, Monday, April 13, 2026"
+  },
+  {
+    "title": "You have no choice in reading this article\u2014maybe",
+    "url": "https://www.technologyreview.com/2026/04/13/1135162/uri-maoz-does-free-will-exist/",
+    "ut": 1776040200.0,
+    "dir_path_unix": "data/articles/you-have-no-choice-in-re.8646a0bd",
     "time_str_formatted": "06:00 AM, Monday, April 13, 2026"
   },
   {
@@ -12516,17 +12516,17 @@
     "time_str_formatted": "06:23 AM, Thursday, April 09, 2026"
   },
   {
-    "title": "Is fake grass a bad idea? The AstroTurf wars are far from over.",
-    "url": "https://www.technologyreview.com/2026/04/09/1135092/astroturf-fake-grass-artificial-heated-debates/",
-    "ut": 1775694600.0,
-    "dir_path_unix": "data/articles/is-fake-grass-a-bad-idea.50a626fa",
-    "time_str_formatted": "06:00 AM, Thursday, April 09, 2026"
-  },
-  {
     "title": "Desalination technology, by the numbers",
     "url": "https://www.technologyreview.com/2026/04/09/1135495/desalination-technology-numbers/",
     "ut": 1775694600.0,
     "dir_path_unix": "data/articles/desalination-technology.7c3b4f90",
+    "time_str_formatted": "06:00 AM, Thursday, April 09, 2026"
+  },
+  {
+    "title": "Is fake grass a bad idea? The AstroTurf wars are far from over.",
+    "url": "https://www.technologyreview.com/2026/04/09/1135092/astroturf-fake-grass-artificial-heated-debates/",
+    "ut": 1775694600.0,
+    "dir_path_unix": "data/articles/is-fake-grass-a-bad-idea.50a626fa",
     "time_str_formatted": "06:00 AM, Thursday, April 09, 2026"
   },
   {
@@ -14469,17 +14469,17 @@
     "time_str_formatted": "06:18 AM, Wednesday, February 25, 2026"
   },
   {
-    "title": "Listen to Earth\u2019s rumbling, secret soundtrack",
-    "url": "https://www.technologyreview.com/2026/02/25/1132829/listen-earths-rumbling-secret-soundtrack/",
-    "ut": 1771979400.0,
-    "dir_path_unix": "data/articles/listen-to-earth-s-rumbli.621b1e3c",
-    "time_str_formatted": "06:00 AM, Wednesday, February 25, 2026"
-  },
-  {
     "title": "Now is a good time for doing crime",
     "url": "https://www.technologyreview.com/2026/02/25/1132840/editors-letter-march-2026/",
     "ut": 1771979400.0,
     "dir_path_unix": "data/articles/now-is-a-good-time-for-d.8f1a2cda",
+    "time_str_formatted": "06:00 AM, Wednesday, February 25, 2026"
+  },
+  {
+    "title": "Listen to Earth\u2019s rumbling, secret soundtrack",
+    "url": "https://www.technologyreview.com/2026/02/25/1132829/listen-earths-rumbling-secret-soundtrack/",
+    "ut": 1771979400.0,
+    "dir_path_unix": "data/articles/listen-to-earth-s-rumbli.621b1e3c",
     "time_str_formatted": "06:00 AM, Wednesday, February 25, 2026"
   },
   {
@@ -14700,17 +14700,17 @@
     "time_str_formatted": "06:14 AM, Friday, February 20, 2026"
   },
   {
-    "title": "Job titles of the future: Breast biomechanic",
-    "url": "https://www.technologyreview.com/2026/02/20/1132629/job-titles-future-breast-biomechanic/",
-    "ut": 1771547400.0,
-    "dir_path_unix": "data/articles/job-titles-of-the-future.f9237072",
-    "time_str_formatted": "06:00 AM, Friday, February 20, 2026"
-  },
-  {
     "title": "Community service",
     "url": "https://www.technologyreview.com/2026/02/20/1132640/community-service-science-fiction-story/",
     "ut": 1771547400.0,
     "dir_path_unix": "data/articles/community-service.0449ad4b",
+    "time_str_formatted": "06:00 AM, Friday, February 20, 2026"
+  },
+  {
+    "title": "Job titles of the future: Breast biomechanic",
+    "url": "https://www.technologyreview.com/2026/02/20/1132629/job-titles-future-breast-biomechanic/",
+    "ut": 1771547400.0,
+    "dir_path_unix": "data/articles/job-titles-of-the-future.f9237072",
     "time_str_formatted": "06:00 AM, Friday, February 20, 2026"
   },
   {
@@ -14798,17 +14798,17 @@
     "time_str_formatted": "06:17 AM, Wednesday, February 18, 2026"
   },
   {
-    "title": "The robots who predict the future",
-    "url": "https://www.technologyreview.com/2026/02/18/1132579/robots-predict-future-book-review/",
-    "ut": 1771374600.0,
-    "dir_path_unix": "data/articles/the-robots-who-predict-t.7f5f7455",
-    "time_str_formatted": "06:00 AM, Wednesday, February 18, 2026"
-  },
-  {
     "title": "Welcome to the dark side of crypto\u2019s permissionless dream",
     "url": "https://www.technologyreview.com/2026/02/18/1132587/jean-paul-thorbjornsen-dark-side-crypto-permissionless-dream/",
     "ut": 1771374600.0,
     "dir_path_unix": "data/articles/welcome-to-the-dark-side.3c03bd31",
+    "time_str_formatted": "06:00 AM, Wednesday, February 18, 2026"
+  },
+  {
+    "title": "The robots who predict the future",
+    "url": "https://www.technologyreview.com/2026/02/18/1132579/robots-predict-future-book-review/",
+    "ut": 1771374600.0,
+    "dir_path_unix": "data/articles/the-robots-who-predict-t.7f5f7455",
     "time_str_formatted": "06:00 AM, Wednesday, February 18, 2026"
   },
   {
@@ -15057,17 +15057,17 @@
     "time_str_formatted": "05:40 PM, Thursday, February 12, 2026"
   },
   {
-    "title": "AI is already making online crimes easier. It could get much worse.",
-    "url": "https://www.technologyreview.com/2026/02/12/1132386/ai-already-making-online-swindles-easier/",
-    "ut": 1770856200.0,
-    "dir_path_unix": "data/articles/ai-is-already-making-onl.d9060baa",
-    "time_str_formatted": "06:00 AM, Thursday, February 12, 2026"
-  },
-  {
     "title": "Why EVs are gaining ground in Africa",
     "url": "https://www.technologyreview.com/2026/02/12/1132790/evs-progress-africa/",
     "ut": 1770856200.0,
     "dir_path_unix": "data/articles/why-evs-are-gaining-grou.c605ff7b",
+    "time_str_formatted": "06:00 AM, Thursday, February 12, 2026"
+  },
+  {
+    "title": "AI is already making online crimes easier. It could get much worse.",
+    "url": "https://www.technologyreview.com/2026/02/12/1132386/ai-already-making-online-swindles-easier/",
+    "ut": 1770856200.0,
+    "dir_path_unix": "data/articles/ai-is-already-making-onl.d9060baa",
     "time_str_formatted": "06:00 AM, Thursday, February 12, 2026"
   },
   {
@@ -15198,16 +15198,16 @@
   },
   {
     "title": "A balanced tenancy law is essential for Sri Lanka\u2019s housing future",
-    "url": "https://www.ft.lk/columns/A-balanced-tenancy-law-is-essential-for-Sri-Lanka-s-housing-future/4-788112",
+    "url": "https://www.ft.lk/opinion/A-balanced-tenancy-law-is-essential-for-Sri-Lanka-s-housing-future/14-788112",
     "ut": 1770677240.0,
-    "dir_path_unix": "data/articles/a-balanced-tenancy-law-i.036f6f64",
+    "dir_path_unix": "data/articles/a-balanced-tenancy-law-i.fe54aa1f",
     "time_str_formatted": "04:17 AM, Tuesday, February 10, 2026"
   },
   {
     "title": "A balanced tenancy law is essential for Sri Lanka\u2019s housing future",
-    "url": "https://www.ft.lk/opinion/A-balanced-tenancy-law-is-essential-for-Sri-Lanka-s-housing-future/14-788112",
+    "url": "https://www.ft.lk/columns/A-balanced-tenancy-law-is-essential-for-Sri-Lanka-s-housing-future/4-788112",
     "ut": 1770677240.0,
-    "dir_path_unix": "data/articles/a-balanced-tenancy-law-i.fe54aa1f",
+    "dir_path_unix": "data/articles/a-balanced-tenancy-law-i.036f6f64",
     "time_str_formatted": "04:17 AM, Tuesday, February 10, 2026"
   },
   {
@@ -15988,17 +15988,17 @@
     "time_str_formatted": "06:34 AM, Friday, January 23, 2026"
   },
   {
-    "title": "America\u2019s coming war over AI regulation",
-    "url": "https://www.technologyreview.com/2026/01/23/1131559/americas-coming-war-over-ai-regulation/",
-    "ut": 1769124600.0,
-    "dir_path_unix": "data/articles/america-s-coming-war-ove.fd6ec8b9",
-    "time_str_formatted": "05:00 AM, Friday, January 23, 2026"
-  },
-  {
     "title": "Measles is surging in the US. Wastewater tracking could help.",
     "url": "https://www.technologyreview.com/2026/01/23/1131698/measles-surging-us-wastewater-tracking/",
     "ut": 1769124600.0,
     "dir_path_unix": "data/articles/measles-is-surging-in-th.feef9c5d",
+    "time_str_formatted": "05:00 AM, Friday, January 23, 2026"
+  },
+  {
+    "title": "America\u2019s coming war over AI regulation",
+    "url": "https://www.technologyreview.com/2026/01/23/1131559/americas-coming-war-over-ai-regulation/",
+    "ut": 1769124600.0,
+    "dir_path_unix": "data/articles/america-s-coming-war-ove.fd6ec8b9",
     "time_str_formatted": "05:00 AM, Friday, January 23, 2026"
   },
   {
@@ -16255,16 +16255,16 @@
   },
   {
     "title": "The legacy Iqbal Athas left behind",
-    "url": "https://www.ft.lk/opinion/The-legacy-Iqbal-Athas-left-behind/14-787040",
+    "url": "https://www.ft.lk/columns/The-legacy-Iqbal-Athas-left-behind/4-787040",
     "ut": 1768589127.0,
-    "dir_path_unix": "data/articles/the-legacy-iqbal-athas-l.805035b1",
+    "dir_path_unix": "data/articles/the-legacy-iqbal-athas-l.ea31a4c4",
     "time_str_formatted": "12:15 AM, Saturday, January 17, 2026"
   },
   {
     "title": "The legacy Iqbal Athas left behind",
-    "url": "https://www.ft.lk/columns/The-legacy-Iqbal-Athas-left-behind/4-787040",
+    "url": "https://www.ft.lk/opinion/The-legacy-Iqbal-Athas-left-behind/14-787040",
     "ut": 1768589127.0,
-    "dir_path_unix": "data/articles/the-legacy-iqbal-athas-l.ea31a4c4",
+    "dir_path_unix": "data/articles/the-legacy-iqbal-athas-l.805035b1",
     "time_str_formatted": "12:15 AM, Saturday, January 17, 2026"
   },
   {
@@ -16443,10 +16443,10 @@
     "time_str_formatted": "12:01 PM, Monday, January 12, 2026"
   },
   {
-    "title": "10 Breakthrough Technologies 2026",
-    "url": "https://www.technologyreview.com/2026/01/12/1130697/10-breakthrough-technologies-2026/",
+    "title": "The astronaut training tourists to fly in the world\u2019s first commercial space station",
+    "url": "https://www.technologyreview.com/2026/01/12/1130817/vast-astronaut-drew-feustel-nasa-space-station/",
     "ut": 1768178700.0,
-    "dir_path_unix": "data/articles/10-breakthrough-technolo.9c767a96",
+    "dir_path_unix": "data/articles/the-astronaut-training-t.e26ba6d4",
     "time_str_formatted": "06:15 AM, Monday, January 12, 2026"
   },
   {
@@ -16457,24 +16457,17 @@
     "time_str_formatted": "06:15 AM, Monday, January 12, 2026"
   },
   {
-    "title": "The astronaut training tourists to fly in the world\u2019s first commercial space station",
-    "url": "https://www.technologyreview.com/2026/01/12/1130817/vast-astronaut-drew-feustel-nasa-space-station/",
+    "title": "10 Breakthrough Technologies 2026",
+    "url": "https://www.technologyreview.com/2026/01/12/1130697/10-breakthrough-technologies-2026/",
     "ut": 1768178700.0,
-    "dir_path_unix": "data/articles/the-astronaut-training-t.e26ba6d4",
+    "dir_path_unix": "data/articles/10-breakthrough-technolo.9c767a96",
     "time_str_formatted": "06:15 AM, Monday, January 12, 2026"
   },
   {
-    "title": "Meet the new biologists treating LLMs like aliens",
-    "url": "https://www.technologyreview.com/2026/01/12/1129782/ai-large-language-models-biology-alien-autopsy/",
+    "title": "How next-generation nuclear reactors break out of the 20th-century blueprint",
+    "url": "https://www.technologyreview.com/2026/01/12/1129797/next-generation-nuclear-reactors-power-energy/",
     "ut": 1768177800.0,
-    "dir_path_unix": "data/articles/meet-the-new-biologists.7073e90a",
-    "time_str_formatted": "06:00 AM, Monday, January 12, 2026"
-  },
-  {
-    "title": "Sodium-ion batteries: 10 Breakthrough Technologies 2026",
-    "url": "https://www.technologyreview.com/2026/01/12/1129991/sodium-ion-batteries-2026-breakthrough-technology/",
-    "ut": 1768177800.0,
-    "dir_path_unix": "data/articles/sodium-ion-batteries-10.2ee6f0f5",
+    "dir_path_unix": "data/articles/how-next-generation-nucl.a9a39017",
     "time_str_formatted": "06:00 AM, Monday, January 12, 2026"
   },
   {
@@ -16485,6 +16478,13 @@
     "time_str_formatted": "06:00 AM, Monday, January 12, 2026"
   },
   {
+    "title": "Sodium-ion batteries: 10 Breakthrough Technologies 2026",
+    "url": "https://www.technologyreview.com/2026/01/12/1129991/sodium-ion-batteries-2026-breakthrough-technology/",
+    "ut": 1768177800.0,
+    "dir_path_unix": "data/articles/sodium-ion-batteries-10.2ee6f0f5",
+    "time_str_formatted": "06:00 AM, Monday, January 12, 2026"
+  },
+  {
     "title": "Embryo scoring: 10 Breakthrough Technologies 2026",
     "url": "https://www.technologyreview.com/2026/01/12/1130011/embryo-scoring-genetic-testing-2026-breakthrough-technology/",
     "ut": 1768177800.0,
@@ -16492,10 +16492,10 @@
     "time_str_formatted": "06:00 AM, Monday, January 12, 2026"
   },
   {
-    "title": "How next-generation nuclear reactors break out of the 20th-century blueprint",
-    "url": "https://www.technologyreview.com/2026/01/12/1129797/next-generation-nuclear-reactors-power-energy/",
+    "title": "Meet the new biologists treating LLMs like aliens",
+    "url": "https://www.technologyreview.com/2026/01/12/1129782/ai-large-language-models-biology-alien-autopsy/",
     "ut": 1768177800.0,
-    "dir_path_unix": "data/articles/how-next-generation-nucl.a9a39017",
+    "dir_path_unix": "data/articles/meet-the-new-biologists.7073e90a",
     "time_str_formatted": "06:00 AM, Monday, January 12, 2026"
   },
   {
@@ -16766,16 +16766,16 @@
   },
   {
     "title": "An open letter to Central Bank of Sri Lanka Governor Dr. Nandalal Weerasinghe",
-    "url": "https://www.ft.lk/columns/An-open-letter-to-Central-Bank-of-Sri-Lanka-Governor-Dr-Nandalal-Weerasinghe/4-786535",
+    "url": "https://www.ft.lk/opinion/An-open-letter-to-Central-Bank-of-Sri-Lanka-Governor-Dr-Nandalal-Weerasinghe/14-786535",
     "ut": 1767640513.0,
-    "dir_path_unix": "data/articles/an-open-letter-to-centra.5e45d540",
+    "dir_path_unix": "data/articles/an-open-letter-to-centra.f07b0a53",
     "time_str_formatted": "12:45 AM, Tuesday, January 06, 2026"
   },
   {
     "title": "An open letter to Central Bank of Sri Lanka Governor Dr. Nandalal Weerasinghe",
-    "url": "https://www.ft.lk/opinion/An-open-letter-to-Central-Bank-of-Sri-Lanka-Governor-Dr-Nandalal-Weerasinghe/14-786535",
+    "url": "https://www.ft.lk/columns/An-open-letter-to-Central-Bank-of-Sri-Lanka-Governor-Dr-Nandalal-Weerasinghe/4-786535",
     "ut": 1767640513.0,
-    "dir_path_unix": "data/articles/an-open-letter-to-centra.f07b0a53",
+    "dir_path_unix": "data/articles/an-open-letter-to-centra.5e45d540",
     "time_str_formatted": "12:45 AM, Tuesday, January 06, 2026"
   },
   {
@@ -16933,17 +16933,17 @@
     "time_str_formatted": "06:18 AM, Friday, January 02, 2026"
   },
   {
-    "title": "Job titles of the future: Head-transplant surgeon",
-    "url": "https://www.technologyreview.com/2026/01/02/1129416/head-transplant-surgeon-sergio-canavero-future-job/",
-    "ut": 1767313800.0,
-    "dir_path_unix": "data/articles/job-titles-of-the-future.27565234",
-    "time_str_formatted": "06:00 AM, Friday, January 02, 2026"
-  },
-  {
     "title": "3 things Will Douglas Heaven is into right now",
     "url": "https://www.technologyreview.com/2026/01/02/1129409/will-douglas-heaven-el-estepario-siberiano-ed-atkins-laura-jean-mckay/",
     "ut": 1767313800.0,
     "dir_path_unix": "data/articles/3-things-will-douglas-he.c51dea74",
+    "time_str_formatted": "06:00 AM, Friday, January 02, 2026"
+  },
+  {
+    "title": "Job titles of the future: Head-transplant surgeon",
+    "url": "https://www.technologyreview.com/2026/01/02/1129416/head-transplant-surgeon-sergio-canavero-future-job/",
+    "ut": 1767313800.0,
+    "dir_path_unix": "data/articles/job-titles-of-the-future.27565234",
     "time_str_formatted": "06:00 AM, Friday, January 02, 2026"
   },
   {
@@ -17116,16 +17116,16 @@
   },
   {
     "title": "Corporate criminal liability under the Anti-Corruption Act of 2023",
-    "url": "https://www.ft.lk/opinion/Corporate-criminal-liability-under-the-Anti-Corruption-Act-of-2023/14-786158",
+    "url": "https://www.ft.lk/columns/Corporate-criminal-liability-under-the-Anti-Corruption-Act-of-2023/4-786158",
     "ut": 1766956920.0,
-    "dir_path_unix": "data/articles/corporate-criminal-liabi.8fd606fb",
+    "dir_path_unix": "data/articles/corporate-criminal-liabi.9533ab74",
     "time_str_formatted": "02:52 AM, Monday, December 29, 2025"
   },
   {
     "title": "Corporate criminal liability under the Anti-Corruption Act of 2023",
-    "url": "https://www.ft.lk/columns/Corporate-criminal-liability-under-the-Anti-Corruption-Act-of-2023/4-786158",
+    "url": "https://www.ft.lk/opinion/Corporate-criminal-liability-under-the-Anti-Corruption-Act-of-2023/14-786158",
     "ut": 1766956920.0,
-    "dir_path_unix": "data/articles/corporate-criminal-liabi.9533ab74",
+    "dir_path_unix": "data/articles/corporate-criminal-liabi.8fd606fb",
     "time_str_formatted": "02:52 AM, Monday, December 29, 2025"
   },
   {
@@ -17234,17 +17234,17 @@
     "time_str_formatted": "06:51 AM, Wednesday, December 24, 2025"
   },
   {
-    "title": "Four bright spots in climate news in 2025",
-    "url": "https://www.technologyreview.com/2025/12/24/1130191/good-climate-news-2025/",
-    "ut": 1766536200.0,
-    "dir_path_unix": "data/articles/four-bright-spots-in-cli.c426a974",
-    "time_str_formatted": "06:00 AM, Wednesday, December 24, 2025"
-  },
-  {
     "title": "Meet the man hunting the spies in your smartphone",
     "url": "https://www.technologyreview.com/2025/12/24/1129294/ronald-deibert-citizen-lab-digital-threats-spies-cybersecurity/",
     "ut": 1766536200.0,
     "dir_path_unix": "data/articles/meet-the-man-hunting-the.da2bbf20",
+    "time_str_formatted": "06:00 AM, Wednesday, December 24, 2025"
+  },
+  {
+    "title": "Four bright spots in climate news in 2025",
+    "url": "https://www.technologyreview.com/2025/12/24/1130191/good-climate-news-2025/",
+    "ut": 1766536200.0,
+    "dir_path_unix": "data/articles/four-bright-spots-in-cli.c426a974",
     "time_str_formatted": "06:00 AM, Wednesday, December 24, 2025"
   },
   {
@@ -17640,6 +17640,13 @@
     "time_str_formatted": "05:35 AM, Monday, December 15, 2025"
   },
   {
+    "title": "The great AI hype correction of 2025",
+    "url": "https://www.technologyreview.com/2025/12/15/1129174/the-great-ai-hype-correction-of-2025/",
+    "ut": 1765755000.0,
+    "dir_path_unix": "data/articles/the-great-ai-hype-correc.fa144fed",
+    "time_str_formatted": "05:00 AM, Monday, December 15, 2025"
+  },
+  {
     "title": "The AI doomers feel undeterred",
     "url": "https://www.technologyreview.com/2025/12/15/1129171/the-ai-doomers-feel-undeterred/",
     "ut": 1765755000.0,
@@ -17665,13 +17672,6 @@
     "url": "https://www.technologyreview.com/2025/12/15/1128352/rise-of-ai-coding-developers-2026/",
     "ut": 1765755000.0,
     "dir_path_unix": "data/articles/ai-coding-is-now-everywh.c0e7ce1e",
-    "time_str_formatted": "05:00 AM, Monday, December 15, 2025"
-  },
-  {
-    "title": "The great AI hype correction of 2025",
-    "url": "https://www.technologyreview.com/2025/12/15/1129174/the-great-ai-hype-correction-of-2025/",
-    "ut": 1765755000.0,
-    "dir_path_unix": "data/articles/the-great-ai-hype-correc.fa144fed",
     "time_str_formatted": "05:00 AM, Monday, December 15, 2025"
   },
   {
@@ -17809,16 +17809,16 @@
   },
   {
     "title": "Then as farce, now as tragedy: The second coming of Microfinance and Credit Regulatory Authority",
-    "url": "https://www.ft.lk/opinion/Then-as-farce-now-as-tragedy-The-second-coming-of-Microfinance-and-Credit-Regulatory-Authority/14-785465",
+    "url": "https://www.ft.lk/columns/Then-as-farce-now-as-tragedy-The-second-coming-of-Microfinance-and-Credit-Regulatory-Authority/4-785465",
     "ut": 1765318866.0,
-    "dir_path_unix": "data/articles/then-as-farce-now-as-tra.5516a473",
+    "dir_path_unix": "data/articles/then-as-farce-now-as-tra.5b2a3984",
     "time_str_formatted": "03:51 AM, Wednesday, December 10, 2025"
   },
   {
     "title": "Then as farce, now as tragedy: The second coming of Microfinance and Credit Regulatory Authority",
-    "url": "https://www.ft.lk/columns/Then-as-farce-now-as-tragedy-The-second-coming-of-Microfinance-and-Credit-Regulatory-Authority/4-785465",
+    "url": "https://www.ft.lk/opinion/Then-as-farce-now-as-tragedy-The-second-coming-of-Microfinance-and-Credit-Regulatory-Authority/14-785465",
     "ut": 1765318866.0,
-    "dir_path_unix": "data/articles/then-as-farce-now-as-tra.5b2a3984",
+    "dir_path_unix": "data/articles/then-as-farce-now-as-tra.5516a473",
     "time_str_formatted": "03:51 AM, Wednesday, December 10, 2025"
   },
   {
@@ -18145,16 +18145,16 @@
   },
   {
     "title": "Cyclone Ditwah: A national tragedy and test of Sri Lanka\u2019s resolve",
-    "url": "https://www.ft.lk/columns/Cyclone-Ditwah-A-national-tragedy-and-test-of-Sri-Lanka-s-resolve/4-785128",
+    "url": "https://www.ft.lk/opinion/Cyclone-Ditwah-A-national-tragedy-and-test-of-Sri-Lanka-s-resolve/14-785128",
     "ut": 1764707038.0,
-    "dir_path_unix": "data/articles/cyclone-ditwah-a-nationa.29b3e6a5",
+    "dir_path_unix": "data/articles/cyclone-ditwah-a-nationa.30b226ba",
     "time_str_formatted": "01:53 AM, Wednesday, December 03, 2025"
   },
   {
     "title": "Cyclone Ditwah: A national tragedy and test of Sri Lanka\u2019s resolve",
-    "url": "https://www.ft.lk/opinion/Cyclone-Ditwah-A-national-tragedy-and-test-of-Sri-Lanka-s-resolve/14-785128",
+    "url": "https://www.ft.lk/columns/Cyclone-Ditwah-A-national-tragedy-and-test-of-Sri-Lanka-s-resolve/4-785128",
     "ut": 1764707038.0,
-    "dir_path_unix": "data/articles/cyclone-ditwah-a-nationa.30b226ba",
+    "dir_path_unix": "data/articles/cyclone-ditwah-a-nationa.29b3e6a5",
     "time_str_formatted": "01:53 AM, Wednesday, December 03, 2025"
   },
   {
@@ -18817,16 +18817,16 @@
   },
   {
     "title": "Unlocking economic constraints through Oil Palm cultivation",
-    "url": "https://www.ft.lk/opinion/Unlocking-economic-constraints-through-Oil-Palm-cultivation/14-784441",
+    "url": "https://www.ft.lk/columns/Unlocking-economic-constraints-through-Oil-Palm-cultivation/4-784441",
     "ut": 1763408818.0,
-    "dir_path_unix": "data/articles/unlocking-economic-const.6e5774b7",
+    "dir_path_unix": "data/articles/unlocking-economic-const.9b46ab6f",
     "time_str_formatted": "01:16 AM, Tuesday, November 18, 2025"
   },
   {
     "title": "Unlocking economic constraints through Oil Palm cultivation",
-    "url": "https://www.ft.lk/columns/Unlocking-economic-constraints-through-Oil-Palm-cultivation/4-784441",
+    "url": "https://www.ft.lk/opinion/Unlocking-economic-constraints-through-Oil-Palm-cultivation/14-784441",
     "ut": 1763408818.0,
-    "dir_path_unix": "data/articles/unlocking-economic-const.9b46ab6f",
+    "dir_path_unix": "data/articles/unlocking-economic-const.6e5774b7",
     "time_str_formatted": "01:16 AM, Tuesday, November 18, 2025"
   },
   {
@@ -19516,27 +19516,6 @@
     "time_str_formatted": "07:00 AM, Thursday, October 30, 2025"
   },
   {
-    "title": "What it\u2019s like to be in the middle of a conspiracy theory (according to a conspiracy theory\u00a0expert)",
-    "url": "https://www.technologyreview.com/2025/10/30/1126712/what-its-like-to-be-in-the-middle-of-a-conspiracy-theory-according-to-a-conspiracy-theory-expert/",
-    "ut": 1761784200.0,
-    "dir_path_unix": "data/articles/what-it-s-like-to-be-in.823a68da",
-    "time_str_formatted": "06:00 AM, Thursday, October 30, 2025"
-  },
-  {
-    "title": "Why it\u2019s so hard to bust the weather control conspiracy theory",
-    "url": "https://www.technologyreview.com/2025/10/30/1126467/weather-control-conspiracy-theory-cloud-seeding-floods/",
-    "ut": 1761784200.0,
-    "dir_path_unix": "data/articles/why-it-s-so-hard-to-bust.cf7be9f8",
-    "time_str_formatted": "06:00 AM, Thursday, October 30, 2025"
-  },
-  {
-    "title": "Why do so many people think the Fruit of the Loom logo had a cornucopia?",
-    "url": "https://www.technologyreview.com/2025/10/30/1126705/mandela-effect-fruit-of-the-loom-psychology/",
-    "ut": 1761784200.0,
-    "dir_path_unix": "data/articles/why-do-so-many-people-th.d3fed9a3",
-    "time_str_formatted": "06:00 AM, Thursday, October 30, 2025"
-  },
-  {
     "title": "How AGI became the most consequential conspiracy theory of our time",
     "url": "https://www.technologyreview.com/2025/10/30/1127057/agi-conspiracy-theory-artifcial-general-intelligence/",
     "ut": 1761784200.0,
@@ -19551,10 +19530,31 @@
     "time_str_formatted": "06:00 AM, Thursday, October 30, 2025"
   },
   {
+    "title": "What it\u2019s like to be in the middle of a conspiracy theory (according to a conspiracy theory\u00a0expert)",
+    "url": "https://www.technologyreview.com/2025/10/30/1126712/what-its-like-to-be-in-the-middle-of-a-conspiracy-theory-according-to-a-conspiracy-theory-expert/",
+    "ut": 1761784200.0,
+    "dir_path_unix": "data/articles/what-it-s-like-to-be-in.823a68da",
+    "time_str_formatted": "06:00 AM, Thursday, October 30, 2025"
+  },
+  {
+    "title": "Why it\u2019s so hard to bust the weather control conspiracy theory",
+    "url": "https://www.technologyreview.com/2025/10/30/1126467/weather-control-conspiracy-theory-cloud-seeding-floods/",
+    "ut": 1761784200.0,
+    "dir_path_unix": "data/articles/why-it-s-so-hard-to-bust.cf7be9f8",
+    "time_str_formatted": "06:00 AM, Thursday, October 30, 2025"
+  },
+  {
     "title": "How to help friends and family dig out of a conspiracy theory black hole",
     "url": "https://www.technologyreview.com/2025/10/30/1126839/how-to-help-friends-and-family-dig-out-of-a-conspiracy-theory-black-hole/",
     "ut": 1761784200.0,
     "dir_path_unix": "data/articles/how-to-help-friends-and.407c5648",
+    "time_str_formatted": "06:00 AM, Thursday, October 30, 2025"
+  },
+  {
+    "title": "Why do so many people think the Fruit of the Loom logo had a cornucopia?",
+    "url": "https://www.technologyreview.com/2025/10/30/1126705/mandela-effect-fruit-of-the-loom-psychology/",
+    "ut": 1761784200.0,
+    "dir_path_unix": "data/articles/why-do-so-many-people-th.d3fed9a3",
     "time_str_formatted": "06:00 AM, Thursday, October 30, 2025"
   },
   {
@@ -19656,17 +19656,17 @@
     "time_str_formatted": "05:00 AM, Tuesday, October 28, 2025"
   },
   {
-    "title": "\u0ba4\u0bae\u0bbf\u0bb4\u0bcd \u0ba8\u0b9f\u0bbf\u0b95\u0bb0\u0bcd \u0bb5\u0bbf\u0b9c\u0baf\u0bcd\u0baf\u0bc1\u0bae\u0bcd \u2018 \u0ba4\u0bbf\u0bb0\u0bbe\u0bb5\u0bbf\u0b9f\u0ba4\u0bcd \u2018 \u0ba4\u0bae\u0bbf\u0bb4\u0bcd\u0ba8\u0bbe\u0b9f\u0bcd\u0b9f\u0bbf\u0ba9\u0bcd \u0b9a\u0bbf\u0ba9\u0bbf\u0bae\u0bbe \u0b85\u0bb0\u0b9a\u0bbf\u0baf\u0bb2\u0bc1\u0bae\u0bcd",
-    "url": "https://dbsjeyaraj.com/dbsj/?p=86548",
-    "ut": 1761579030.0,
-    "dir_path_unix": "data/articles/\u0ba4\u0bae-\u0bb4-\u0ba8\u0b9f-\u0b95\u0bb0-\u0bb5-\u0b9c\u0baf-\u0baf-\u0bae-\u0ba4-\u0bb0.684ff5dd",
-    "time_str_formatted": "09:00 PM, Monday, October 27, 2025"
-  },
-  {
     "title": "\u0ba4\u0bae\u0bbf\u0bb4\u0bcd \u0ba8\u0b9f\u0bbf\u0b95\u0bb0\u0bcd \u0bb5\u0bbf\u0b9c\u0baf\u0bc1\u0bae\u0bcd \u2018 \u0ba4\u0bbf\u0bb0\u0bbe\u0bb5\u0bbf\u0b9f\u0ba4\u0bcd \u2018 \u0ba4\u0bae\u0bbf\u0bb4\u0bcd\u0ba8\u0bbe\u0b9f\u0bcd\u0b9f\u0bbf\u0ba9\u0bcd \u0b9a\u0bbf\u0ba9\u0bbf\u0bae\u0bbe \u0b85\u0bb0\u0b9a\u0bbf\u0baf\u0bb2\u0bc1\u0bae\u0bcd",
     "url": "https://dbsjeyaraj.com/dbsj/?p=86548",
     "ut": 1761579030.0,
     "dir_path_unix": "data/articles/\u0ba4\u0bae-\u0bb4-\u0ba8\u0b9f-\u0b95\u0bb0-\u0bb5-\u0b9c\u0baf-\u0bae-\u0ba4-\u0bb0-\u0bb5.684ff5dd",
+    "time_str_formatted": "09:00 PM, Monday, October 27, 2025"
+  },
+  {
+    "title": "\u0ba4\u0bae\u0bbf\u0bb4\u0bcd \u0ba8\u0b9f\u0bbf\u0b95\u0bb0\u0bcd \u0bb5\u0bbf\u0b9c\u0baf\u0bcd\u0baf\u0bc1\u0bae\u0bcd \u2018 \u0ba4\u0bbf\u0bb0\u0bbe\u0bb5\u0bbf\u0b9f\u0ba4\u0bcd \u2018 \u0ba4\u0bae\u0bbf\u0bb4\u0bcd\u0ba8\u0bbe\u0b9f\u0bcd\u0b9f\u0bbf\u0ba9\u0bcd \u0b9a\u0bbf\u0ba9\u0bbf\u0bae\u0bbe \u0b85\u0bb0\u0b9a\u0bbf\u0baf\u0bb2\u0bc1\u0bae\u0bcd",
+    "url": "https://dbsjeyaraj.com/dbsj/?p=86548",
+    "ut": 1761579030.0,
+    "dir_path_unix": "data/articles/\u0ba4\u0bae-\u0bb4-\u0ba8\u0b9f-\u0b95\u0bb0-\u0bb5-\u0b9c\u0baf-\u0baf-\u0bae-\u0ba4-\u0bb0.684ff5dd",
     "time_str_formatted": "09:00 PM, Monday, October 27, 2025"
   },
   {
@@ -19831,13 +19831,6 @@
     "time_str_formatted": "06:37 AM, Wednesday, October 22, 2025"
   },
   {
-    "title": "Job titles of the future: AI embryologist",
-    "url": "https://www.technologyreview.com/2025/10/22/1125367/ai-embryologist-reproduction-future-jobs/",
-    "ut": 1761093000.0,
-    "dir_path_unix": "data/articles/job-titles-of-the-future.db291889",
-    "time_str_formatted": "06:00 AM, Wednesday, October 22, 2025"
-  },
-  {
     "title": "Dispatch: Partying at one of Africa\u2019s largest AI gatherings",
     "url": "https://www.technologyreview.com/2025/10/22/1125361/africa-ai-policymaking-nyalleng-moorosi/",
     "ut": 1761093000.0,
@@ -19849,6 +19842,13 @@
     "url": "https://www.technologyreview.com/2025/10/22/1125356/3-things-stephanie-arnett/",
     "ut": 1761093000.0,
     "dir_path_unix": "data/articles/3-things-stephanie-arnet.ba15a242",
+    "time_str_formatted": "06:00 AM, Wednesday, October 22, 2025"
+  },
+  {
+    "title": "Job titles of the future: AI embryologist",
+    "url": "https://www.technologyreview.com/2025/10/22/1125367/ai-embryologist-reproduction-future-jobs/",
+    "ut": 1761093000.0,
+    "dir_path_unix": "data/articles/job-titles-of-the-future.db291889",
     "time_str_formatted": "06:00 AM, Wednesday, October 22, 2025"
   },
   {
@@ -20293,17 +20293,17 @@
     "time_str_formatted": "09:54 PM, Thursday, October 09, 2025"
   },
   {
-    "title": "3 takeaways about climate tech right now",
-    "url": "https://www.technologyreview.com/2025/10/09/1125302/3-takeaways-about-climate-tech-right-now/",
-    "ut": 1759969800.0,
-    "dir_path_unix": "data/articles/3-takeaways-about-climat.abfcad3c",
-    "time_str_formatted": "06:00 AM, Thursday, October 09, 2025"
-  },
-  {
     "title": "How healthy am I? My immunome knows the score.",
     "url": "https://www.technologyreview.com/2025/10/09/1125376/how-healthy-am-i-my-immunome-knows-the-score/",
     "ut": 1759969800.0,
     "dir_path_unix": "data/articles/how-healthy-am-i-my-immu.f7294031",
+    "time_str_formatted": "06:00 AM, Thursday, October 09, 2025"
+  },
+  {
+    "title": "3 takeaways about climate tech right now",
+    "url": "https://www.technologyreview.com/2025/10/09/1125302/3-takeaways-about-climate-tech-right-now/",
+    "ut": 1759969800.0,
+    "dir_path_unix": "data/articles/3-takeaways-about-climat.abfcad3c",
     "time_str_formatted": "06:00 AM, Thursday, October 09, 2025"
   },
   {
@@ -20412,24 +20412,10 @@
     "time_str_formatted": "06:45 AM, Monday, October 06, 2025"
   },
   {
-    "title": "How we picked promising climate tech companies in an especially unsettling year",
-    "url": "https://www.technologyreview.com/2025/10/06/1124275/2025-climate-tech-companies-to-watch-methodology/",
+    "title": "2025 Climate Tech Companies to Watch: Fervo Energy and its advanced geothermal power plants",
+    "url": "https://www.technologyreview.com/2025/10/06/1124292/2025-climate-tech-companies-to-watch-fervo-energy-advanced-geothermal-power-plants/",
     "ut": 1759713300.0,
-    "dir_path_unix": "data/articles/how-we-picked-promising.b5e1f7cf",
-    "time_str_formatted": "06:45 AM, Monday, October 06, 2025"
-  },
-  {
-    "title": "Bill Gates: Our best weapon against climate change is ingenuity",
-    "url": "https://www.technologyreview.com/2025/10/06/1124265/bill-gates-ingenuity-climate-change-tech-investment/",
-    "ut": 1759713300.0,
-    "dir_path_unix": "data/articles/bill-gates-our-best-weap.8906ce7e",
-    "time_str_formatted": "06:45 AM, Monday, October 06, 2025"
-  },
-  {
-    "title": "2025 Climate Tech Companies to Watch: Redwood Materials and its new AI microgrids",
-    "url": "https://www.technologyreview.com/2025/10/06/1124296/2025-climate-tech-companies-to-watch-redwood-materials-ai-microgrids/",
-    "ut": 1759713300.0,
-    "dir_path_unix": "data/articles/2025-climate-tech-compan.ff075f79",
+    "dir_path_unix": "data/articles/2025-climate-tech-compan.02418e84",
     "time_str_formatted": "06:45 AM, Monday, October 06, 2025"
   },
   {
@@ -20440,10 +20426,24 @@
     "time_str_formatted": "06:45 AM, Monday, October 06, 2025"
   },
   {
-    "title": "2025 Climate Tech Companies to Watch: Fervo Energy and its advanced geothermal power plants",
-    "url": "https://www.technologyreview.com/2025/10/06/1124292/2025-climate-tech-companies-to-watch-fervo-energy-advanced-geothermal-power-plants/",
+    "title": "2025 Climate Tech Companies to Watch: Redwood Materials and its new AI microgrids",
+    "url": "https://www.technologyreview.com/2025/10/06/1124296/2025-climate-tech-companies-to-watch-redwood-materials-ai-microgrids/",
     "ut": 1759713300.0,
-    "dir_path_unix": "data/articles/2025-climate-tech-compan.02418e84",
+    "dir_path_unix": "data/articles/2025-climate-tech-compan.ff075f79",
+    "time_str_formatted": "06:45 AM, Monday, October 06, 2025"
+  },
+  {
+    "title": "Bill Gates: Our best weapon against climate change is ingenuity",
+    "url": "https://www.technologyreview.com/2025/10/06/1124265/bill-gates-ingenuity-climate-change-tech-investment/",
+    "ut": 1759713300.0,
+    "dir_path_unix": "data/articles/bill-gates-our-best-weap.8906ce7e",
+    "time_str_formatted": "06:45 AM, Monday, October 06, 2025"
+  },
+  {
+    "title": "How we picked promising climate tech companies in an especially unsettling year",
+    "url": "https://www.technologyreview.com/2025/10/06/1124275/2025-climate-tech-companies-to-watch-methodology/",
+    "ut": 1759713300.0,
+    "dir_path_unix": "data/articles/how-we-picked-promising.b5e1f7cf",
     "time_str_formatted": "06:45 AM, Monday, October 06, 2025"
   },
   {
@@ -20805,16 +20805,16 @@
   },
   {
     "title": "NPP Government\u2019s shamelessness over Gaza",
-    "url": "https://www.ft.lk/columns/NPP-Government-s-shamelessness-over-Gaza/4-782108",
+    "url": "https://www.ft.lk/opinion/NPP-Government-s-shamelessness-over-Gaza/14-782108",
     "ut": 1758662971.0,
-    "dir_path_unix": "data/articles/npp-government-s-shamele.8da6909f",
+    "dir_path_unix": "data/articles/npp-government-s-shamele.133bc5cc",
     "time_str_formatted": "02:59 AM, Wednesday, September 24, 2025"
   },
   {
     "title": "NPP Government\u2019s shamelessness over Gaza",
-    "url": "https://www.ft.lk/opinion/NPP-Government-s-shamelessness-over-Gaza/14-782108",
+    "url": "https://www.ft.lk/columns/NPP-Government-s-shamelessness-over-Gaza/4-782108",
     "ut": 1758662971.0,
-    "dir_path_unix": "data/articles/npp-government-s-shamele.133bc5cc",
+    "dir_path_unix": "data/articles/npp-government-s-shamele.8da6909f",
     "time_str_formatted": "02:59 AM, Wednesday, September 24, 2025"
   },
   {
@@ -21617,16 +21617,16 @@
   },
   {
     "title": "Sri Lanka\u2019s automobile market: Subliminal economic bubble?",
-    "url": "https://www.ft.lk/columns/Sri-Lanka-s-automobile-market-Subliminal-economic-bubble/4-781084",
+    "url": "https://www.ft.lk/opinion/Sri-Lanka-s-automobile-market-Subliminal-economic-bubble/14-781084",
     "ut": 1756755171.0,
-    "dir_path_unix": "data/articles/sri-lanka-s-automobile-m.a5877bb7",
+    "dir_path_unix": "data/articles/sri-lanka-s-automobile-m.e7d4d953",
     "time_str_formatted": "01:02 AM, Tuesday, September 02, 2025"
   },
   {
     "title": "Sri Lanka\u2019s automobile market: Subliminal economic bubble?",
-    "url": "https://www.ft.lk/opinion/Sri-Lanka-s-automobile-market-Subliminal-economic-bubble/14-781084",
+    "url": "https://www.ft.lk/columns/Sri-Lanka-s-automobile-market-Subliminal-economic-bubble/4-781084",
     "ut": 1756755171.0,
-    "dir_path_unix": "data/articles/sri-lanka-s-automobile-m.e7d4d953",
+    "dir_path_unix": "data/articles/sri-lanka-s-automobile-m.a5877bb7",
     "time_str_formatted": "01:02 AM, Tuesday, September 02, 2025"
   },
   {
@@ -21812,17 +21812,17 @@
     "time_str_formatted": "06:00 PM, Thursday, August 28, 2025"
   },
   {
-    "title": "Google\u2019s still not giving us the full picture on AI energy use",
-    "url": "https://www.technologyreview.com/2025/08/28/1122685/ai-energy-use-gemini/",
-    "ut": 1756341000.0,
-    "dir_path_unix": "data/articles/google-s-still-not-givin.c7a412d3",
-    "time_str_formatted": "06:00 AM, Thursday, August 28, 2025"
-  },
-  {
     "title": "3 problems with Google\u2019s AI energy use data",
     "url": "https://www.technologyreview.com/2025/08/28/1122685/ai-energy-use-gemini/",
     "ut": 1756341000.0,
     "dir_path_unix": "data/articles/3-problems-with-google-s.c7a412d3",
+    "time_str_formatted": "06:00 AM, Thursday, August 28, 2025"
+  },
+  {
+    "title": "Google\u2019s still not giving us the full picture on AI energy use",
+    "url": "https://www.technologyreview.com/2025/08/28/1122685/ai-energy-use-gemini/",
+    "ut": 1756341000.0,
+    "dir_path_unix": "data/articles/google-s-still-not-givin.c7a412d3",
     "time_str_formatted": "06:00 AM, Thursday, August 28, 2025"
   },
   {
@@ -22016,16 +22016,16 @@
   },
   {
     "title": "Development surge in Peninsula India: Lessons for Sri Lanka",
-    "url": "https://www.ft.lk/opinion/Development-surge-in-Peninsula-India-Lessons-for-Sri-Lanka/14-780689",
+    "url": "https://www.ft.lk/columns/Development-surge-in-Peninsula-India-Lessons-for-Sri-Lanka/4-780689",
     "ut": 1756064028.0,
-    "dir_path_unix": "data/articles/development-surge-in-pen.552e4625",
+    "dir_path_unix": "data/articles/development-surge-in-pen.70d16e18",
     "time_str_formatted": "01:03 AM, Monday, August 25, 2025"
   },
   {
     "title": "Development surge in Peninsula India: Lessons for Sri Lanka",
-    "url": "https://www.ft.lk/columns/Development-surge-in-Peninsula-India-Lessons-for-Sri-Lanka/4-780689",
+    "url": "https://www.ft.lk/opinion/Development-surge-in-Peninsula-India-Lessons-for-Sri-Lanka/14-780689",
     "ut": 1756064028.0,
-    "dir_path_unix": "data/articles/development-surge-in-pen.70d16e18",
+    "dir_path_unix": "data/articles/development-surge-in-pen.552e4625",
     "time_str_formatted": "01:03 AM, Monday, August 25, 2025"
   },
   {
@@ -22379,17 +22379,17 @@
     "time_str_formatted": "06:18 PM, Friday, August 15, 2025"
   },
   {
-    "title": "Why GPT-4o\u2019s sudden shutdown left people grieving",
-    "url": "https://www.technologyreview.com/2025/08/15/1121900/gpt4o-grief-ai-companion/",
-    "ut": 1755219863.0,
-    "dir_path_unix": "data/articles/why-gpt-4o-s-sudden-shut.e9aedd9d",
-    "time_str_formatted": "06:34 AM, Friday, August 15, 2025"
-  },
-  {
     "title": "Losing GPT-4o sent some people into mourning. That was predictable.",
     "url": "https://www.technologyreview.com/2025/08/15/1121900/gpt4o-grief-ai-companion/",
     "ut": 1755219863.0,
     "dir_path_unix": "data/articles/losing-gpt-4o-sent-some.e9aedd9d",
+    "time_str_formatted": "06:34 AM, Friday, August 15, 2025"
+  },
+  {
+    "title": "Why GPT-4o\u2019s sudden shutdown left people grieving",
+    "url": "https://www.technologyreview.com/2025/08/15/1121900/gpt4o-grief-ai-companion/",
+    "ut": 1755219863.0,
+    "dir_path_unix": "data/articles/why-gpt-4o-s-sudden-shut.e9aedd9d",
     "time_str_formatted": "06:34 AM, Friday, August 15, 2025"
   },
   {
@@ -22400,17 +22400,17 @@
     "time_str_formatted": "06:00 AM, Friday, August 15, 2025"
   },
   {
-    "title": "Why US federal health agencies are abandoning mRNA vaccines",
-    "url": "https://www.technologyreview.com/2025/08/15/1121885/why-us-federal-health-agencies-are-abandoning-mrna-vaccines/",
-    "ut": 1755214200.0,
-    "dir_path_unix": "data/articles/why-us-federal-health-ag.0310f62c",
-    "time_str_formatted": "05:00 AM, Friday, August 15, 2025"
-  },
-  {
     "title": "Taiwan\u2019s \u201csilicon shield\u201d could be weakening",
     "url": "https://www.technologyreview.com/2025/08/15/1121358/taiwan-silicon-shield-tsmc-china-chip-manufacturing/",
     "ut": 1755214200.0,
     "dir_path_unix": "data/articles/taiwan-s-silicon-shield.698cf911",
+    "time_str_formatted": "05:00 AM, Friday, August 15, 2025"
+  },
+  {
+    "title": "Why US federal health agencies are abandoning mRNA vaccines",
+    "url": "https://www.technologyreview.com/2025/08/15/1121885/why-us-federal-health-agencies-are-abandoning-mrna-vaccines/",
+    "ut": 1755214200.0,
+    "dir_path_unix": "data/articles/why-us-federal-health-ag.0310f62c",
     "time_str_formatted": "05:00 AM, Friday, August 15, 2025"
   },
   {
@@ -23023,17 +23023,17 @@
     "time_str_formatted": "01:18 PM, Tuesday, July 29, 2025"
   },
   {
-    "title": "What you may have missed about Trump\u2019s AI Action Plan",
-    "url": "https://www.technologyreview.com/2025/07/29/1120760/what-you-may-have-missed-about-trumps-ai-action-plan/",
-    "ut": 1753745400.0,
-    "dir_path_unix": "data/articles/what-you-may-have-missed.5fa3af75",
-    "time_str_formatted": "05:00 AM, Tuesday, July 29, 2025"
-  },
-  {
     "title": "This startup wants to use the Earth as a massive battery",
     "url": "https://www.technologyreview.com/2025/07/29/1120765/earth-battery-quidnet/",
     "ut": 1753745400.0,
     "dir_path_unix": "data/articles/this-startup-wants-to-us.fb3f483a",
+    "time_str_formatted": "05:00 AM, Tuesday, July 29, 2025"
+  },
+  {
+    "title": "What you may have missed about Trump\u2019s AI Action Plan",
+    "url": "https://www.technologyreview.com/2025/07/29/1120760/what-you-may-have-missed-about-trumps-ai-action-plan/",
+    "ut": 1753745400.0,
+    "dir_path_unix": "data/articles/what-you-may-have-missed.5fa3af75",
     "time_str_formatted": "05:00 AM, Tuesday, July 29, 2025"
   },
   {
@@ -23156,17 +23156,17 @@
     "time_str_formatted": "10:59 PM, Friday, July 25, 2025"
   },
   {
-    "title": "The deadly saga of the controversial gene therapy Elevidys",
-    "url": "https://www.technologyreview.com/2025/07/25/1120621/deadly-saga-controversial-gene-therapy-elevidys/",
-    "ut": 1753399800.0,
-    "dir_path_unix": "data/articles/the-deadly-saga-of-the-c.18dd488b",
-    "time_str_formatted": "05:00 AM, Friday, July 25, 2025"
-  },
-  {
     "title": "How nonprofits and academia are stepping up to salvage US climate programs",
     "url": "https://www.technologyreview.com/2025/07/25/1120636/how-nonprofits-and-academia-are-stepping-up-to-salvage-us-climate-programs/",
     "ut": 1753399800.0,
     "dir_path_unix": "data/articles/how-nonprofits-and-acade.6e0e9a07",
+    "time_str_formatted": "05:00 AM, Friday, July 25, 2025"
+  },
+  {
+    "title": "The deadly saga of the controversial gene therapy Elevidys",
+    "url": "https://www.technologyreview.com/2025/07/25/1120621/deadly-saga-controversial-gene-therapy-elevidys/",
+    "ut": 1753399800.0,
+    "dir_path_unix": "data/articles/the-deadly-saga-of-the-c.18dd488b",
     "time_str_formatted": "05:00 AM, Friday, July 25, 2025"
   },
   {
@@ -23409,16 +23409,16 @@
   },
   {
     "title": "Apology accepted, second visit against consensus view",
-    "url": "https://www.ft.lk/opinion/Apology-accepted-second-visit-against-consensus-view/14-779186",
+    "url": "https://www.ft.lk/columns/Apology-accepted-second-visit-against-consensus-view/4-779186",
     "ut": 1752862465.0,
-    "dir_path_unix": "data/articles/apology-accepted-second.583f1091",
+    "dir_path_unix": "data/articles/apology-accepted-second.bed15b53",
     "time_str_formatted": "11:44 PM, Friday, July 18, 2025"
   },
   {
     "title": "Apology accepted, second visit against consensus view",
-    "url": "https://www.ft.lk/columns/Apology-accepted-second-visit-against-consensus-view/4-779186",
+    "url": "https://www.ft.lk/opinion/Apology-accepted-second-visit-against-consensus-view/14-779186",
     "ut": 1752862465.0,
-    "dir_path_unix": "data/articles/apology-accepted-second.bed15b53",
+    "dir_path_unix": "data/articles/apology-accepted-second.583f1091",
     "time_str_formatted": "11:44 PM, Friday, July 18, 2025"
   },
   {
@@ -24396,16 +24396,16 @@
   },
   {
     "title": "Pink yeast: Natural and effective way to improve Sri Lankan tea",
-    "url": "https://www.ft.lk/opinion/Pink-yeast-Natural-and-effective-way-to-improve-Sri-Lankan-tea/14-778179",
+    "url": "https://www.ft.lk/columns/Pink-yeast-Natural-and-effective-way-to-improve-Sri-Lankan-tea/4-778179",
     "ut": 1750892503.0,
-    "dir_path_unix": "data/articles/pink-yeast-natural-and-e.9150c8b2",
+    "dir_path_unix": "data/articles/pink-yeast-natural-and-e.13d0f270",
     "time_str_formatted": "04:31 AM, Thursday, June 26, 2025"
   },
   {
     "title": "Pink yeast: Natural and effective way to improve Sri Lankan tea",
-    "url": "https://www.ft.lk/columns/Pink-yeast-Natural-and-effective-way-to-improve-Sri-Lankan-tea/4-778179",
+    "url": "https://www.ft.lk/opinion/Pink-yeast-Natural-and-effective-way-to-improve-Sri-Lankan-tea/14-778179",
     "ut": 1750892503.0,
-    "dir_path_unix": "data/articles/pink-yeast-natural-and-e.13d0f270",
+    "dir_path_unix": "data/articles/pink-yeast-natural-and-e.9150c8b2",
     "time_str_formatted": "04:31 AM, Thursday, June 26, 2025"
   },
   {
@@ -25089,16 +25089,16 @@
   },
   {
     "title": "Electricity Act amendments: Reversing reform",
-    "url": "https://www.ft.lk/columns/Electricity-Act-amendments-Reversing-reform/4-777559",
+    "url": "https://www.ft.lk/opinion/Electricity-Act-amendments-Reversing-reform/14-777559",
     "ut": 1749581504.0,
-    "dir_path_unix": "data/articles/electricity-act-amendmen.90df2512",
+    "dir_path_unix": "data/articles/electricity-act-amendmen.f536c475",
     "time_str_formatted": "12:21 AM, Wednesday, June 11, 2025"
   },
   {
     "title": "Electricity Act amendments: Reversing reform",
-    "url": "https://www.ft.lk/opinion/Electricity-Act-amendments-Reversing-reform/14-777559",
+    "url": "https://www.ft.lk/columns/Electricity-Act-amendments-Reversing-reform/4-777559",
     "ut": 1749581504.0,
-    "dir_path_unix": "data/articles/electricity-act-amendmen.f536c475",
+    "dir_path_unix": "data/articles/electricity-act-amendmen.90df2512",
     "time_str_formatted": "12:21 AM, Wednesday, June 11, 2025"
   },
   {
@@ -25956,17 +25956,10 @@
     "time_str_formatted": "06:00 PM, Tuesday, May 20, 2025"
   },
   {
-    "title": "We did the math on AI\u2019s energy footprint. Here\u2019s the story you haven\u2019t heard.",
-    "url": "https://www.technologyreview.com/2025/05/20/1116327/ai-energy-usage-climate-footprint-big-tech/",
+    "title": "AI could keep us dependent on natural gas for decades to come",
+    "url": "https://www.technologyreview.com/2025/05/20/1116272/ai-natural-gas-data-centers-energy-power-plants/",
     "ut": 1747697400.0,
-    "dir_path_unix": "data/articles/we-did-the-math-on-ai-s.e5d5411d",
-    "time_str_formatted": "05:00 AM, Tuesday, May 20, 2025"
-  },
-  {
-    "title": "Four reasons to be optimistic about AI\u2019s energy usage",
-    "url": "https://www.technologyreview.com/2025/05/20/1116337/ai-energy-use-optimism/",
-    "ut": 1747697400.0,
-    "dir_path_unix": "data/articles/four-reasons-to-be-optim.2efc1e9a",
+    "dir_path_unix": "data/articles/ai-could-keep-us-depende.db4fddb0",
     "time_str_formatted": "05:00 AM, Tuesday, May 20, 2025"
   },
   {
@@ -25977,13 +25970,6 @@
     "time_str_formatted": "05:00 AM, Tuesday, May 20, 2025"
   },
   {
-    "title": "The data center boom in the desert",
-    "url": "https://www.technologyreview.com/2025/05/20/1116287/ai-data-centers-nevada-water-reno-computing-environmental-impact/",
-    "ut": 1747697400.0,
-    "dir_path_unix": "data/articles/the-data-center-boom-in.e811dc3d",
-    "time_str_formatted": "05:00 AM, Tuesday, May 20, 2025"
-  },
-  {
     "title": "Everything you need to know about estimating AI\u2019s energy and emissions burden",
     "url": "https://www.technologyreview.com/2025/05/20/1116331/ai-energy-demand-methodology/",
     "ut": 1747697400.0,
@@ -25991,10 +25977,24 @@
     "time_str_formatted": "05:00 AM, Tuesday, May 20, 2025"
   },
   {
-    "title": "AI could keep us dependent on natural gas for decades to come",
-    "url": "https://www.technologyreview.com/2025/05/20/1116272/ai-natural-gas-data-centers-energy-power-plants/",
+    "title": "We did the math on AI\u2019s energy footprint. Here\u2019s the story you haven\u2019t heard.",
+    "url": "https://www.technologyreview.com/2025/05/20/1116327/ai-energy-usage-climate-footprint-big-tech/",
     "ut": 1747697400.0,
-    "dir_path_unix": "data/articles/ai-could-keep-us-depende.db4fddb0",
+    "dir_path_unix": "data/articles/we-did-the-math-on-ai-s.e5d5411d",
+    "time_str_formatted": "05:00 AM, Tuesday, May 20, 2025"
+  },
+  {
+    "title": "The data center boom in the desert",
+    "url": "https://www.technologyreview.com/2025/05/20/1116287/ai-data-centers-nevada-water-reno-computing-environmental-impact/",
+    "ut": 1747697400.0,
+    "dir_path_unix": "data/articles/the-data-center-boom-in.e811dc3d",
+    "time_str_formatted": "05:00 AM, Tuesday, May 20, 2025"
+  },
+  {
+    "title": "Four reasons to be optimistic about AI\u2019s energy usage",
+    "url": "https://www.technologyreview.com/2025/05/20/1116337/ai-energy-use-optimism/",
+    "ut": 1747697400.0,
+    "dir_path_unix": "data/articles/four-reasons-to-be-optim.2efc1e9a",
     "time_str_formatted": "05:00 AM, Tuesday, May 20, 2025"
   },
   {
@@ -26195,16 +26195,16 @@
   },
   {
     "title": "Sri Lanka energy crisis: The future",
-    "url": "https://www.ft.lk/columns/Sri-Lanka-energy-crisis-The-future/4-776469",
+    "url": "https://www.ft.lk/opinion/Sri-Lanka-energy-crisis-The-future/14-776469",
     "ut": 1747253103.0,
-    "dir_path_unix": "data/articles/sri-lanka-energy-crisis.e1e78b80",
+    "dir_path_unix": "data/articles/sri-lanka-energy-crisis.7bc0f3c9",
     "time_str_formatted": "01:35 AM, Thursday, May 15, 2025"
   },
   {
     "title": "Sri Lanka energy crisis: The future",
-    "url": "https://www.ft.lk/opinion/Sri-Lanka-energy-crisis-The-future/14-776469",
+    "url": "https://www.ft.lk/columns/Sri-Lanka-energy-crisis-The-future/4-776469",
     "ut": 1747253103.0,
-    "dir_path_unix": "data/articles/sri-lanka-energy-crisis.7bc0f3c9",
+    "dir_path_unix": "data/articles/sri-lanka-energy-crisis.e1e78b80",
     "time_str_formatted": "01:35 AM, Thursday, May 15, 2025"
   },
   {
@@ -26369,6 +26369,13 @@
     "time_str_formatted": "12:58 PM, Thursday, May 08, 2025"
   },
   {
+    "title": "How to build a better AI benchmark",
+    "url": "https://www.technologyreview.com/2025/05/08/1116192/how-to-build-a-better-ai-benchmark/",
+    "ut": 1746660600.0,
+    "dir_path_unix": "data/articles/how-to-build-a-better-ai.763a0b71",
+    "time_str_formatted": "05:00 AM, Thursday, May 08, 2025"
+  },
+  {
     "title": "What Spain\u2019s blackout says about the grid",
     "url": "https://www.technologyreview.com/2025/05/08/1116166/spain-blackout-grid/",
     "ut": 1746660600.0,
@@ -26380,13 +26387,6 @@
     "url": "https://www.technologyreview.com/2025/05/08/1116166/spain-blackout-grid/",
     "ut": 1746660600.0,
     "dir_path_unix": "data/articles/did-solar-power-cause-sp.f69b11f8",
-    "time_str_formatted": "05:00 AM, Thursday, May 08, 2025"
-  },
-  {
-    "title": "How to build a better AI benchmark",
-    "url": "https://www.technologyreview.com/2025/05/08/1116192/how-to-build-a-better-ai-benchmark/",
-    "ut": 1746660600.0,
-    "dir_path_unix": "data/articles/how-to-build-a-better-ai.763a0b71",
     "time_str_formatted": "05:00 AM, Thursday, May 08, 2025"
   },
   {
@@ -26825,16 +26825,16 @@
   },
   {
     "title": "Power of minimalism in a consumer society",
-    "url": "https://www.ft.lk/columns/Power-of-minimalism-in-a-consumer-society/4-775937",
+    "url": "https://www.ft.lk/opinion/Power-of-minimalism-in-a-consumer-society/14-775937",
     "ut": 1745869555.0,
-    "dir_path_unix": "data/articles/power-of-minimalism-in-a.fa538841",
+    "dir_path_unix": "data/articles/power-of-minimalism-in-a.751bf34c",
     "time_str_formatted": "01:15 AM, Tuesday, April 29, 2025"
   },
   {
     "title": "Power of minimalism in a consumer society",
-    "url": "https://www.ft.lk/opinion/Power-of-minimalism-in-a-consumer-society/14-775937",
+    "url": "https://www.ft.lk/columns/Power-of-minimalism-in-a-consumer-society/4-775937",
     "ut": 1745869555.0,
-    "dir_path_unix": "data/articles/power-of-minimalism-in-a.751bf34c",
+    "dir_path_unix": "data/articles/power-of-minimalism-in-a.fa538841",
     "time_str_formatted": "01:15 AM, Tuesday, April 29, 2025"
   },
   {
@@ -27195,13 +27195,6 @@
     "time_str_formatted": "06:00 AM, Monday, April 21, 2025"
   },
   {
-    "title": "The quest to build islands with ocean currents in the Maldives",
-    "url": "https://www.technologyreview.com/2025/04/21/1114759/maldives-erosion-climate-dredging/",
-    "ut": 1745191800.0,
-    "dir_path_unix": "data/articles/the-quest-to-build-islan.e6dfded4",
-    "time_str_formatted": "05:00 AM, Monday, April 21, 2025"
-  },
-  {
     "title": "$8 billion of US climate tech projects have been canceled so far in 2025",
     "url": "https://www.technologyreview.com/2025/04/21/1115511/canceled-climate-tech-projects/",
     "ut": 1745191800.0,
@@ -27213,6 +27206,13 @@
     "url": "https://www.technologyreview.com/2025/04/21/1115518/yahoo-will-give-millions-to-a-settlement-fund-for-chinese-dissidents-decades-after-exposing-user-data/",
     "ut": 1745191800.0,
     "dir_path_unix": "data/articles/yahoo-will-give-millions.b6addfab",
+    "time_str_formatted": "05:00 AM, Monday, April 21, 2025"
+  },
+  {
+    "title": "The quest to build islands with ocean currents in the Maldives",
+    "url": "https://www.technologyreview.com/2025/04/21/1114759/maldives-erosion-climate-dredging/",
+    "ut": 1745191800.0,
+    "dir_path_unix": "data/articles/the-quest-to-build-islan.e6dfded4",
     "time_str_formatted": "05:00 AM, Monday, April 21, 2025"
   },
   {
@@ -27279,6 +27279,13 @@
     "time_str_formatted": "05:01 AM, Friday, April 18, 2025"
   },
   {
+    "title": "The world\u2019s biggest space-based radar will measure Earth\u2019s forests from orbit",
+    "url": "https://www.technologyreview.com/2025/04/18/1115388/esa-airbus-biomass-mission-measure-earths-forests-from-orbit/",
+    "ut": 1744932600.0,
+    "dir_path_unix": "data/articles/the-world-s-biggest-spac.b6c69e4e",
+    "time_str_formatted": "05:00 AM, Friday, April 18, 2025"
+  },
+  {
     "title": "How creativity became the reigning value of our time",
     "url": "https://www.technologyreview.com/2025/04/18/1114478/cult-of-creativity-samuel-franklin-book-technology-ai/",
     "ut": 1744932600.0,
@@ -27290,13 +27297,6 @@
     "url": "https://www.technologyreview.com/2025/04/18/1115372/longevity-clinics-selling-unproven-treatments/",
     "ut": 1744932600.0,
     "dir_path_unix": "data/articles/longevity-clinics-around.0e4817ce",
-    "time_str_formatted": "05:00 AM, Friday, April 18, 2025"
-  },
-  {
-    "title": "The world\u2019s biggest space-based radar will measure Earth\u2019s forests from orbit",
-    "url": "https://www.technologyreview.com/2025/04/18/1115388/esa-airbus-biomass-mission-measure-earths-forests-from-orbit/",
-    "ut": 1744932600.0,
-    "dir_path_unix": "data/articles/the-world-s-biggest-spac.b6c69e4e",
     "time_str_formatted": "05:00 AM, Friday, April 18, 2025"
   },
   {
@@ -28210,17 +28210,17 @@
     "time_str_formatted": "09:17 PM, Wednesday, March 26, 2025"
   },
   {
-    "title": "China built hundreds of AI data centers to catch the AI boom. Now many stand unused.",
-    "url": "https://www.technologyreview.com/2025/03/26/1113802/china-ai-data-centers-unused/",
-    "ut": 1742945400.0,
-    "dir_path_unix": "data/articles/china-built-hundreds-of.df5f774d",
-    "time_str_formatted": "05:00 AM, Wednesday, March 26, 2025"
-  },
-  {
     "title": "The AI Hype Index: DeepSeek mania, Israel\u2019s spying tool, and cheating at chess",
     "url": "https://www.technologyreview.com/2025/03/26/1113694/ai-hype-index-artificial-intelligence-openai-manus-doge/",
     "ut": 1742945400.0,
     "dir_path_unix": "data/articles/the-ai-hype-index-deepse.1dc6c588",
+    "time_str_formatted": "05:00 AM, Wednesday, March 26, 2025"
+  },
+  {
+    "title": "China built hundreds of AI data centers to catch the AI boom. Now many stand unused.",
+    "url": "https://www.technologyreview.com/2025/03/26/1113802/china-ai-data-centers-unused/",
+    "ut": 1742945400.0,
+    "dir_path_unix": "data/articles/china-built-hundreds-of.df5f774d",
     "time_str_formatted": "05:00 AM, Wednesday, March 26, 2025"
   },
   {
@@ -28554,16 +28554,16 @@
   },
   {
     "title": "NCPA leads effort to train journalists on ethical coverage of child abuse cases",
-    "url": "https://www.ft.lk/opinion/NCPA-leads-effort-to-train-journalists-on-ethical-coverage-of-child-abuse-cases/14-774450",
+    "url": "https://www.ft.lk/columns/NCPA-leads-effort-to-train-journalists-on-ethical-coverage-of-child-abuse-cases/4-774450",
     "ut": 1742345283.0,
-    "dir_path_unix": "data/articles/ncpa-leads-effort-to-tra.7e891539",
+    "dir_path_unix": "data/articles/ncpa-leads-effort-to-tra.5a266672",
     "time_str_formatted": "06:18 AM, Wednesday, March 19, 2025"
   },
   {
     "title": "NCPA leads effort to train journalists on ethical coverage of child abuse cases",
-    "url": "https://www.ft.lk/columns/NCPA-leads-effort-to-train-journalists-on-ethical-coverage-of-child-abuse-cases/4-774450",
+    "url": "https://www.ft.lk/opinion/NCPA-leads-effort-to-train-journalists-on-ethical-coverage-of-child-abuse-cases/14-774450",
     "ut": 1742345283.0,
-    "dir_path_unix": "data/articles/ncpa-leads-effort-to-tra.5a266672",
+    "dir_path_unix": "data/articles/ncpa-leads-effort-to-tra.7e891539",
     "time_str_formatted": "06:18 AM, Wednesday, March 19, 2025"
   },
   {
@@ -28715,16 +28715,16 @@
   },
   {
     "title": "Navigating the winds of change: Leadership, ethics and non-compromise",
-    "url": "https://www.ft.lk/columns/Navigating-the-winds-of-change-Leadership-ethics-and-non-compromise/4-774235",
+    "url": "https://www.ft.lk/opinion/Navigating-the-winds-of-change-Leadership-ethics-and-non-compromise/14-774235",
     "ut": 1741910559.0,
-    "dir_path_unix": "data/articles/navigating-the-winds-of.a6bc4c40",
+    "dir_path_unix": "data/articles/navigating-the-winds-of.e12a41ce",
     "time_str_formatted": "05:32 AM, Friday, March 14, 2025"
   },
   {
     "title": "Navigating the winds of change: Leadership, ethics and non-compromise",
-    "url": "https://www.ft.lk/opinion/Navigating-the-winds-of-change-Leadership-ethics-and-non-compromise/14-774235",
+    "url": "https://www.ft.lk/columns/Navigating-the-winds-of-change-Leadership-ethics-and-non-compromise/4-774235",
     "ut": 1741910559.0,
-    "dir_path_unix": "data/articles/navigating-the-winds-of.e12a41ce",
+    "dir_path_unix": "data/articles/navigating-the-winds-of.a6bc4c40",
     "time_str_formatted": "05:32 AM, Friday, March 14, 2025"
   },
   {
@@ -29337,17 +29337,17 @@
     "time_str_formatted": "11:00 AM, Thursday, February 27, 2025"
   },
   {
-    "title": "Amazon\u2019s first quantum computing chip makes its debut",
-    "url": "https://www.technologyreview.com/2025/02/27/1112560/amazon-quantum-computing-chip-makes-its-debut/",
-    "ut": 1740616200.0,
-    "dir_path_unix": "data/articles/amazon-s-first-quantum-c.e2fbe41f",
-    "time_str_formatted": "06:00 AM, Thursday, February 27, 2025"
-  },
-  {
     "title": "The best time to stop a battery fire? Before it starts.",
     "url": "https://www.technologyreview.com/2025/02/27/1112556/battery-fire-safety/",
     "ut": 1740616200.0,
     "dir_path_unix": "data/articles/the-best-time-to-stop-a.2c55d4a5",
+    "time_str_formatted": "06:00 AM, Thursday, February 27, 2025"
+  },
+  {
+    "title": "Amazon\u2019s first quantum computing chip makes its debut",
+    "url": "https://www.technologyreview.com/2025/02/27/1112560/amazon-quantum-computing-chip-makes-its-debut/",
+    "ut": 1740616200.0,
+    "dir_path_unix": "data/articles/amazon-s-first-quantum-c.e2fbe41f",
     "time_str_formatted": "06:00 AM, Thursday, February 27, 2025"
   },
   {
@@ -29624,17 +29624,17 @@
     "time_str_formatted": "06:10 AM, Friday, February 21, 2025"
   },
   {
-    "title": "Doctors and patients are calling for more telehealth. Where is it?",
-    "url": "https://www.technologyreview.com/2025/02/21/1111684/telehealth-doctors-medicine-america-healthcare/",
-    "ut": 1740094200.0,
-    "dir_path_unix": "data/articles/doctors-and-patients-are.d03d6b73",
-    "time_str_formatted": "05:00 AM, Friday, February 21, 2025"
-  },
-  {
     "title": "8,000 pregnant women may die in just 90 days because of US aid cuts",
     "url": "https://www.technologyreview.com/2025/02/21/1112237/8000-pregnant-women-may-die-us-aid-cuts/",
     "ut": 1740094200.0,
     "dir_path_unix": "data/articles/8-000-pregnant-women-may.9d8e982e",
+    "time_str_formatted": "05:00 AM, Friday, February 21, 2025"
+  },
+  {
+    "title": "Doctors and patients are calling for more telehealth. Where is it?",
+    "url": "https://www.technologyreview.com/2025/02/21/1111684/telehealth-doctors-medicine-america-healthcare/",
+    "ut": 1740094200.0,
+    "dir_path_unix": "data/articles/doctors-and-patients-are.d03d6b73",
     "time_str_formatted": "05:00 AM, Friday, February 21, 2025"
   },
   {
@@ -29757,10 +29757,10 @@
     "time_str_formatted": "02:27 AM, Wednesday, February 19, 2025"
   },
   {
-    "title": "Nokia is putting the first cellular network on the moon",
-    "url": "https://www.technologyreview.com/2025/02/18/1111984/nokia-is-putting-the-first-cellular-network-on-the-moon/",
+    "title": "Inside China\u2019s electric-vehicle-to-humanoid-robot pivot",
+    "url": "https://www.technologyreview.com/2025/02/18/1111964/inside-chinas-electric-vehicle-to-humanoid-robot-pivot/",
     "ut": 1739835000.0,
-    "dir_path_unix": "data/articles/nokia-is-putting-the-fir.128bf213",
+    "dir_path_unix": "data/articles/inside-china-s-electric.37675e9a",
     "time_str_formatted": "05:00 AM, Tuesday, February 18, 2025"
   },
   {
@@ -29771,10 +29771,10 @@
     "time_str_formatted": "05:00 AM, Tuesday, February 18, 2025"
   },
   {
-    "title": "Inside China\u2019s electric-vehicle-to-humanoid-robot pivot",
-    "url": "https://www.technologyreview.com/2025/02/18/1111964/inside-chinas-electric-vehicle-to-humanoid-robot-pivot/",
+    "title": "Nokia is putting the first cellular network on the moon",
+    "url": "https://www.technologyreview.com/2025/02/18/1111984/nokia-is-putting-the-first-cellular-network-on-the-moon/",
     "ut": 1739835000.0,
-    "dir_path_unix": "data/articles/inside-china-s-electric.37675e9a",
+    "dir_path_unix": "data/articles/nokia-is-putting-the-fir.128bf213",
     "time_str_formatted": "05:00 AM, Tuesday, February 18, 2025"
   },
   {
@@ -29820,13 +29820,6 @@
     "time_str_formatted": "11:08 PM, Monday, February 17, 2025"
   },
   {
-    "title": "Adventures in the genetic time machine",
-    "url": "https://www.technologyreview.com/2025/02/17/1111596/ancient-dna-genes-evolutionary-genetics/",
-    "ut": 1739748600.0,
-    "dir_path_unix": "data/articles/adventures-in-the-geneti.5a738f55",
-    "time_str_formatted": "05:00 AM, Monday, February 17, 2025"
-  },
-  {
     "title": "This artist collaborates with AI and robots",
     "url": "https://www.technologyreview.com/2025/02/17/1111387/ai-sougwen-chung-art-robots-collaboration/",
     "ut": 1739748600.0,
@@ -29834,17 +29827,24 @@
     "time_str_formatted": "05:00 AM, Monday, February 17, 2025"
   },
   {
-    "title": "Excise policy must become sensible and sustainable",
-    "url": "https://www.ft.lk/columns/Excise-policy-must-become-sensible-and-sustainable/4-773108",
-    "ut": 1739745870.0,
-    "dir_path_unix": "data/articles/excise-policy-must-becom.29aae78e",
-    "time_str_formatted": "04:14 AM, Monday, February 17, 2025"
+    "title": "Adventures in the genetic time machine",
+    "url": "https://www.technologyreview.com/2025/02/17/1111596/ancient-dna-genes-evolutionary-genetics/",
+    "ut": 1739748600.0,
+    "dir_path_unix": "data/articles/adventures-in-the-geneti.5a738f55",
+    "time_str_formatted": "05:00 AM, Monday, February 17, 2025"
   },
   {
     "title": "Excise policy must become sensible and sustainable",
     "url": "https://www.ft.lk/opinion/Excise-policy-must-become-sensible-and-sustainable/14-773108",
     "ut": 1739745870.0,
     "dir_path_unix": "data/articles/excise-policy-must-becom.e96b9b44",
+    "time_str_formatted": "04:14 AM, Monday, February 17, 2025"
+  },
+  {
+    "title": "Excise policy must become sensible and sustainable",
+    "url": "https://www.ft.lk/columns/Excise-policy-must-become-sensible-and-sustainable/4-773108",
+    "ut": 1739745870.0,
+    "dir_path_unix": "data/articles/excise-policy-must-becom.29aae78e",
     "time_str_formatted": "04:14 AM, Monday, February 17, 2025"
   },
   {
@@ -30415,17 +30415,17 @@
     "time_str_formatted": "05:49 AM, Friday, February 07, 2025"
   },
   {
-    "title": "From COBOL to chaos: Elon Musk, DOGE, and the Evil Housekeeper Problem",
-    "url": "https://www.technologyreview.com/2025/02/07/1111283/elon-musk-doge-and-the-evil-housekeeper-problem-government-technology/",
-    "ut": 1738884600.0,
-    "dir_path_unix": "data/articles/from-cobol-to-chaos-elon.198d923d",
-    "time_str_formatted": "05:00 AM, Friday, February 07, 2025"
-  },
-  {
     "title": "How the tiny microbes in your mouth could be putting your health at risk",
     "url": "https://www.technologyreview.com/2025/02/07/1111219/tiny-microbes-in-your-mouth-could-be-putting-your-health-at-risk/",
     "ut": 1738884600.0,
     "dir_path_unix": "data/articles/how-the-tiny-microbes-in.f6cadcb6",
+    "time_str_formatted": "05:00 AM, Friday, February 07, 2025"
+  },
+  {
+    "title": "From COBOL to chaos: Elon Musk, DOGE, and the Evil Housekeeper Problem",
+    "url": "https://www.technologyreview.com/2025/02/07/1111283/elon-musk-doge-and-the-evil-housekeeper-problem-government-technology/",
+    "ut": 1738884600.0,
+    "dir_path_unix": "data/articles/from-cobol-to-chaos-elon.198d923d",
     "time_str_formatted": "05:00 AM, Friday, February 07, 2025"
   },
   {
@@ -30604,17 +30604,17 @@
     "time_str_formatted": "09:57 AM, Tuesday, February 04, 2025"
   },
   {
-    "title": "How the Rubin Observatory will help us understand dark matter and dark energy",
-    "url": "https://www.technologyreview.com/2025/02/04/1110927/how-the-rubin-observatory-will-help-us-understand-dark-matter-and-dark-energy/",
-    "ut": 1738625400.0,
-    "dir_path_unix": "data/articles/how-the-rubin-observator.e6121240",
-    "time_str_formatted": "05:00 AM, Tuesday, February 04, 2025"
-  },
-  {
     "title": "Three things to know as the dust settles from DeepSeek",
     "url": "https://www.technologyreview.com/2025/02/04/1110918/three-things-to-know-as-the-dust-settles-from-deepseek/",
     "ut": 1738625400.0,
     "dir_path_unix": "data/articles/three-things-to-know-as.04754bf8",
+    "time_str_formatted": "05:00 AM, Tuesday, February 04, 2025"
+  },
+  {
+    "title": "How the Rubin Observatory will help us understand dark matter and dark energy",
+    "url": "https://www.technologyreview.com/2025/02/04/1110927/how-the-rubin-observatory-will-help-us-understand-dark-matter-and-dark-energy/",
+    "ut": 1738625400.0,
+    "dir_path_unix": "data/articles/how-the-rubin-observator.e6121240",
     "time_str_formatted": "05:00 AM, Tuesday, February 04, 2025"
   },
   {
@@ -31501,16 +31501,16 @@
   },
   {
     "title": "\u201cSJB and UNP should agree on an electoral pact\u201d: Digambaram",
-    "url": "https://www.dailymirror.lk/hard-talk/SJB-and-UNP-should-agree-on-an-electoral-pact-Digambaram/334-300626",
+    "url": "https://www.dailymirror.lk/recomended-news/SJB-and-UNP-should-agree-on-an-electoral-pact-Digambaram/277-300626",
     "ut": 1737482049.0,
-    "dir_path_unix": "data/articles/sjb-and-unp-should-agre.06fc5802",
+    "dir_path_unix": "data/articles/sjb-and-unp-should-agre.8351a4b6",
     "time_str_formatted": "11:24 PM, Tuesday, January 21, 2025"
   },
   {
     "title": "\u201cSJB and UNP should agree on an electoral pact\u201d: Digambaram",
-    "url": "https://www.dailymirror.lk/recomended-news/SJB-and-UNP-should-agree-on-an-electoral-pact-Digambaram/277-300626",
+    "url": "https://www.dailymirror.lk/hard-talk/SJB-and-UNP-should-agree-on-an-electoral-pact-Digambaram/334-300626",
     "ut": 1737482049.0,
-    "dir_path_unix": "data/articles/sjb-and-unp-should-agre.8351a4b6",
+    "dir_path_unix": "data/articles/sjb-and-unp-should-agre.06fc5802",
     "time_str_formatted": "11:24 PM, Tuesday, January 21, 2025"
   },
   {
@@ -32446,16 +32446,16 @@
   },
   {
     "title": "\u201cIt\u2019s essential to have honest, capable individuals with integrity in political positions\u201d- Lacille De Silva",
-    "url": "https://www.dailymirror.lk/hard-talk/Its-essential-to-have-honest-capable-individuals-with-integrity-in-political-positions-Lacille-De-Silva/334-299749",
+    "url": "https://www.dailymirror.lk/recomended-news/Its-essential-to-have-honest-capable-individuals-with-integrity-in-political-positions-Lacille-De-Silva/277-299749",
     "ut": 1736375041.0,
-    "dir_path_unix": "data/articles/it-s-essential-to-have.10acce02",
+    "dir_path_unix": "data/articles/it-s-essential-to-have.7fad8fbc",
     "time_str_formatted": "03:54 AM, Thursday, January 09, 2025"
   },
   {
     "title": "\u201cIt\u2019s essential to have honest, capable individuals with integrity in political positions\u201d- Lacille De Silva",
-    "url": "https://www.dailymirror.lk/recomended-news/Its-essential-to-have-honest-capable-individuals-with-integrity-in-political-positions-Lacille-De-Silva/277-299749",
+    "url": "https://www.dailymirror.lk/hard-talk/Its-essential-to-have-honest-capable-individuals-with-integrity-in-political-positions-Lacille-De-Silva/334-299749",
     "ut": 1736375041.0,
-    "dir_path_unix": "data/articles/it-s-essential-to-have.7fad8fbc",
+    "dir_path_unix": "data/articles/it-s-essential-to-have.10acce02",
     "time_str_formatted": "03:54 AM, Thursday, January 09, 2025"
   },
   {
@@ -32585,17 +32585,17 @@
     "time_str_formatted": "08:46 PM, Tuesday, January 07, 2025"
   },
   {
-    "title": "What\u2019s next for our privacy?",
-    "url": "https://www.technologyreview.com/2025/01/07/1109301/privacy-protection-data-brokers-personal-information/",
-    "ut": 1736206200.0,
-    "dir_path_unix": "data/articles/what-s-next-for-our-priv.00e63136",
-    "time_str_formatted": "05:00 AM, Tuesday, January 07, 2025"
-  },
-  {
     "title": "How optimistic are you about AI\u2019s future?",
     "url": "https://www.technologyreview.com/2025/01/07/1109793/how-optimistic-are-you-about-ais-future/",
     "ut": 1736206200.0,
     "dir_path_unix": "data/articles/how-optimistic-are-you-a.9ff31182",
+    "time_str_formatted": "05:00 AM, Tuesday, January 07, 2025"
+  },
+  {
+    "title": "What\u2019s next for our privacy?",
+    "url": "https://www.technologyreview.com/2025/01/07/1109301/privacy-protection-data-brokers-personal-information/",
+    "ut": 1736206200.0,
+    "dir_path_unix": "data/articles/what-s-next-for-our-priv.00e63136",
     "time_str_formatted": "05:00 AM, Tuesday, January 07, 2025"
   },
   {
@@ -32830,6 +32830,13 @@
     "time_str_formatted": "01:05 PM, Friday, January 03, 2025"
   },
   {
+    "title": "Green steel: 10 Breakthrough Technologies 2025",
+    "url": "https://www.technologyreview.com/2025/01/03/1108955/green-hydrogen-steel-greenhouse-gases-carbon-emissions-breakthrough-technologies-2025/",
+    "ut": 1735871400.0,
+    "dir_path_unix": "data/articles/green-steel-10-breakthro.06551597",
+    "time_str_formatted": "08:00 AM, Friday, January 03, 2025"
+  },
+  {
     "title": "Stem-cell therapies that work: 10 Breakthrough Technologies 2025",
     "url": "https://www.technologyreview.com/2025/01/03/1108944/stem-cell-therapies-epilepsy-type-1-diabetes-breakthrough-technologies-2025/",
     "ut": 1735871400.0,
@@ -32841,13 +32848,6 @@
     "url": "https://www.technologyreview.com/2025/01/03/1109178/10-breakthrough-technologies-2025/",
     "ut": 1735871400.0,
     "dir_path_unix": "data/articles/10-breakthrough-technolo.bff71104",
-    "time_str_formatted": "08:00 AM, Friday, January 03, 2025"
-  },
-  {
-    "title": "Green steel: 10 Breakthrough Technologies 2025",
-    "url": "https://www.technologyreview.com/2025/01/03/1108955/green-hydrogen-steel-greenhouse-gases-carbon-emissions-breakthrough-technologies-2025/",
-    "ut": 1735871400.0,
-    "dir_path_unix": "data/articles/green-steel-10-breakthro.06551597",
     "time_str_formatted": "08:00 AM, Friday, January 03, 2025"
   },
   {
@@ -32942,17 +32942,17 @@
     "time_str_formatted": "01:05 PM, Thursday, January 02, 2025"
   },
   {
-    "title": "How wind tech hopes to help decarbonize cargo shipping",
-    "url": "https://www.technologyreview.com/2025/01/02/1108651/wind-shipping-decarbonize-climate-change/",
-    "ut": 1735777800.0,
-    "dir_path_unix": "data/articles/how-wind-tech-hopes-to-h.0a2b0b6b",
-    "time_str_formatted": "06:00 AM, Thursday, January 02, 2025"
-  },
-  {
     "title": "How wind tech could help decarbonize cargo shipping",
     "url": "https://www.technologyreview.com/2025/01/02/1108651/wind-shipping-decarbonize-climate-change/",
     "ut": 1735777800.0,
     "dir_path_unix": "data/articles/how-wind-tech-could-help.0a2b0b6b",
+    "time_str_formatted": "06:00 AM, Thursday, January 02, 2025"
+  },
+  {
+    "title": "How wind tech hopes to help decarbonize cargo shipping",
+    "url": "https://www.technologyreview.com/2025/01/02/1108651/wind-shipping-decarbonize-climate-change/",
+    "ut": 1735777800.0,
+    "dir_path_unix": "data/articles/how-wind-tech-hopes-to-h.0a2b0b6b",
     "time_str_formatted": "06:00 AM, Thursday, January 02, 2025"
   },
   {
@@ -33055,16 +33055,16 @@
   },
   {
     "title": "Berlin Wall, Rajapaksa rule and Lanka\u2019s road from bankruptcy",
-    "url": "https://www.ft.lk/opinion/Berlin-Wall-Rajapaksa-rule-and-Lanka-s-road-from-bankruptcy/14-771214",
+    "url": "https://www.ft.lk/columns/Berlin-Wall-Rajapaksa-rule-and-Lanka-s-road-from-bankruptcy/4-771214",
     "ut": 1735670902.0,
-    "dir_path_unix": "data/articles/berlin-wall-rajapaksa-ru.a93c932f",
+    "dir_path_unix": "data/articles/berlin-wall-rajapaksa-ru.1f0979f2",
     "time_str_formatted": "12:18 AM, Wednesday, January 01, 2025"
   },
   {
     "title": "Berlin Wall, Rajapaksa rule and Lanka\u2019s road from bankruptcy",
-    "url": "https://www.ft.lk/columns/Berlin-Wall-Rajapaksa-rule-and-Lanka-s-road-from-bankruptcy/4-771214",
+    "url": "https://www.ft.lk/opinion/Berlin-Wall-Rajapaksa-rule-and-Lanka-s-road-from-bankruptcy/14-771214",
     "ut": 1735670902.0,
-    "dir_path_unix": "data/articles/berlin-wall-rajapaksa-ru.1f0979f2",
+    "dir_path_unix": "data/articles/berlin-wall-rajapaksa-ru.a93c932f",
     "time_str_formatted": "12:18 AM, Wednesday, January 01, 2025"
   },
   {
@@ -34098,16 +34098,16 @@
   },
   {
     "title": "AMAN Dialogue 2025 aims to foster collaboration among maritime nations - Adm. Ashraf",
-    "url": "https://www.dailymirror.lk/plus/AMAN-Dialogue-2025-aims-to-foster-collaboration-among-maritime-nations-Adm-Ashraf/352-298344",
+    "url": "https://www.dailymirror.lk/hard-talk/AMAN-Dialogue-2025-aims-to-foster-collaboration-among-maritime-nations-Adm-Ashraf/334-298344",
     "ut": 1734456906.0,
-    "dir_path_unix": "data/articles/aman-dialogue-2025-aims.25eb15f1",
+    "dir_path_unix": "data/articles/aman-dialogue-2025-aims.dd908450",
     "time_str_formatted": "11:05 PM, Tuesday, December 17, 2024"
   },
   {
     "title": "AMAN Dialogue 2025 aims to foster collaboration among maritime nations - Adm. Ashraf",
-    "url": "https://www.dailymirror.lk/hard-talk/AMAN-Dialogue-2025-aims-to-foster-collaboration-among-maritime-nations-Adm-Ashraf/334-298344",
+    "url": "https://www.dailymirror.lk/plus/AMAN-Dialogue-2025-aims-to-foster-collaboration-among-maritime-nations-Adm-Ashraf/352-298344",
     "ut": 1734456906.0,
-    "dir_path_unix": "data/articles/aman-dialogue-2025-aims.dd908450",
+    "dir_path_unix": "data/articles/aman-dialogue-2025-aims.25eb15f1",
     "time_str_formatted": "11:05 PM, Tuesday, December 17, 2024"
   },
   {
@@ -34658,16 +34658,16 @@
   },
   {
     "title": "AUBREY. V. RAYMOND A noble man with sterling qualities",
-    "url": "https://www.dailymirror.lk/hard-talk/AUBREY-V-RAYMOND-A-noble-man-with-sterling-qualities/334-297846",
+    "url": "https://www.dailymirror.lk/recomended-news/AUBREY-V-RAYMOND-A-noble-man-with-sterling-qualities/277-297846",
     "ut": 1733853485.0,
-    "dir_path_unix": "data/articles/aubrey-v-raymond-a-noble.5b45a25a",
+    "dir_path_unix": "data/articles/aubrey-v-raymond-a-noble.73d2f8e4",
     "time_str_formatted": "11:28 PM, Tuesday, December 10, 2024"
   },
   {
     "title": "AUBREY. V. RAYMOND A noble man with sterling qualities",
-    "url": "https://www.dailymirror.lk/recomended-news/AUBREY-V-RAYMOND-A-noble-man-with-sterling-qualities/277-297846",
+    "url": "https://www.dailymirror.lk/hard-talk/AUBREY-V-RAYMOND-A-noble-man-with-sterling-qualities/334-297846",
     "ut": 1733853485.0,
-    "dir_path_unix": "data/articles/aubrey-v-raymond-a-noble.73d2f8e4",
+    "dir_path_unix": "data/articles/aubrey-v-raymond-a-noble.5b45a25a",
     "time_str_formatted": "11:28 PM, Tuesday, December 10, 2024"
   },
   {
@@ -34699,17 +34699,17 @@
     "time_str_formatted": "01:15 PM, Tuesday, December 10, 2024"
   },
   {
-    "title": "AI\u2019s hype and antitrust problem is coming under scrutiny",
-    "url": "https://www.technologyreview.com/2024/12/10/1108141/ais-hype-and-antitrust-problem-is-coming-under-scrutiny/",
-    "ut": 1733787000.0,
-    "dir_path_unix": "data/articles/ai-s-hype-and-antitrust.34aa2018",
-    "time_str_formatted": "05:00 AM, Tuesday, December 10, 2024"
-  },
-  {
     "title": "We saw a demo of the new AI system powering Anduril\u2019s vision for war",
     "url": "https://www.technologyreview.com/2024/12/10/1108354/we-saw-a-demo-of-the-new-ai-system-powering-andurils-vision-for-war/",
     "ut": 1733787000.0,
     "dir_path_unix": "data/articles/we-saw-a-demo-of-the-new.db0fe3a8",
+    "time_str_formatted": "05:00 AM, Tuesday, December 10, 2024"
+  },
+  {
+    "title": "AI\u2019s hype and antitrust problem is coming under scrutiny",
+    "url": "https://www.technologyreview.com/2024/12/10/1108141/ais-hype-and-antitrust-problem-is-coming-under-scrutiny/",
+    "ut": 1733787000.0,
+    "dir_path_unix": "data/articles/ai-s-hype-and-antitrust.34aa2018",
     "time_str_formatted": "05:00 AM, Tuesday, December 10, 2024"
   },
   {
@@ -35700,17 +35700,17 @@
     "time_str_formatted": "09:17 AM, Tuesday, November 26, 2024"
   },
   {
-    "title": "The way we measure progress in AI is terrible",
-    "url": "https://www.technologyreview.com/2024/11/26/1107346/the-way-we-measure-progress-in-ai-is-terrible/",
-    "ut": 1732577400.0,
-    "dir_path_unix": "data/articles/the-way-we-measure-progr.58c9f574",
-    "time_str_formatted": "05:00 AM, Tuesday, November 26, 2024"
-  },
-  {
     "title": "We need to start wrestling with the ethics of AI agents",
     "url": "https://www.technologyreview.com/2024/11/26/1107309/we-need-to-start-wrestling-with-the-ethics-of-ai-agents/",
     "ut": 1732577400.0,
     "dir_path_unix": "data/articles/we-need-to-start-wrestli.a3110883",
+    "time_str_formatted": "05:00 AM, Tuesday, November 26, 2024"
+  },
+  {
+    "title": "The way we measure progress in AI is terrible",
+    "url": "https://www.technologyreview.com/2024/11/26/1107346/the-way-we-measure-progress-in-ai-is-terrible/",
+    "ut": 1732577400.0,
+    "dir_path_unix": "data/articles/the-way-we-measure-progr.58c9f574",
     "time_str_formatted": "05:00 AM, Tuesday, November 26, 2024"
   },
   {
@@ -36198,16 +36198,16 @@
   },
   {
     "title": "Academics, professionals receive slots in  newly elected Cabinet",
-    "url": "https://www.dailymirror.lk/opinion/Academics-professionals-receive-slots-in-newly-elected-Cabinet/172-296340",
+    "url": "https://www.dailymirror.lk/plus/Academics-professionals-receive-slots-in-newly-elected-Cabinet/352-296340",
     "ut": 1732042307.0,
-    "dir_path_unix": "data/articles/academics-professionals.ad58dd56",
+    "dir_path_unix": "data/articles/academics-professionals.9a65ea8b",
     "time_str_formatted": "12:21 AM, Wednesday, November 20, 2024"
   },
   {
     "title": "Academics, professionals receive slots in  newly elected Cabinet",
-    "url": "https://www.dailymirror.lk/plus/Academics-professionals-receive-slots-in-newly-elected-Cabinet/352-296340",
+    "url": "https://www.dailymirror.lk/opinion/Academics-professionals-receive-slots-in-newly-elected-Cabinet/172-296340",
     "ut": 1732042307.0,
-    "dir_path_unix": "data/articles/academics-professionals.9a65ea8b",
+    "dir_path_unix": "data/articles/academics-professionals.ad58dd56",
     "time_str_formatted": "12:21 AM, Wednesday, November 20, 2024"
   },
   {
@@ -36338,16 +36338,16 @@
   },
   {
     "title": "Arugam Bay is not Gaza: a reply to Tisaranee Gunasekara",
-    "url": "https://www.ft.lk/opinion/Arugam-Bay-is-not-Gaza-a-reply-to-Tisaranee-Gunasekara/14-769380",
+    "url": "https://www.ft.lk/columns/Arugam-Bay-is-not-Gaza-a-reply-to-Tisaranee-Gunasekara/4-769380",
     "ut": 1731950859.0,
-    "dir_path_unix": "data/articles/arugam-bay-is-not-gaza-a.39884684",
+    "dir_path_unix": "data/articles/arugam-bay-is-not-gaza-a.24a6c506",
     "time_str_formatted": "10:57 PM, Monday, November 18, 2024"
   },
   {
     "title": "Arugam Bay is not Gaza: a reply to Tisaranee Gunasekara",
-    "url": "https://www.ft.lk/columns/Arugam-Bay-is-not-Gaza-a-reply-to-Tisaranee-Gunasekara/4-769380",
+    "url": "https://www.ft.lk/opinion/Arugam-Bay-is-not-Gaza-a-reply-to-Tisaranee-Gunasekara/14-769380",
     "ut": 1731950859.0,
-    "dir_path_unix": "data/articles/arugam-bay-is-not-gaza-a.24a6c506",
+    "dir_path_unix": "data/articles/arugam-bay-is-not-gaza-a.39884684",
     "time_str_formatted": "10:57 PM, Monday, November 18, 2024"
   },
   {
@@ -37150,30 +37150,30 @@
   },
   {
     "title": "Easter Sunday attacks:  Govt should be given enough time - Kavinda Jayawardena",
-    "url": "https://www.dailymirror.lk/recomended-news/Easter-Sunday-attacks-Govt-should-be-given-enough-time-Kavinda-Jayawardena/277-295517",
-    "ut": 1731003058.0,
-    "dir_path_unix": "data/articles/easter-sunday-attacks-go.9fdf95da",
-    "time_str_formatted": "11:40 PM, Thursday, November 07, 2024"
-  },
-  {
-    "title": "Easter Sunday attacks:  Govt should be given enough time - Kavinda Jayawardena",
     "url": "https://www.dailymirror.lk/hard-talk/Easter-Sunday-attacks-Govt-should-be-given-enough-time-Kavinda-Jayawardena/334-295517",
     "ut": 1731003058.0,
     "dir_path_unix": "data/articles/easter-sunday-attacks-go.b8723994",
     "time_str_formatted": "11:40 PM, Thursday, November 07, 2024"
   },
   {
-    "title": "President wants to suppress Easter Sunday attack reports with ulterior motives- Udaya Gammanpila",
-    "url": "https://www.dailymirror.lk/hard-talk/President-wants-to-suppress-Easter-Sunday-attack-reports-with-ulterior-motives-Udaya-Gammanpila/334-295516",
-    "ut": 1731002663.0,
-    "dir_path_unix": "data/articles/president-wants-to-suppr.ce711cbc",
-    "time_str_formatted": "11:34 PM, Thursday, November 07, 2024"
+    "title": "Easter Sunday attacks:  Govt should be given enough time - Kavinda Jayawardena",
+    "url": "https://www.dailymirror.lk/recomended-news/Easter-Sunday-attacks-Govt-should-be-given-enough-time-Kavinda-Jayawardena/277-295517",
+    "ut": 1731003058.0,
+    "dir_path_unix": "data/articles/easter-sunday-attacks-go.9fdf95da",
+    "time_str_formatted": "11:40 PM, Thursday, November 07, 2024"
   },
   {
     "title": "President wants to suppress Easter Sunday attack reports with ulterior motives- Udaya Gammanpila",
     "url": "https://www.dailymirror.lk/recomended-news/President-wants-to-suppress-Easter-Sunday-attack-reports-with-ulterior-motives-Udaya-Gammanpila/277-295516",
     "ut": 1731002663.0,
     "dir_path_unix": "data/articles/president-wants-to-suppr.437e6712",
+    "time_str_formatted": "11:34 PM, Thursday, November 07, 2024"
+  },
+  {
+    "title": "President wants to suppress Easter Sunday attack reports with ulterior motives- Udaya Gammanpila",
+    "url": "https://www.dailymirror.lk/hard-talk/President-wants-to-suppress-Easter-Sunday-attack-reports-with-ulterior-motives-Udaya-Gammanpila/334-295516",
+    "ut": 1731002663.0,
+    "dir_path_unix": "data/articles/president-wants-to-suppr.ce711cbc",
     "time_str_formatted": "11:34 PM, Thursday, November 07, 2024"
   },
   {
@@ -37248,16 +37248,16 @@
   },
   {
     "title": "\u201cStrategic North will be the gateway for Indian investment\u201d - Elankovan Chandrahasan",
-    "url": "https://www.dailymirror.lk/hard-talk/Strategic-North-will-be-the-gateway-for-Indian-investment-Elankovan-Chandrahasan/334-295429",
+    "url": "https://www.dailymirror.lk/recomended-news/Strategic-North-will-be-the-gateway-for-Indian-investment-Elankovan-Chandrahasan/277-295429",
     "ut": 1730923307.0,
-    "dir_path_unix": "data/articles/strategic-north-will-be.a86c525d",
+    "dir_path_unix": "data/articles/strategic-north-will-be.8e72e9e8",
     "time_str_formatted": "01:31 AM, Thursday, November 07, 2024"
   },
   {
     "title": "\u201cStrategic North will be the gateway for Indian investment\u201d - Elankovan Chandrahasan",
-    "url": "https://www.dailymirror.lk/recomended-news/Strategic-North-will-be-the-gateway-for-Indian-investment-Elankovan-Chandrahasan/277-295429",
+    "url": "https://www.dailymirror.lk/hard-talk/Strategic-North-will-be-the-gateway-for-Indian-investment-Elankovan-Chandrahasan/334-295429",
     "ut": 1730923307.0,
-    "dir_path_unix": "data/articles/strategic-north-will-be.8e72e9e8",
+    "dir_path_unix": "data/articles/strategic-north-will-be.a86c525d",
     "time_str_formatted": "01:31 AM, Thursday, November 07, 2024"
   },
   {
@@ -37276,16 +37276,16 @@
   },
   {
     "title": "The vibe that a regime creates!",
-    "url": "https://www.dailymirror.lk/plus/The-vibe-that-a-regime-creates/352-295427",
+    "url": "https://www.dailymirror.lk/opinion/The-vibe-that-a-regime-creates/172-295427",
     "ut": 1730921767.0,
-    "dir_path_unix": "data/articles/the-vibe-that-a-regime-c.041e5b1d",
+    "dir_path_unix": "data/articles/the-vibe-that-a-regime-c.7f350e71",
     "time_str_formatted": "01:06 AM, Thursday, November 07, 2024"
   },
   {
     "title": "The vibe that a regime creates!",
-    "url": "https://www.dailymirror.lk/opinion/The-vibe-that-a-regime-creates/172-295427",
+    "url": "https://www.dailymirror.lk/plus/The-vibe-that-a-regime-creates/352-295427",
     "ut": 1730921767.0,
-    "dir_path_unix": "data/articles/the-vibe-that-a-regime-c.7f350e71",
+    "dir_path_unix": "data/articles/the-vibe-that-a-regime-c.041e5b1d",
     "time_str_formatted": "01:06 AM, Thursday, November 07, 2024"
   },
   {
@@ -37444,16 +37444,16 @@
   },
   {
     "title": "\u201cWe support president\u2019s anti-corruption policy  not one-party state\u201d Eran Wickramaratne",
-    "url": "https://www.dailymirror.lk/hard-talk/We-support-presidents-anti-corruption-policy-not-one-party-state-Eran-Wickramaratne/334-295332",
+    "url": "https://www.dailymirror.lk/recomended-news/We-support-presidents-anti-corruption-policy-not-one-party-state-Eran-Wickramaratne/277-295332",
     "ut": 1730829011.0,
-    "dir_path_unix": "data/articles/we-support-president-s.daaca116",
+    "dir_path_unix": "data/articles/we-support-president-s.00aabe12",
     "time_str_formatted": "11:20 PM, Tuesday, November 05, 2024"
   },
   {
     "title": "\u201cWe support president\u2019s anti-corruption policy  not one-party state\u201d Eran Wickramaratne",
-    "url": "https://www.dailymirror.lk/recomended-news/We-support-presidents-anti-corruption-policy-not-one-party-state-Eran-Wickramaratne/277-295332",
+    "url": "https://www.dailymirror.lk/hard-talk/We-support-presidents-anti-corruption-policy-not-one-party-state-Eran-Wickramaratne/334-295332",
     "ut": 1730829011.0,
-    "dir_path_unix": "data/articles/we-support-president-s.00aabe12",
+    "dir_path_unix": "data/articles/we-support-president-s.daaca116",
     "time_str_formatted": "11:20 PM, Tuesday, November 05, 2024"
   },
   {
@@ -37563,16 +37563,16 @@
   },
   {
     "title": "People feel Wickremesinghe will come back to revive the economy  if it collapses -Ruwan Wijewardene",
-    "url": "https://www.dailymirror.lk/plus/People-feel-Wickremesinghe-will-come-back-to-revive-the-economy-if-it-collapses-Ruwan-Wijewardene/352-295163",
+    "url": "https://www.dailymirror.lk/hard-talk/People-feel-Wickremesinghe-will-come-back-to-revive-the-economy-if-it-collapses-Ruwan-Wijewardene/334-295163",
     "ut": 1730667870.0,
-    "dir_path_unix": "data/articles/people-feel-wickremesing.38623d2b",
+    "dir_path_unix": "data/articles/people-feel-wickremesing.8169b2b1",
     "time_str_formatted": "02:34 AM, Monday, November 04, 2024"
   },
   {
     "title": "People feel Wickremesinghe will come back to revive the economy  if it collapses -Ruwan Wijewardene",
-    "url": "https://www.dailymirror.lk/hard-talk/People-feel-Wickremesinghe-will-come-back-to-revive-the-economy-if-it-collapses-Ruwan-Wijewardene/334-295163",
+    "url": "https://www.dailymirror.lk/plus/People-feel-Wickremesinghe-will-come-back-to-revive-the-economy-if-it-collapses-Ruwan-Wijewardene/352-295163",
     "ut": 1730667870.0,
-    "dir_path_unix": "data/articles/people-feel-wickremesing.8169b2b1",
+    "dir_path_unix": "data/articles/people-feel-wickremesing.38623d2b",
     "time_str_formatted": "02:34 AM, Monday, November 04, 2024"
   },
   {
@@ -37759,16 +37759,16 @@
   },
   {
     "title": "\u201cAbsolute power has failed all leaders\u201d -Milinda Rajapaksha",
-    "url": "https://www.dailymirror.lk/hard-talk/Absolute-power-has-failed-all-leaders-Milinda-Rajapaksha/334-294994",
+    "url": "https://www.dailymirror.lk/opinion/Absolute-power-has-failed-all-leaders-Milinda-Rajapaksha/231-294994",
     "ut": 1730401065.0,
-    "dir_path_unix": "data/articles/absolute-power-has-fail.a7ae3d29",
+    "dir_path_unix": "data/articles/absolute-power-has-fail.f439581f",
     "time_str_formatted": "12:27 AM, Friday, November 01, 2024"
   },
   {
     "title": "\u201cAbsolute power has failed all leaders\u201d -Milinda Rajapaksha",
-    "url": "https://www.dailymirror.lk/opinion/Absolute-power-has-failed-all-leaders-Milinda-Rajapaksha/231-294994",
+    "url": "https://www.dailymirror.lk/hard-talk/Absolute-power-has-failed-all-leaders-Milinda-Rajapaksha/334-294994",
     "ut": 1730401065.0,
-    "dir_path_unix": "data/articles/absolute-power-has-fail.f439581f",
+    "dir_path_unix": "data/articles/absolute-power-has-fail.a7ae3d29",
     "time_str_formatted": "12:27 AM, Friday, November 01, 2024"
   },
   {
@@ -38410,16 +38410,16 @@
   },
   {
     "title": "There are cases where SL politicians seek benefits  for their interests - outgoing Japanese ambassador",
-    "url": "https://www.dailymirror.lk/hard-talk/There-are-cases-where-SL-politicians-seek-benefits-for-their-interests-outgoing-Japanese-ambassador/334-294321",
+    "url": "https://www.dailymirror.lk/recomended-news/There-are-cases-where-SL-politicians-seek-benefits-for-their-interests-outgoing-Japanese-ambassador/277-294321",
     "ut": 1729620695.0,
-    "dir_path_unix": "data/articles/there-are-cases-where-sl.0a1f135a",
+    "dir_path_unix": "data/articles/there-are-cases-where-sl.b1fccc7c",
     "time_str_formatted": "11:41 PM, Tuesday, October 22, 2024"
   },
   {
     "title": "There are cases where SL politicians seek benefits  for their interests - outgoing Japanese ambassador",
-    "url": "https://www.dailymirror.lk/recomended-news/There-are-cases-where-SL-politicians-seek-benefits-for-their-interests-outgoing-Japanese-ambassador/277-294321",
+    "url": "https://www.dailymirror.lk/hard-talk/There-are-cases-where-SL-politicians-seek-benefits-for-their-interests-outgoing-Japanese-ambassador/334-294321",
     "ut": 1729620695.0,
-    "dir_path_unix": "data/articles/there-are-cases-where-sl.b1fccc7c",
+    "dir_path_unix": "data/articles/there-are-cases-where-sl.0a1f135a",
     "time_str_formatted": "11:41 PM, Tuesday, October 22, 2024"
   },
   {
@@ -38878,17 +38878,17 @@
     "time_str_formatted": "04:24 AM, Thursday, October 17, 2024"
   },
   {
-    "title": "Aswesuma to Prajashakthi:  Considerations for future social protection programmes  in Sri Lanka",
-    "url": "https://www.dailymirror.lk/opinion/Aswesuma-to-Prajashakthi-Considerations-for-future-social-protection-programmes-in-Sri-Lanka/172-293952",
-    "ut": 1729114429.0,
-    "dir_path_unix": "data/articles/aswesuma-to-prajashakthi.b723ec73",
-    "time_str_formatted": "03:03 AM, Thursday, October 17, 2024"
-  },
-  {
     "title": "International Day for the Eradication of Poverty is today Aswesuma to Prajashakthi:  Considerations for future social protection programmes  in Sri Lanka",
     "url": "https://www.dailymirror.lk/opinion/International-Day-for-the-Eradication-of-Poverty-is-today-Aswesuma-to-Prajashakthi-Considerations-for-future-social-protection-programmes-in-Sri-Lanka/172-293952",
     "ut": 1729114429.0,
     "dir_path_unix": "data/articles/international-day-for-th.d8a6d734",
+    "time_str_formatted": "03:03 AM, Thursday, October 17, 2024"
+  },
+  {
+    "title": "Aswesuma to Prajashakthi:  Considerations for future social protection programmes  in Sri Lanka",
+    "url": "https://www.dailymirror.lk/opinion/Aswesuma-to-Prajashakthi-Considerations-for-future-social-protection-programmes-in-Sri-Lanka/172-293952",
+    "ut": 1729114429.0,
+    "dir_path_unix": "data/articles/aswesuma-to-prajashakthi.b723ec73",
     "time_str_formatted": "03:03 AM, Thursday, October 17, 2024"
   },
   {
@@ -38998,16 +38998,16 @@
   },
   {
     "title": "Parliamentary polls Seeing a \u2018System Change\u2019 is now or never",
-    "url": "https://www.dailymirror.lk/opinion/Parliamentary-polls-Seeing-a-System-Change-is-now-or-never/172-293860",
+    "url": "https://www.dailymirror.lk/plus/Parliamentary-polls-Seeing-a-System-Change-is-now-or-never/352-293860",
     "ut": 1729014850.0,
-    "dir_path_unix": "data/articles/parliamentary-polls-seei.07c3bac7",
+    "dir_path_unix": "data/articles/parliamentary-polls-seei.c450c1bb",
     "time_str_formatted": "11:24 PM, Tuesday, October 15, 2024"
   },
   {
     "title": "Parliamentary polls Seeing a \u2018System Change\u2019 is now or never",
-    "url": "https://www.dailymirror.lk/plus/Parliamentary-polls-Seeing-a-System-Change-is-now-or-never/352-293860",
+    "url": "https://www.dailymirror.lk/opinion/Parliamentary-polls-Seeing-a-System-Change-is-now-or-never/172-293860",
     "ut": 1729014850.0,
-    "dir_path_unix": "data/articles/parliamentary-polls-seei.c450c1bb",
+    "dir_path_unix": "data/articles/parliamentary-polls-seei.07c3bac7",
     "time_str_formatted": "11:24 PM, Tuesday, October 15, 2024"
   },
   {
@@ -40062,16 +40062,16 @@
   },
   {
     "title": "AKD\u2019s protest vote and Sajith Premadasa\u2019s own goal",
-    "url": "https://www.dailymirror.lk/opinion/AKDs-protest-vote-and-Sajith-Premadasas-own-goal/231-292890",
+    "url": "https://www.dailymirror.lk/opinion/AKDs-protest-vote-and-Sajith-Premadasas-own-goal/172-292890",
     "ut": 1727808772.0,
-    "dir_path_unix": "data/articles/akd-s-protest-vote-and-s.063c31bc",
+    "dir_path_unix": "data/articles/akd-s-protest-vote-and-s.1f06726e",
     "time_str_formatted": "12:22 AM, Wednesday, October 02, 2024"
   },
   {
     "title": "AKD\u2019s protest vote and Sajith Premadasa\u2019s own goal",
-    "url": "https://www.dailymirror.lk/opinion/AKDs-protest-vote-and-Sajith-Premadasas-own-goal/172-292890",
+    "url": "https://www.dailymirror.lk/opinion/AKDs-protest-vote-and-Sajith-Premadasas-own-goal/231-292890",
     "ut": 1727808772.0,
-    "dir_path_unix": "data/articles/akd-s-protest-vote-and-s.1f06726e",
+    "dir_path_unix": "data/articles/akd-s-protest-vote-and-s.063c31bc",
     "time_str_formatted": "12:22 AM, Wednesday, October 02, 2024"
   },
   {
@@ -40124,6 +40124,27 @@
     "time_str_formatted": "03:15 PM, Tuesday, October 01, 2024"
   },
   {
+    "title": "2024 Climate Tech Companies to Watch: Solugen and its bio-based chemicals",
+    "url": "https://www.technologyreview.com/2024/10/01/1104403/2024-climate-tech-companies-solugen-chemicals/",
+    "ut": 1727767800.0,
+    "dir_path_unix": "data/articles/2024-climate-tech-compan.28accfaf",
+    "time_str_formatted": "01:00 PM, Tuesday, October 01, 2024"
+  },
+  {
+    "title": "2024 Climate Tech Companies to Watch: LanzaJet and its next-generation jet fuel",
+    "url": "https://www.technologyreview.com/2024/10/01/1104331/2024-climate-tech-companies-lanzajet-saf-next-generation-jet-fuel/",
+    "ut": 1727767800.0,
+    "dir_path_unix": "data/articles/2024-climate-tech-compan.e31b36f0",
+    "time_str_formatted": "01:00 PM, Tuesday, October 01, 2024"
+  },
+  {
+    "title": "2024 Climate Tech Companies to Watch: Sublime Systems and its method of electrifying cement-making",
+    "url": "https://www.technologyreview.com/2024/10/01/1104396/2024-climate-tech-companies-sublime-systems-low-emissions-cement/",
+    "ut": 1727767800.0,
+    "dir_path_unix": "data/articles/2024-climate-tech-compan.06924195",
+    "time_str_formatted": "01:00 PM, Tuesday, October 01, 2024"
+  },
+  {
     "title": "2024 Climate Tech Companies to Watch: Kairos Power and its molten salt\u2013cooled nuclear reactors",
     "url": "https://www.technologyreview.com/2024/10/01/1104387/2024-climate-tech-companies-kairos-power-molten-salt-nuclear-reactors/",
     "ut": 1727767800.0,
@@ -40138,31 +40159,10 @@
     "time_str_formatted": "01:00 PM, Tuesday, October 01, 2024"
   },
   {
-    "title": "2024 Climate Tech Companies to Watch: Sublime Systems and its method of electrifying cement-making",
-    "url": "https://www.technologyreview.com/2024/10/01/1104396/2024-climate-tech-companies-sublime-systems-low-emissions-cement/",
-    "ut": 1727767800.0,
-    "dir_path_unix": "data/articles/2024-climate-tech-compan.06924195",
-    "time_str_formatted": "01:00 PM, Tuesday, October 01, 2024"
-  },
-  {
-    "title": "2024 Climate Tech Companies to Watch: Solugen and its bio-based chemicals",
-    "url": "https://www.technologyreview.com/2024/10/01/1104403/2024-climate-tech-companies-solugen-chemicals/",
-    "ut": 1727767800.0,
-    "dir_path_unix": "data/articles/2024-climate-tech-compan.28accfaf",
-    "time_str_formatted": "01:00 PM, Tuesday, October 01, 2024"
-  },
-  {
     "title": "2024 Climate Tech Companies to Watch: Pano AI and its fire-detecting AI",
     "url": "https://www.technologyreview.com/2024/10/01/1104375/2024-climate-tech-companies-pano-ai-fire-detecting-ai/",
     "ut": 1727767800.0,
     "dir_path_unix": "data/articles/2024-climate-tech-compan.0a78d802",
-    "time_str_formatted": "01:00 PM, Tuesday, October 01, 2024"
-  },
-  {
-    "title": "2024 Climate Tech Companies to Watch: LanzaJet and its next-generation jet fuel",
-    "url": "https://www.technologyreview.com/2024/10/01/1104331/2024-climate-tech-companies-lanzajet-saf-next-generation-jet-fuel/",
-    "ut": 1727767800.0,
-    "dir_path_unix": "data/articles/2024-climate-tech-compan.e31b36f0",
     "time_str_formatted": "01:00 PM, Tuesday, October 01, 2024"
   },
   {
@@ -41301,16 +41301,16 @@
   },
   {
     "title": "How will  1.65  million  Muslims  vote  on Saturday?",
-    "url": "https://www.dailymirror.lk/plus/How-will-1-65-million-Muslims-vote-on-Saturday/352-291886",
+    "url": "https://www.dailymirror.lk/opinion/How-will-1-65-million-Muslims-vote-on-Saturday/172-291886",
     "ut": 1726595525.0,
-    "dir_path_unix": "data/articles/how-will-1-65-million-mu.26f9513b",
+    "dir_path_unix": "data/articles/how-will-1-65-million-mu.ace7aed5",
     "time_str_formatted": "11:22 PM, Tuesday, September 17, 2024"
   },
   {
     "title": "How will  1.65  million  Muslims  vote  on Saturday?",
-    "url": "https://www.dailymirror.lk/opinion/How-will-1-65-million-Muslims-vote-on-Saturday/172-291886",
+    "url": "https://www.dailymirror.lk/plus/How-will-1-65-million-Muslims-vote-on-Saturday/352-291886",
     "ut": 1726595525.0,
-    "dir_path_unix": "data/articles/how-will-1-65-million-mu.ace7aed5",
+    "dir_path_unix": "data/articles/how-will-1-65-million-mu.26f9513b",
     "time_str_formatted": "11:22 PM, Tuesday, September 17, 2024"
   },
   {
@@ -41706,17 +41706,17 @@
     "time_str_formatted": "09:00 AM, Thursday, September 12, 2024"
   },
   {
-    "title": "Meet the radio-obsessed civilian shaping Ukraine\u2019s drone defense",
-    "url": "https://www.technologyreview.com/2024/09/12/1103833/ukraine-russia-drone-war-flash-radio-serhii-beskrestnov-social-media/",
-    "ut": 1726097400.0,
-    "dir_path_unix": "data/articles/meet-the-radio-obsessed.b0ebabcf",
-    "time_str_formatted": "05:00 AM, Thursday, September 12, 2024"
-  },
-  {
     "title": "Meet 2024\u2019s climate innovators under 35",
     "url": "https://www.technologyreview.com/2024/09/12/1103908/climate-innovators-2024/",
     "ut": 1726097400.0,
     "dir_path_unix": "data/articles/meet-2024-s-climate-inno.b11c2acc",
+    "time_str_formatted": "05:00 AM, Thursday, September 12, 2024"
+  },
+  {
+    "title": "Meet the radio-obsessed civilian shaping Ukraine\u2019s drone defense",
+    "url": "https://www.technologyreview.com/2024/09/12/1103833/ukraine-russia-drone-war-flash-radio-serhii-beskrestnov-social-media/",
+    "ut": 1726097400.0,
+    "dir_path_unix": "data/articles/meet-the-radio-obsessed.b0ebabcf",
     "time_str_formatted": "05:00 AM, Thursday, September 12, 2024"
   },
   {
@@ -42344,16 +42344,16 @@
   },
   {
     "title": "Governance is second, building economy  comes first President Wickremesinghe",
-    "url": "https://www.dailymirror.lk/plus/Governance-is-second-building-economy-comes-first-President-Wickremesinghe/352-291041",
+    "url": "https://www.dailymirror.lk/opinion/Governance-is-second-building-economy-comes-first-President-Wickremesinghe/231-291041",
     "ut": 1725476964.0,
-    "dir_path_unix": "data/articles/governance-is-second-bui.452298b6",
+    "dir_path_unix": "data/articles/governance-is-second-bui.a2903ca0",
     "time_str_formatted": "12:39 AM, Thursday, September 05, 2024"
   },
   {
     "title": "Governance is second, building economy  comes first President Wickremesinghe",
-    "url": "https://www.dailymirror.lk/opinion/Governance-is-second-building-economy-comes-first-President-Wickremesinghe/231-291041",
+    "url": "https://www.dailymirror.lk/plus/Governance-is-second-building-economy-comes-first-President-Wickremesinghe/352-291041",
     "ut": 1725476964.0,
-    "dir_path_unix": "data/articles/governance-is-second-bui.a2903ca0",
+    "dir_path_unix": "data/articles/governance-is-second-bui.452298b6",
     "time_str_formatted": "12:39 AM, Thursday, September 05, 2024"
   },
   {
@@ -42792,16 +42792,16 @@
   },
   {
     "title": "Presidential debates and promise audits: Sri Lankan democracy\u2019s missing links",
-    "url": "https://www.dailymirror.lk/opinion/Presidential-debates-and-promise-audits-Sri-Lankan-democracys-missing-links/172-290629",
+    "url": "https://www.dailymirror.lk/plus/Presidential-debates-and-promise-audits-Sri-Lankan-democracys-missing-links/352-290629",
     "ut": 1724950912.0,
-    "dir_path_unix": "data/articles/presidential-debates-and.5ac325ae",
+    "dir_path_unix": "data/articles/presidential-debates-and.ddeb1b78",
     "time_str_formatted": "10:31 PM, Thursday, August 29, 2024"
   },
   {
     "title": "Presidential debates and promise audits: Sri Lankan democracy\u2019s missing links",
-    "url": "https://www.dailymirror.lk/plus/Presidential-debates-and-promise-audits-Sri-Lankan-democracys-missing-links/352-290629",
+    "url": "https://www.dailymirror.lk/opinion/Presidential-debates-and-promise-audits-Sri-Lankan-democracys-missing-links/172-290629",
     "ut": 1724950912.0,
-    "dir_path_unix": "data/articles/presidential-debates-and.ddeb1b78",
+    "dir_path_unix": "data/articles/presidential-debates-and.5ac325ae",
     "time_str_formatted": "10:31 PM, Thursday, August 29, 2024"
   },
   {
@@ -42819,17 +42819,17 @@
     "time_str_formatted": "06:00 PM, Thursday, August 29, 2024"
   },
   {
-    "title": "A new smart mask analyzes your breath to monitor your health",
-    "url": "https://www.technologyreview.com/2024/08/29/1103330/a-new-smart-mask-analyzes-your-breath-to-monitor-your-health/",
-    "ut": 1724920200.0,
-    "dir_path_unix": "data/articles/a-new-smart-mask-analyze.49e70bb5",
-    "time_str_formatted": "02:00 PM, Thursday, August 29, 2024"
-  },
-  {
     "title": "How machine learning is helping us probe the secret names of animals",
     "url": "https://www.technologyreview.com/2024/08/29/1103353/how-machine-learning-is-helping-us-probe-the-secret-names-of-animals/",
     "ut": 1724920200.0,
     "dir_path_unix": "data/articles/how-machine-learning-is.794ca5d1",
+    "time_str_formatted": "02:00 PM, Thursday, August 29, 2024"
+  },
+  {
+    "title": "A new smart mask analyzes your breath to monitor your health",
+    "url": "https://www.technologyreview.com/2024/08/29/1103330/a-new-smart-mask-analyzes-your-breath-to-monitor-your-health/",
+    "ut": 1724920200.0,
+    "dir_path_unix": "data/articles/a-new-smart-mask-analyze.49e70bb5",
     "time_str_formatted": "02:00 PM, Thursday, August 29, 2024"
   },
   {
@@ -42952,17 +42952,17 @@
     "time_str_formatted": "07:00 AM, Wednesday, August 28, 2024"
   },
   {
-    "title": "This startup is making coffee without coffee beans",
-    "url": "https://www.technologyreview.com/2024/08/28/1096751/prefer-coffee-upcycling-fermentation/",
-    "ut": 1724805000.0,
-    "dir_path_unix": "data/articles/this-startup-is-making-c.6583c5fc",
-    "time_str_formatted": "06:00 AM, Wednesday, August 28, 2024"
-  },
-  {
     "title": "Job title of the future: Weather maker",
     "url": "https://www.technologyreview.com/2024/08/28/1096738/digital-forest-ranger-future-jobs/",
     "ut": 1724805000.0,
     "dir_path_unix": "data/articles/job-title-of-the-future.c0179df5",
+    "time_str_formatted": "06:00 AM, Wednesday, August 28, 2024"
+  },
+  {
+    "title": "This startup is making coffee without coffee beans",
+    "url": "https://www.technologyreview.com/2024/08/28/1096751/prefer-coffee-upcycling-fermentation/",
+    "ut": 1724805000.0,
+    "dir_path_unix": "data/articles/this-startup-is-making-c.6583c5fc",
     "time_str_formatted": "06:00 AM, Wednesday, August 28, 2024"
   },
   {
@@ -43177,16 +43177,16 @@
   },
   {
     "title": "Ukraine\u2019s new gamble: Taking the war to the Russians",
-    "url": "https://www.dailymirror.lk/opinion/Ukraines-new-gamble-Taking-the-war-to-the-Russians/172-290282",
+    "url": "https://www.dailymirror.lk/plus/Ukraines-new-gamble-Taking-the-war-to-the-Russians/352-290282",
     "ut": 1724622609.0,
-    "dir_path_unix": "data/articles/ukraine-s-new-gamble-tak.daf124ee",
+    "dir_path_unix": "data/articles/ukraine-s-new-gamble-tak.b58b3275",
     "time_str_formatted": "03:20 AM, Monday, August 26, 2024"
   },
   {
     "title": "Ukraine\u2019s new gamble: Taking the war to the Russians",
-    "url": "https://www.dailymirror.lk/plus/Ukraines-new-gamble-Taking-the-war-to-the-Russians/352-290282",
+    "url": "https://www.dailymirror.lk/opinion/Ukraines-new-gamble-Taking-the-war-to-the-Russians/172-290282",
     "ut": 1724622609.0,
-    "dir_path_unix": "data/articles/ukraine-s-new-gamble-tak.b58b3275",
+    "dir_path_unix": "data/articles/ukraine-s-new-gamble-tak.daf124ee",
     "time_str_formatted": "03:20 AM, Monday, August 26, 2024"
   },
   {
@@ -43366,16 +43366,16 @@
   },
   {
     "title": "Covid-19  policy,  a breach of trust",
-    "url": "https://www.dailymirror.lk/opinion/Covid-19-policy-a-breach-of-trust/172-290134",
+    "url": "https://www.dailymirror.lk/plus/Covid-19-policy-a-breach-of-trust/352-290134",
     "ut": 1724358935.0,
-    "dir_path_unix": "data/articles/covid-19-policy-a-breach.63ccd862",
+    "dir_path_unix": "data/articles/covid-19-policy-a-breach.ebea5ae7",
     "time_str_formatted": "02:05 AM, Friday, August 23, 2024"
   },
   {
     "title": "Covid-19  policy,  a breach of trust",
-    "url": "https://www.dailymirror.lk/plus/Covid-19-policy-a-breach-of-trust/352-290134",
+    "url": "https://www.dailymirror.lk/opinion/Covid-19-policy-a-breach-of-trust/172-290134",
     "ut": 1724358935.0,
-    "dir_path_unix": "data/articles/covid-19-policy-a-breach.ebea5ae7",
+    "dir_path_unix": "data/articles/covid-19-policy-a-breach.63ccd862",
     "time_str_formatted": "02:05 AM, Friday, August 23, 2024"
   },
   {
@@ -43435,17 +43435,17 @@
     "time_str_formatted": "08:39 AM, Thursday, August 22, 2024"
   },
   {
-    "title": "Want to understand the future of technology? Take a look at this one obscure metal.",
-    "url": "https://www.technologyreview.com/2024/08/22/1097189/future-material-demand-neodymium/",
-    "ut": 1724286600.0,
-    "dir_path_unix": "data/articles/want-to-understand-the-f.34b7bb83",
-    "time_str_formatted": "06:00 AM, Thursday, August 22, 2024"
-  },
-  {
     "title": "Beyond gene-edited babies: the possible paths for tinkering with human evolution",
     "url": "https://www.technologyreview.com/2024/08/22/1096458/crispr-gene-editing-babies-evolution/",
     "ut": 1724286600.0,
     "dir_path_unix": "data/articles/beyond-gene-edited-babie.767ce5db",
+    "time_str_formatted": "06:00 AM, Thursday, August 22, 2024"
+  },
+  {
+    "title": "Want to understand the future of technology? Take a look at this one obscure metal.",
+    "url": "https://www.technologyreview.com/2024/08/22/1097189/future-material-demand-neodymium/",
+    "ut": 1724286600.0,
+    "dir_path_unix": "data/articles/want-to-understand-the-f.34b7bb83",
     "time_str_formatted": "06:00 AM, Thursday, August 22, 2024"
   },
   {
@@ -43624,17 +43624,17 @@
     "time_str_formatted": "05:38 AM, Tuesday, August 20, 2024"
   },
   {
-    "title": "How to fine-tune AI for prosperity",
-    "url": "https://www.technologyreview.com/2024/08/20/1096733/how-to-fine-tune-ai-for-prosperity/",
-    "ut": 1724110200.0,
-    "dir_path_unix": "data/articles/how-to-fine-tune-ai-for.a87afeca",
-    "time_str_formatted": "05:00 AM, Tuesday, August 20, 2024"
-  },
-  {
     "title": "Why you\u2019re about to see a lot more drones in the sky",
     "url": "https://www.technologyreview.com/2024/08/20/1097005/why-youre-about-to-see-a-lot-more-drones-in-the-sky/",
     "ut": 1724110200.0,
     "dir_path_unix": "data/articles/why-you-re-about-to-see.47cd9417",
+    "time_str_formatted": "05:00 AM, Tuesday, August 20, 2024"
+  },
+  {
+    "title": "How to fine-tune AI for prosperity",
+    "url": "https://www.technologyreview.com/2024/08/20/1096733/how-to-fine-tune-ai-for-prosperity/",
+    "ut": 1724110200.0,
+    "dir_path_unix": "data/articles/how-to-fine-tune-ai-for.a87afeca",
     "time_str_formatted": "05:00 AM, Tuesday, August 20, 2024"
   },
   {
@@ -43799,17 +43799,17 @@
     "time_str_formatted": "12:05 PM, Friday, August 16, 2024"
   },
   {
-    "title": "Escaping Spotify\u2019s algorithm",
-    "url": "https://www.technologyreview.com/2024/08/16/1096276/spotify-algorithms-music-discovery-ux/",
-    "ut": 1723771800.0,
-    "dir_path_unix": "data/articles/escaping-spotify-s-algor.efbbe676",
-    "time_str_formatted": "07:00 AM, Friday, August 16, 2024"
-  },
-  {
     "title": "How to break free of Spotify\u2019s algorithm",
     "url": "https://www.technologyreview.com/2024/08/16/1096276/spotify-algorithms-music-discovery-ux/",
     "ut": 1723771800.0,
     "dir_path_unix": "data/articles/how-to-break-free-of-spo.efbbe676",
+    "time_str_formatted": "07:00 AM, Friday, August 16, 2024"
+  },
+  {
+    "title": "Escaping Spotify\u2019s algorithm",
+    "url": "https://www.technologyreview.com/2024/08/16/1096276/spotify-algorithms-music-discovery-ux/",
+    "ut": 1723771800.0,
+    "dir_path_unix": "data/articles/escaping-spotify-s-algor.efbbe676",
     "time_str_formatted": "07:00 AM, Friday, August 16, 2024"
   },
   {
@@ -44059,30 +44059,30 @@
   },
   {
     "title": "\u201cBangladesh vs Sri Lanka\u201d  - A Tie?",
-    "url": "https://www.dailymirror.lk/plus/Bangladesh-vs-Sri-Lanka-A-Tie/352-289462",
-    "ut": 1723572865.0,
-    "dir_path_unix": "data/articles/bangladesh-vs-sri-lanka.cf74d30d",
-    "time_str_formatted": "11:44 PM, Tuesday, August 13, 2024"
-  },
-  {
-    "title": "\u201cBangladesh vs Sri Lanka\u201d  - A Tie?",
     "url": "https://www.dailymirror.lk/opinion/Bangladesh-vs-Sri-Lanka-A-Tie/172-289462",
     "ut": 1723572865.0,
     "dir_path_unix": "data/articles/bangladesh-vs-sri-lanka.717cb2cb",
     "time_str_formatted": "11:44 PM, Tuesday, August 13, 2024"
   },
   {
-    "title": "Who could have been Sri Lanka\u2019s Muhammad Yunus if Ranil did not take over?",
-    "url": "https://www.dailymirror.lk/opinion/Who-could-have-been-Sri-Lankas-Muhammad-Yunus-if-Ranil-did-not-take-over/172-289461",
-    "ut": 1723572649.0,
-    "dir_path_unix": "data/articles/who-could-have-been-sri.e1d38ccc",
-    "time_str_formatted": "11:40 PM, Tuesday, August 13, 2024"
+    "title": "\u201cBangladesh vs Sri Lanka\u201d  - A Tie?",
+    "url": "https://www.dailymirror.lk/plus/Bangladesh-vs-Sri-Lanka-A-Tie/352-289462",
+    "ut": 1723572865.0,
+    "dir_path_unix": "data/articles/bangladesh-vs-sri-lanka.cf74d30d",
+    "time_str_formatted": "11:44 PM, Tuesday, August 13, 2024"
   },
   {
     "title": "Who could have been Sri Lanka\u2019s Muhammad Yunus if Ranil did not take over?",
     "url": "https://www.dailymirror.lk/opinion/Who-could-have-been-Sri-Lankas-Muhammad-Yunus-if-Ranil-did-not-take-over/231-289461",
     "ut": 1723572649.0,
     "dir_path_unix": "data/articles/who-could-have-been-sri.cdc7065d",
+    "time_str_formatted": "11:40 PM, Tuesday, August 13, 2024"
+  },
+  {
+    "title": "Who could have been Sri Lanka\u2019s Muhammad Yunus if Ranil did not take over?",
+    "url": "https://www.dailymirror.lk/opinion/Who-could-have-been-Sri-Lankas-Muhammad-Yunus-if-Ranil-did-not-take-over/172-289461",
+    "ut": 1723572649.0,
+    "dir_path_unix": "data/articles/who-could-have-been-sri.e1d38ccc",
     "time_str_formatted": "11:40 PM, Tuesday, August 13, 2024"
   },
   {
@@ -44122,16 +44122,16 @@
   },
   {
     "title": "Roots of Islamophobia in UK",
-    "url": "https://www.dailymirror.lk/plus/Roots-of-Islamophobia-in-UK/352-289378",
+    "url": "https://www.dailymirror.lk/opinion/Roots-of-Islamophobia-in-UK/172-289378",
     "ut": 1723505192.0,
-    "dir_path_unix": "data/articles/roots-of-islamophobia-in.8cf2dd89",
+    "dir_path_unix": "data/articles/roots-of-islamophobia-in.73639a1c",
     "time_str_formatted": "04:56 AM, Tuesday, August 13, 2024"
   },
   {
     "title": "Roots of Islamophobia in UK",
-    "url": "https://www.dailymirror.lk/opinion/Roots-of-Islamophobia-in-UK/172-289378",
+    "url": "https://www.dailymirror.lk/plus/Roots-of-Islamophobia-in-UK/352-289378",
     "ut": 1723505192.0,
-    "dir_path_unix": "data/articles/roots-of-islamophobia-in.73639a1c",
+    "dir_path_unix": "data/articles/roots-of-islamophobia-in.8cf2dd89",
     "time_str_formatted": "04:56 AM, Tuesday, August 13, 2024"
   },
   {
@@ -44443,17 +44443,17 @@
     "time_str_formatted": "06:06 AM, Thursday, August 08, 2024"
   },
   {
-    "title": "Myanmar\u2019s cyber slave camps : How job seekers are lured into a  crime corridor",
-    "url": "https://www.dailymirror.lk/recomended-news/Myanmars-cyber-slave-camps-How-job-seekers-are-lured-into-a-crime-corridor/277-289026",
-    "ut": 1723055301.0,
-    "dir_path_unix": "data/articles/myanmar-s-cyber-slave-ca.6bae5d75",
-    "time_str_formatted": "11:58 PM, Wednesday, August 07, 2024"
-  },
-  {
     "title": "Myanmar\u2019s cyber slave camps How job seekers are lured into a  crime corridor",
     "url": "https://www.dailymirror.lk/plus/Myanmars-cyber-slave-camps-How-job-seekers-are-lured-into-a-crime-corridor/352-289026",
     "ut": 1723055301.0,
     "dir_path_unix": "data/articles/myanmar-s-cyber-slave-ca.a0c62a26",
+    "time_str_formatted": "11:58 PM, Wednesday, August 07, 2024"
+  },
+  {
+    "title": "Myanmar\u2019s cyber slave camps : How job seekers are lured into a  crime corridor",
+    "url": "https://www.dailymirror.lk/recomended-news/Myanmars-cyber-slave-camps-How-job-seekers-are-lured-into-a-crime-corridor/277-289026",
+    "ut": 1723055301.0,
+    "dir_path_unix": "data/articles/myanmar-s-cyber-slave-ca.6bae5d75",
     "time_str_formatted": "11:58 PM, Wednesday, August 07, 2024"
   },
   {
@@ -44625,10 +44625,10 @@
     "time_str_formatted": "06:00 AM, Tuesday, August 06, 2024"
   },
   {
-    "title": "\u201cNo foreign country is funding me\u2019\u2019  \u201cMy visits to China and India were sponsored by those respective Governments\u201d - Anura Kumara Dissanayake",
-    "url": "https://www.dailymirror.lk/top-story/No-foreign-country-is-funding-me-My-visits-to-China-and-India-were-sponsored-by-those-respective-Governments-Anura-Kumara-Dissanayake/155-288844",
+    "title": "\u201cNO FOREIGN COUNTRY  IS FUNDING ME\u201d \u201cMY VISITS TO CHINA AND INDIA  WERE SPONSORED BY THOSE  RESPECTIVE GOVERNMENTS\u201d - Anura Kumara Dissanayake",
+    "url": "https://www.dailymirror.lk/hard-talk/NO-FOREIGN-COUNTRY-IS-FUNDING-ME-MY-VISITS-TO-CHINA-AND-INDIA-WERE-SPONSORED-BY-THOSE-RESPECTIVE-GOVERNMENTS-Anura-Kumara-Dissanayake/334-288844",
     "ut": 1722903653.0,
-    "dir_path_unix": "data/articles/no-foreign-country-is-f.84efaf0c",
+    "dir_path_unix": "data/articles/no-foreign-country-is-f.c16ac61f",
     "time_str_formatted": "05:50 AM, Tuesday, August 06, 2024"
   },
   {
@@ -44639,10 +44639,10 @@
     "time_str_formatted": "05:50 AM, Tuesday, August 06, 2024"
   },
   {
-    "title": "\u201cNO FOREIGN COUNTRY  IS FUNDING ME\u201d \u201cMY VISITS TO CHINA AND INDIA  WERE SPONSORED BY THOSE  RESPECTIVE GOVERNMENTS\u201d - Anura Kumara Dissanayake",
-    "url": "https://www.dailymirror.lk/hard-talk/NO-FOREIGN-COUNTRY-IS-FUNDING-ME-MY-VISITS-TO-CHINA-AND-INDIA-WERE-SPONSORED-BY-THOSE-RESPECTIVE-GOVERNMENTS-Anura-Kumara-Dissanayake/334-288844",
+    "title": "\u201cNo foreign country is funding me\u2019\u2019  \u201cMy visits to China and India were sponsored by those respective Governments\u201d - Anura Kumara Dissanayake",
+    "url": "https://www.dailymirror.lk/top-story/No-foreign-country-is-funding-me-My-visits-to-China-and-India-were-sponsored-by-those-respective-Governments-Anura-Kumara-Dissanayake/155-288844",
     "ut": 1722903653.0,
-    "dir_path_unix": "data/articles/no-foreign-country-is-f.c16ac61f",
+    "dir_path_unix": "data/articles/no-foreign-country-is-f.84efaf0c",
     "time_str_formatted": "05:50 AM, Tuesday, August 06, 2024"
   },
   {
@@ -44723,17 +44723,17 @@
     "time_str_formatted": "12:05 PM, Monday, August 05, 2024"
   },
   {
-    "title": "We need to prepare for \u2018addictive intelligence\u2019",
-    "url": "https://www.technologyreview.com/2024/08/05/1095600/we-need-to-prepare-for-addictive-intelligence/",
-    "ut": 1722814200.0,
-    "dir_path_unix": "data/articles/we-need-to-prepare-for-a.d6eb4f27",
-    "time_str_formatted": "05:00 AM, Monday, August 05, 2024"
-  },
-  {
     "title": "Hydrogen bikes are struggling to gain traction in China",
     "url": "https://www.technologyreview.com/2024/08/05/1095637/china-hydrogen-shared-bike-youon/",
     "ut": 1722814200.0,
     "dir_path_unix": "data/articles/hydrogen-bikes-are-strug.85eaec8d",
+    "time_str_formatted": "05:00 AM, Monday, August 05, 2024"
+  },
+  {
+    "title": "We need to prepare for \u2018addictive intelligence\u2019",
+    "url": "https://www.technologyreview.com/2024/08/05/1095600/we-need-to-prepare-for-addictive-intelligence/",
+    "ut": 1722814200.0,
+    "dir_path_unix": "data/articles/we-need-to-prepare-for-a.d6eb4f27",
     "time_str_formatted": "05:00 AM, Monday, August 05, 2024"
   },
   {
@@ -45459,16 +45459,16 @@
   },
   {
     "title": "Ranil Wickremesinghe: the pragmatic leadership during challenging times",
-    "url": "https://www.ft.lk/columns/Ranil-Wickremesinghe-the-pragmatic-leadership-during-challenging-times/4-764663",
+    "url": "https://www.ft.lk/opinion/Ranil-Wickremesinghe-the-pragmatic-leadership-during-challenging-times/14-764663",
     "ut": 1721780221.0,
-    "dir_path_unix": "data/articles/ranil-wickremesinghe-the.302efc82",
+    "dir_path_unix": "data/articles/ranil-wickremesinghe-the.81f822a4",
     "time_str_formatted": "05:47 AM, Wednesday, July 24, 2024"
   },
   {
     "title": "Ranil Wickremesinghe: the pragmatic leadership during challenging times",
-    "url": "https://www.ft.lk/opinion/Ranil-Wickremesinghe-the-pragmatic-leadership-during-challenging-times/14-764663",
+    "url": "https://www.ft.lk/columns/Ranil-Wickremesinghe-the-pragmatic-leadership-during-challenging-times/4-764663",
     "ut": 1721780221.0,
-    "dir_path_unix": "data/articles/ranil-wickremesinghe-the.81f822a4",
+    "dir_path_unix": "data/articles/ranil-wickremesinghe-the.302efc82",
     "time_str_formatted": "05:47 AM, Wednesday, July 24, 2024"
   },
   {
@@ -46473,17 +46473,17 @@
     "time_str_formatted": "12:05 PM, Thursday, July 04, 2024"
   },
   {
-    "title": "EIU tops the list of world\u2019s best economic forecasters",
-    "url": "https://www.eiu.com/n/eiu-tops-the-list-of-worlds-best-economic-forecasters/",
-    "ut": 1720064408.0,
-    "dir_path_unix": "data/articles/eiu-tops-the-list-of-wor.e3087878",
-    "time_str_formatted": "09:10 AM, Thursday, July 04, 2024"
-  },
-  {
     "title": "EIU named most awarded economic forecasting firm in 2024",
     "url": "https://www.eiu.com/n/eiu-most-awarded-economic-forecaster/",
     "ut": 1720064408.0,
     "dir_path_unix": "data/articles/eiu-named-most-awarded-e.d49eae85",
+    "time_str_formatted": "09:10 AM, Thursday, July 04, 2024"
+  },
+  {
+    "title": "EIU tops the list of world\u2019s best economic forecasters",
+    "url": "https://www.eiu.com/n/eiu-tops-the-list-of-worlds-best-economic-forecasters/",
+    "ut": 1720064408.0,
+    "dir_path_unix": "data/articles/eiu-tops-the-list-of-wor.e3087878",
     "time_str_formatted": "09:10 AM, Thursday, July 04, 2024"
   },
   {
@@ -46985,16 +46985,16 @@
   },
   {
     "title": "Sri Lanka economic recovery gathers pace",
-    "url": "https://www.ft.lk/columns/Sri-Lanka-economic-recovery-gathers-pace/4-763413",
+    "url": "https://www.ft.lk/opinion/Sri-Lanka-economic-recovery-gathers-pace/14-763413",
     "ut": 1719255002.0,
-    "dir_path_unix": "data/articles/sri-lanka-economic-recov.ca84e689",
+    "dir_path_unix": "data/articles/sri-lanka-economic-recov.43a2618b",
     "time_str_formatted": "12:20 AM, Tuesday, June 25, 2024"
   },
   {
     "title": "Sri Lanka economic recovery gathers pace",
-    "url": "https://www.ft.lk/opinion/Sri-Lanka-economic-recovery-gathers-pace/14-763413",
+    "url": "https://www.ft.lk/columns/Sri-Lanka-economic-recovery-gathers-pace/4-763413",
     "ut": 1719255002.0,
-    "dir_path_unix": "data/articles/sri-lanka-economic-recov.43a2618b",
+    "dir_path_unix": "data/articles/sri-lanka-economic-recov.ca84e689",
     "time_str_formatted": "12:20 AM, Tuesday, June 25, 2024"
   },
   {
@@ -47202,16 +47202,16 @@
   },
   {
     "title": "Responding to Shantha Jayaratne\u2019s bogus claims",
-    "url": "https://www.ft.lk/columns/Responding-to-Shantha-Jayaratne-s-bogus-claims/4-763272",
+    "url": "https://www.ft.lk/opinion/Responding-to-Shantha-Jayaratne-s-bogus-claims/14-763272",
     "ut": 1718840829.0,
-    "dir_path_unix": "data/articles/responding-to-shantha-ja.1fd5748a",
+    "dir_path_unix": "data/articles/responding-to-shantha-ja.9be89b3a",
     "time_str_formatted": "05:17 AM, Thursday, June 20, 2024"
   },
   {
     "title": "Responding to Shantha Jayaratne\u2019s bogus claims",
-    "url": "https://www.ft.lk/opinion/Responding-to-Shantha-Jayaratne-s-bogus-claims/14-763272",
+    "url": "https://www.ft.lk/columns/Responding-to-Shantha-Jayaratne-s-bogus-claims/4-763272",
     "ut": 1718840829.0,
-    "dir_path_unix": "data/articles/responding-to-shantha-ja.9be89b3a",
+    "dir_path_unix": "data/articles/responding-to-shantha-ja.1fd5748a",
     "time_str_formatted": "05:17 AM, Thursday, June 20, 2024"
   },
   {
@@ -47439,6 +47439,13 @@
     "time_str_formatted": "12:25 PM, Friday, June 14, 2024"
   },
   {
+    "title": "Biotech companies are trying to make milk without cows",
+    "url": "https://www.technologyreview.com/2024/06/14/1093727/biotech-companies-are-trying-to-make-milk-without-cows/",
+    "ut": 1718321400.0,
+    "dir_path_unix": "data/articles/biotech-companies-are-tr.938fc88e",
+    "time_str_formatted": "05:00 AM, Friday, June 14, 2024"
+  },
+  {
     "title": "This London non-profit is now one of the biggest backers of geoengineering research",
     "url": "https://www.technologyreview.com/2024/06/14/1093778/foundations-are-lining-up-to-fund-geoengineering-research/",
     "ut": 1718321400.0,
@@ -47450,13 +47457,6 @@
     "url": "https://www.technologyreview.com/2024/06/14/1093384/catan-climate-change-board-games/",
     "ut": 1718321400.0,
     "dir_path_unix": "data/articles/these-board-games-want-y.23cfced6",
-    "time_str_formatted": "05:00 AM, Friday, June 14, 2024"
-  },
-  {
-    "title": "Biotech companies are trying to make milk without cows",
-    "url": "https://www.technologyreview.com/2024/06/14/1093727/biotech-companies-are-trying-to-make-milk-without-cows/",
-    "ut": 1718321400.0,
-    "dir_path_unix": "data/articles/biotech-companies-are-tr.938fc88e",
     "time_str_formatted": "05:00 AM, Friday, June 14, 2024"
   },
   {
@@ -47649,17 +47649,17 @@
     "time_str_formatted": "12:27 AM, Saturday, June 08, 2024"
   },
   {
-    "title": "The right to strike and motivated strikes",
-    "url": "https://www.dailymirror.lk/opinion/The-right-to-strike-and-motivated-strikes/172-284353",
-    "ut": 1717785000.0,
-    "dir_path_unix": "data/articles/the-right-to-strike-and.1c3c4dc6",
-    "time_str_formatted": "12:00 AM, Saturday, June 08, 2024"
-  },
-  {
     "title": "Presidential election: Good and bad foreign meddling",
     "url": "https://www.dailymirror.lk/opinion/Presidential-election-Good-and-bad-foreign-meddling/172-284355",
     "ut": 1717785000.0,
     "dir_path_unix": "data/articles/presidential-election-go.91a96aea",
+    "time_str_formatted": "12:00 AM, Saturday, June 08, 2024"
+  },
+  {
+    "title": "The right to strike and motivated strikes",
+    "url": "https://www.dailymirror.lk/opinion/The-right-to-strike-and-motivated-strikes/172-284353",
+    "ut": 1717785000.0,
+    "dir_path_unix": "data/articles/the-right-to-strike-and.1c3c4dc6",
     "time_str_formatted": "12:00 AM, Saturday, June 08, 2024"
   },
   {
@@ -47859,6 +47859,13 @@
     "time_str_formatted": "12:36 AM, Thursday, June 06, 2024"
   },
   {
+    "title": "Lifestyles of politicians and the life of an artist",
+    "url": "https://www.dailymirror.lk/opinion/Lifestyles-of-politicians-and-the-life-of-an-artist/172-284193",
+    "ut": 1717612200.0,
+    "dir_path_unix": "data/articles/lifestyles-of-politician.864c502c",
+    "time_str_formatted": "12:00 AM, Thursday, June 06, 2024"
+  },
+  {
     "title": "An assessment of China growing ties with the Arab world",
     "url": "https://www.dailymirror.lk/opinion/An-assessment-of-China-growing-ties-with-the-Arab-world/172-284189",
     "ut": 1717612200.0,
@@ -47870,13 +47877,6 @@
     "url": "https://www.dailymirror.lk/opinion/Sports-for-peace-and-development/172-284192",
     "ut": 1717612200.0,
     "dir_path_unix": "data/articles/sports-for-peace-and-dev.dc120c81",
-    "time_str_formatted": "12:00 AM, Thursday, June 06, 2024"
-  },
-  {
-    "title": "Lifestyles of politicians and the life of an artist",
-    "url": "https://www.dailymirror.lk/opinion/Lifestyles-of-politicians-and-the-life-of-an-artist/172-284193",
-    "ut": 1717612200.0,
-    "dir_path_unix": "data/articles/lifestyles-of-politician.864c502c",
     "time_str_formatted": "12:00 AM, Thursday, June 06, 2024"
   },
   {
@@ -48014,16 +48014,16 @@
   },
   {
     "title": "Switch in policy needed: Tobacco control in Sri Lanka a failed experiment",
-    "url": "https://www.ft.lk/opinion/Switch-in-policy-needed-Tobacco-control-in-Sri-Lanka-a-failed-experiment/14-762579",
+    "url": "https://www.ft.lk/columns/Switch-in-policy-needed-Tobacco-control-in-Sri-Lanka-a-failed-experiment/4-762579",
     "ut": 1717447708.0,
-    "dir_path_unix": "data/articles/switch-in-policy-needed.7861315e",
+    "dir_path_unix": "data/articles/switch-in-policy-needed.1fdc0e56",
     "time_str_formatted": "02:18 AM, Tuesday, June 04, 2024"
   },
   {
     "title": "Switch in policy needed: Tobacco control in Sri Lanka a failed experiment",
-    "url": "https://www.ft.lk/columns/Switch-in-policy-needed-Tobacco-control-in-Sri-Lanka-a-failed-experiment/4-762579",
+    "url": "https://www.ft.lk/opinion/Switch-in-policy-needed-Tobacco-control-in-Sri-Lanka-a-failed-experiment/14-762579",
     "ut": 1717447708.0,
-    "dir_path_unix": "data/articles/switch-in-policy-needed.1fdc0e56",
+    "dir_path_unix": "data/articles/switch-in-policy-needed.7861315e",
     "time_str_formatted": "02:18 AM, Tuesday, June 04, 2024"
   },
   {
@@ -48034,17 +48034,17 @@
     "time_str_formatted": "12:02 AM, Tuesday, June 04, 2024"
   },
   {
-    "title": "O/L Exam mess puts Department of Examinations in soup!",
-    "url": "https://www.dailymirror.lk/opinion/OL-Exam-mess-puts-Department-of-Examinations-in-soup/172-284038",
-    "ut": 1717439460.0,
-    "dir_path_unix": "data/articles/o-l-exam-mess-puts-depar.5ea83604",
-    "time_str_formatted": "12:01 AM, Tuesday, June 04, 2024"
-  },
-  {
     "title": "\u201cWe need to dream new dreams\u201d",
     "url": "https://www.dailymirror.lk/opinion/We-need-to-dream-new-dreams/172-284034",
     "ut": 1717439460.0,
     "dir_path_unix": "data/articles/we-need-to-dream-new-dr.cc906dec",
+    "time_str_formatted": "12:01 AM, Tuesday, June 04, 2024"
+  },
+  {
+    "title": "O/L Exam mess puts Department of Examinations in soup!",
+    "url": "https://www.dailymirror.lk/opinion/OL-Exam-mess-puts-Department-of-Examinations-in-soup/172-284038",
+    "ut": 1717439460.0,
+    "dir_path_unix": "data/articles/o-l-exam-mess-puts-depar.5ea83604",
     "time_str_formatted": "12:01 AM, Tuesday, June 04, 2024"
   },
   {
@@ -48056,30 +48056,30 @@
   },
   {
     "title": "Inflation on what horizon?",
-    "url": "https://www.ft.lk/columns/Inflation-on-what-horizon/4-762544",
-    "ut": 1717429016.0,
-    "dir_path_unix": "data/articles/inflation-on-what-horizo.eeebce9f",
-    "time_str_formatted": "09:06 PM, Monday, June 03, 2024"
-  },
-  {
-    "title": "Inflation on what horizon?",
     "url": "https://www.ft.lk/opinion/Inflation-on-what-horizon/14-762544",
     "ut": 1717429016.0,
     "dir_path_unix": "data/articles/inflation-on-what-horizo.84f23bbc",
     "time_str_formatted": "09:06 PM, Monday, June 03, 2024"
   },
   {
-    "title": "Postponing elections: Are there limits to popular sovereignty?",
-    "url": "https://www.ft.lk/columns/Postponing-elections-Are-there-limits-to-popular-sovereignty/4-762543",
-    "ut": 1717428628.0,
-    "dir_path_unix": "data/articles/postponing-elections-are.72609ff9",
-    "time_str_formatted": "09:00 PM, Monday, June 03, 2024"
+    "title": "Inflation on what horizon?",
+    "url": "https://www.ft.lk/columns/Inflation-on-what-horizon/4-762544",
+    "ut": 1717429016.0,
+    "dir_path_unix": "data/articles/inflation-on-what-horizo.eeebce9f",
+    "time_str_formatted": "09:06 PM, Monday, June 03, 2024"
   },
   {
     "title": "Postponing elections: Are there limits to popular sovereignty?",
     "url": "https://www.ft.lk/opinion/Postponing-elections-Are-there-limits-to-popular-sovereignty/14-762543",
     "ut": 1717428628.0,
     "dir_path_unix": "data/articles/postponing-elections-are.8019599d",
+    "time_str_formatted": "09:00 PM, Monday, June 03, 2024"
+  },
+  {
+    "title": "Postponing elections: Are there limits to popular sovereignty?",
+    "url": "https://www.ft.lk/columns/Postponing-elections-Are-there-limits-to-popular-sovereignty/4-762543",
+    "ut": 1717428628.0,
+    "dir_path_unix": "data/articles/postponing-elections-are.72609ff9",
     "time_str_formatted": "09:00 PM, Monday, June 03, 2024"
   },
   {
@@ -48188,17 +48188,17 @@
     "time_str_formatted": "12:03 AM, Saturday, June 01, 2024"
   },
   {
-    "title": "Range Bandara\u2019s   \u201cLoud Thinking\u201d and Ranil\u2019s election campaign",
-    "url": "https://www.dailymirror.lk/opinion/Range-Bandaras-Loud-Thinking-and-Ranils-election-campaign/172-283848",
-    "ut": 1717180200.0,
-    "dir_path_unix": "data/articles/range-bandara-s-loud-thi.ae3b64a7",
-    "time_str_formatted": "12:00 AM, Saturday, June 01, 2024"
-  },
-  {
     "title": "Referendum to extend President\u2019s term: Is it ploy to avoid election defeat?",
     "url": "https://www.dailymirror.lk/opinion/Referendum-to-extend-Presidents-term-Is-it-ploy-to-avoid-election-defeat/172-283853",
     "ut": 1717180200.0,
     "dir_path_unix": "data/articles/referendum-to-extend-pre.fe67946d",
+    "time_str_formatted": "12:00 AM, Saturday, June 01, 2024"
+  },
+  {
+    "title": "Range Bandara\u2019s   \u201cLoud Thinking\u201d and Ranil\u2019s election campaign",
+    "url": "https://www.dailymirror.lk/opinion/Range-Bandaras-Loud-Thinking-and-Ranils-election-campaign/172-283848",
+    "ut": 1717180200.0,
+    "dir_path_unix": "data/articles/range-bandara-s-loud-thi.ae3b64a7",
     "time_str_formatted": "12:00 AM, Saturday, June 01, 2024"
   },
   {
@@ -48300,10 +48300,10 @@
     "time_str_formatted": "05:33 AM, Friday, May 31, 2024"
   },
   {
-    "title": "Lies used in the name of transforming a nation",
-    "url": "https://www.dailymirror.lk/opinion/Lies-used-in-the-name-of-transforming-a-nation/172-283728",
+    "title": "Matara hospital rocks parents\u2019 world misplacing stillborn",
+    "url": "https://www.dailymirror.lk/news-features/Matara-hospital-rocks-parents-world-misplacing-stillborn/131-283737",
     "ut": 1717093800.0,
-    "dir_path_unix": "data/articles/lies-used-in-the-name-of.e1276bde",
+    "dir_path_unix": "data/articles/matara-hospital-rocks-pa.353764b5",
     "time_str_formatted": "12:00 AM, Friday, May 31, 2024"
   },
   {
@@ -48314,10 +48314,10 @@
     "time_str_formatted": "12:00 AM, Friday, May 31, 2024"
   },
   {
-    "title": "Matara hospital rocks parents\u2019 world misplacing stillborn",
-    "url": "https://www.dailymirror.lk/news-features/Matara-hospital-rocks-parents-world-misplacing-stillborn/131-283737",
+    "title": "Lies used in the name of transforming a nation",
+    "url": "https://www.dailymirror.lk/opinion/Lies-used-in-the-name-of-transforming-a-nation/172-283728",
     "ut": 1717093800.0,
-    "dir_path_unix": "data/articles/matara-hospital-rocks-pa.353764b5",
+    "dir_path_unix": "data/articles/lies-used-in-the-name-of.e1276bde",
     "time_str_formatted": "12:00 AM, Friday, May 31, 2024"
   },
   {
@@ -48377,10 +48377,10 @@
     "time_str_formatted": "12:00 AM, Thursday, May 30, 2024"
   },
   {
-    "title": "Why are boys falling behind in education and what can we do about it?",
-    "url": "https://www.dailymirror.lk/opinion/Why-are-boys-falling-behind-in-education-and-what-can-we-do-about-it/172-283638",
+    "title": "Unlocking economic growth and Strategic Advantages: Potential benefits for Sri Lanka from BRICS",
+    "url": "https://www.dailymirror.lk/opinion/Unlocking-economic-growth-and-Strategic-Advantages-Potential-benefits-for-Sri-Lanka-from-BRICS/172-283634",
     "ut": 1717007400.0,
-    "dir_path_unix": "data/articles/why-are-boys-falling-beh.4de96379",
+    "dir_path_unix": "data/articles/unlocking-economic-growt.1b773504",
     "time_str_formatted": "12:00 AM, Thursday, May 30, 2024"
   },
   {
@@ -48391,10 +48391,10 @@
     "time_str_formatted": "12:00 AM, Thursday, May 30, 2024"
   },
   {
-    "title": "Unlocking economic growth and Strategic Advantages: Potential benefits for Sri Lanka from BRICS",
-    "url": "https://www.dailymirror.lk/opinion/Unlocking-economic-growth-and-Strategic-Advantages-Potential-benefits-for-Sri-Lanka-from-BRICS/172-283634",
+    "title": "Why are boys falling behind in education and what can we do about it?",
+    "url": "https://www.dailymirror.lk/opinion/Why-are-boys-falling-behind-in-education-and-what-can-we-do-about-it/172-283638",
     "ut": 1717007400.0,
-    "dir_path_unix": "data/articles/unlocking-economic-growt.1b773504",
+    "dir_path_unix": "data/articles/why-are-boys-falling-beh.4de96379",
     "time_str_formatted": "12:00 AM, Thursday, May 30, 2024"
   },
   {
@@ -48441,16 +48441,16 @@
   },
   {
     "title": "Is the Swiss auction legally valid?",
-    "url": "https://www.ft.lk/opinion/Is-the-Swiss-auction-legally-valid/14-762274",
+    "url": "https://www.ft.lk/columns/Is-the-Swiss-auction-legally-valid/4-762274",
     "ut": 1716921906.0,
-    "dir_path_unix": "data/articles/is-the-swiss-auction-leg.cce2266c",
+    "dir_path_unix": "data/articles/is-the-swiss-auction-leg.3a3b9943",
     "time_str_formatted": "12:15 AM, Wednesday, May 29, 2024"
   },
   {
     "title": "Is the Swiss auction legally valid?",
-    "url": "https://www.ft.lk/columns/Is-the-Swiss-auction-legally-valid/4-762274",
+    "url": "https://www.ft.lk/opinion/Is-the-Swiss-auction-legally-valid/14-762274",
     "ut": 1716921906.0,
-    "dir_path_unix": "data/articles/is-the-swiss-auction-leg.3a3b9943",
+    "dir_path_unix": "data/articles/is-the-swiss-auction-leg.cce2266c",
     "time_str_formatted": "12:15 AM, Wednesday, May 29, 2024"
   },
   {
@@ -48525,16 +48525,16 @@
   },
   {
     "title": "Who guards the guardians?",
-    "url": "https://www.ft.lk/columns/Who-guards-the-guardians/4-762224",
+    "url": "https://www.ft.lk/opinion/Who-guards-the-guardians/14-762224",
     "ut": 1716830202.0,
-    "dir_path_unix": "data/articles/who-guards-the-guardians.6902fd32",
+    "dir_path_unix": "data/articles/who-guards-the-guardians.7360c8c3",
     "time_str_formatted": "10:46 PM, Monday, May 27, 2024"
   },
   {
     "title": "Who guards the guardians?",
-    "url": "https://www.ft.lk/opinion/Who-guards-the-guardians/14-762224",
+    "url": "https://www.ft.lk/columns/Who-guards-the-guardians/4-762224",
     "ut": 1716830202.0,
-    "dir_path_unix": "data/articles/who-guards-the-guardians.7360c8c3",
+    "dir_path_unix": "data/articles/who-guards-the-guardians.6902fd32",
     "time_str_formatted": "10:46 PM, Monday, May 27, 2024"
   },
   {
@@ -48643,10 +48643,10 @@
     "time_str_formatted": "01:11 AM, Saturday, May 25, 2024"
   },
   {
-    "title": "God won\u2019t change your destiny until you change yourself",
-    "url": "https://www.dailymirror.lk/opinion/God-wont-change-your-destiny-until-you-change-yourself/172-283320",
+    "title": "Sajith-Anura Debate, that never happened",
+    "url": "https://www.dailymirror.lk/opinion/Sajith-Anura-Debate-that-never-happened/172-283317",
     "ut": 1716575400.0,
-    "dir_path_unix": "data/articles/god-won-t-change-your-de.3463c633",
+    "dir_path_unix": "data/articles/sajith-anura-debate-that.64f5f919",
     "time_str_formatted": "12:00 AM, Saturday, May 25, 2024"
   },
   {
@@ -48657,10 +48657,10 @@
     "time_str_formatted": "12:00 AM, Saturday, May 25, 2024"
   },
   {
-    "title": "Sajith-Anura Debate, that never happened",
-    "url": "https://www.dailymirror.lk/opinion/Sajith-Anura-Debate-that-never-happened/172-283317",
+    "title": "God won\u2019t change your destiny until you change yourself",
+    "url": "https://www.dailymirror.lk/opinion/God-wont-change-your-destiny-until-you-change-yourself/172-283320",
     "ut": 1716575400.0,
-    "dir_path_unix": "data/articles/sajith-anura-debate-that.64f5f919",
+    "dir_path_unix": "data/articles/god-won-t-change-your-de.3463c633",
     "time_str_formatted": "12:00 AM, Saturday, May 25, 2024"
   },
   {
@@ -48833,16 +48833,16 @@
   },
   {
     "title": "Should Sri Lankan Tamils mourn Prabhakaran on his death anniversary?",
-    "url": "https://www.ft.lk/opinion/Should-Sri-Lankan-Tamils-mourn-Prabhakaran-on-his-death-anniversary/14-762103",
+    "url": "https://www.ft.lk/columns/Should-Sri-Lankan-Tamils-mourn-Prabhakaran-on-his-death-anniversary/4-762103",
     "ut": 1716335715.0,
-    "dir_path_unix": "data/articles/should-sri-lankan-tamils.9c26120a",
+    "dir_path_unix": "data/articles/should-sri-lankan-tamils.e5c84fc0",
     "time_str_formatted": "05:25 AM, Wednesday, May 22, 2024"
   },
   {
     "title": "Should Sri Lankan Tamils mourn Prabhakaran on his death anniversary?",
-    "url": "https://www.ft.lk/columns/Should-Sri-Lankan-Tamils-mourn-Prabhakaran-on-his-death-anniversary/4-762103",
+    "url": "https://www.ft.lk/opinion/Should-Sri-Lankan-Tamils-mourn-Prabhakaran-on-his-death-anniversary/14-762103",
     "ut": 1716335715.0,
-    "dir_path_unix": "data/articles/should-sri-lankan-tamils.e5c84fc0",
+    "dir_path_unix": "data/articles/should-sri-lankan-tamils.9c26120a",
     "time_str_formatted": "05:25 AM, Wednesday, May 22, 2024"
   },
   {
@@ -48965,17 +48965,17 @@
     "time_str_formatted": "12:05 PM, Monday, May 20, 2024"
   },
   {
-    "title": "AI models can outperform humans in tests to identify mental states",
-    "url": "https://www.technologyreview.com/2024/05/20/1092681/ai-models-can-outperform-humans-in-tests-to-identify-mental-states/",
-    "ut": 1716183000.0,
-    "dir_path_unix": "data/articles/ai-models-can-outperform.edfc7765",
-    "time_str_formatted": "11:00 AM, Monday, May 20, 2024"
-  },
-  {
     "title": "A device that zaps the spinal cord gave paralyzed people better control of their hands",
     "url": "https://www.technologyreview.com/2024/05/20/1092688/noninvasive-spinal-stimulation-trial-hands/",
     "ut": 1716183000.0,
     "dir_path_unix": "data/articles/a-device-that-zaps-the-s.a156632c",
+    "time_str_formatted": "11:00 AM, Monday, May 20, 2024"
+  },
+  {
+    "title": "AI models can outperform humans in tests to identify mental states",
+    "url": "https://www.technologyreview.com/2024/05/20/1092681/ai-models-can-outperform-humans-in-tests-to-identify-mental-states/",
+    "ut": 1716183000.0,
+    "dir_path_unix": "data/articles/ai-models-can-outperform.edfc7765",
     "time_str_formatted": "11:00 AM, Monday, May 20, 2024"
   },
   {
