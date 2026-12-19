@@ -2,7 +2,13 @@
 
 *Long-Form Articles & Opinions*
 
-Last Updated **2026-12-19 06:16:01**
+Last Updated **2026-12-19 18:08:29**
+
+## 2026-12-19
+
+* [Global South shortchanged at rich man’s G20 summit](data/articles/global-south-shortchange.31936589/README.md) `dailymirror.lk`
+* [Scaremongering, half-truths and the bid to advance political goals](data/articles/scaremongering-half-trut.fa4995e2/README.md) `dailymirror.lk`
+* [Who cares about the quality of roadside restaurants?](data/articles/who-cares-about-the-qual.e118a862/README.md) `dailymirror.lk`
 
 ## 2026-12-18
 
@@ -192,6 +198,7 @@ Last Updated **2026-12-19 06:16:01**
 
 ## 2026-11-30
 
+* [Artificial intelligence](data/articles/artificial-intelligence.131a2d55/README.md) `technologyreview.com`
 * [Turning Government Setbacks into a Comeback](data/articles/turning-government-setba.969dd22e/README.md) `dailymirror.lk`
 * [Sri Lanka between IMF Discipline and the Struggle for Alternatives](data/articles/sri-lanka-between-imf-di.7c09d569/README.md) `dailymirror.lk`
 * [What Budget 2027 means for Sri Lanka’s international trade](data/articles/what-budget-2027-means-f.63dafc10/README.md) `ft.lk`
