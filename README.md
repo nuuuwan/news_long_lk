@@ -2,7 +2,7 @@
 
 *Long-Form Articles & Opinions*
 
-Last Updated **2026-12-19 18:08:29**
+Last Updated **2026-12-20 06:16:06**
 
 ## 2026-12-19
 
@@ -109,6 +109,7 @@ Last Updated **2026-12-19 18:08:29**
 * [The race to protect heritage monuments amidst climate change](data/articles/the-race-to-protect-heri.0dec44f9/README.md) `dailymirror.lk`
 * [Building people’s trust  on Judiciary and getting rid of backlogs](data/articles/building-people-s-trust.c8eb1483/README.md) `dailymirror.lk`
 * [Death of the media:  What can the government  do to stall it?](data/articles/death-of-the-media-what.71b72c62/README.md) `dailymirror.lk`
+* [Artificial intelligence](data/articles/artificial-intelligence.8bffa89b/README.md) `technologyreview.com`
 * [Reconciliation is not rehabilitation of terrorism](data/articles/reconciliation-is-not-re.cafdeb59/README.md) `ft.lk`
 * [Govt. seeking non-debt IMF program after EFF ends in March: A response](data/articles/govt-seeking-non-debt-im.eeb79f68/README.md) `ft.lk`
 * [Due process and drama](data/articles/due-process-and-drama.90c9b241/README.md) `ft.lk`
