@@ -2,7 +2,18 @@
 
 *Long-Form Articles & Opinions*
 
-Last Updated **2026-12-21 06:26:46**
+Last Updated **2026-12-21 18:10:59**
+
+## 2026-12-21
+
+* [Taking Sri Lanka to the Next Level Choices That Can Turn Recovery into Lasting Progress](data/articles/taking-sri-lanka-to-the.976cce92/README.md) `dailymirror.lk`
+* [The Tamils need new political representatives](data/articles/the-tamils-need-new-poli.949c5bcb/README.md) `dailymirror.lk`
+* [Rural development beyond infrastructure is welcome!](data/articles/rural-development-beyond.776b2071/README.md) `dailymirror.lk`
+* [Uncontrolled super technology: Arthur C. Clarke’s warning in 1968 creating real threat in 2026](data/articles/uncontrolled-super-techn.39afd5a2/README.md) `ft.lk`
+* [Beyond economic recovery – Can Sri Lanka deliver better life for all in 2027?](data/articles/beyond-economic-recovery.7da9babd/README.md) `ft.lk`
+* [Non-tariff barriers Sri Lankan agricultural exporters face in India](data/articles/non-tariff-barriers-sri.e8e9edd1/README.md) `ft.lk`
+* [Has Government abolished wrong tourism levy?](data/articles/has-government-abolished.ec563a43/README.md) `ft.lk`
+* [Sri Lanka Tourism – price paradox: Is it budget destination, or expensive one?](data/articles/sri-lanka-tourism-price.14d83f74/README.md) `ft.lk`
 
 ## 2026-12-19
 
