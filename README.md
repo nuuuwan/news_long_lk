@@ -2,7 +2,15 @@
 
 *Long-Form Articles & Opinions*
 
-Last Updated **2026-12-22 06:17:47**
+Last Updated **2026-12-22 18:09:41**
+
+## 2026-12-22
+
+* [Why Sri Lanka must appeal first—and never pay holdout upfront price tag](data/articles/why-sri-lanka-must-appea.b979e1dc/README.md) `ft.lk`
+* [Hamilton Reserve Bank verdict: Govt. must explain how Sri Lanka was left unprepared](data/articles/hamilton-reserve-bank-ve.eb055d41/README.md) `ft.lk`
+* [Can Sri Lanka afford to waste fuel?](data/articles/can-sri-lanka-afford-to.8a0f5585/README.md) `ft.lk`
+* [Stable but stalling:  Why 2027 needs a growth plan](data/articles/stable-but-stalling-why.2880a116/README.md) `ft.lk`
+* [Responsible economic management: Reconciling fiscal discipline with human capital development](data/articles/responsible-economic-man.4cd69f18/README.md) `ft.lk`
 
 ## 2026-12-21
 
