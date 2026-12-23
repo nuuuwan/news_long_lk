@@ -2,10 +2,17 @@
 
 *Long-Form Articles & Opinions*
 
-Last Updated **2026-12-22 18:09:41**
+Last Updated **2026-12-23 06:18:45**
+
+## 2026-12-23
+
+* [Can BESS and pumped storage hydropower solve Sri Lanka’s renewable energy curtailment?](data/articles/can-bess-and-pumped-stor.117fd038/README.md) `ft.lk`
+* [Launching digital service is easy part](data/articles/launching-digital-servic.0378ce97/README.md) `ft.lk`
 
 ## 2026-12-22
 
+* [Sri Lanka’s digital economy in constrained half-decade (2027–32)](data/articles/sri-lanka-s-digital-econ.3310657c/README.md) `ft.lk`
+* [India–Sri Lanka ties: Who wins chess game?](data/articles/india-sri-lanka-ties-who.ea937408/README.md) `ft.lk`
 * [Why Sri Lanka must appeal first—and never pay holdout upfront price tag](data/articles/why-sri-lanka-must-appea.b979e1dc/README.md) `ft.lk`
 * [Hamilton Reserve Bank verdict: Govt. must explain how Sri Lanka was left unprepared](data/articles/hamilton-reserve-bank-ve.eb055d41/README.md) `ft.lk`
 * [Can Sri Lanka afford to waste fuel?](data/articles/can-sri-lanka-afford-to.8a0f5585/README.md) `ft.lk`
