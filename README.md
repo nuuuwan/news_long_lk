@@ -2,10 +2,13 @@
 
 *Long-Form Articles & Opinions*
 
-Last Updated **2026-12-23 06:18:45**
+Last Updated **2026-12-23 18:11:01**
 
 ## 2026-12-23
 
+* [IMF’s Multi-Year Austerity  and National Budget Relief](data/articles/imf-s-multi-year-austeri.b89d0909/README.md) `dailymirror.lk`
+* [The govt. must have the courage to say ’NO’](data/articles/the-govt-must-have-the-c.20c0332e/README.md) `dailymirror.lk`
+* [DARK STREETS, INCREASED RISKS: RESTORE THE STREET LIGHT NOW!](data/articles/dark-streets-increased-r.f1bf4af4/README.md) `dailymirror.lk`
 * [Can BESS and pumped storage hydropower solve Sri Lanka’s renewable energy curtailment?](data/articles/can-bess-and-pumped-stor.117fd038/README.md) `ft.lk`
 * [Launching digital service is easy part](data/articles/launching-digital-servic.0378ce97/README.md) `ft.lk`
 
@@ -13,6 +16,7 @@ Last Updated **2026-12-23 06:18:45**
 
 * [Sri Lanka’s digital economy in constrained half-decade (2027–32)](data/articles/sri-lanka-s-digital-econ.3310657c/README.md) `ft.lk`
 * [India–Sri Lanka ties: Who wins chess game?](data/articles/india-sri-lanka-ties-who.ea937408/README.md) `ft.lk`
+* [Japan turns from restraint to self-reliance](data/articles/japan-turns-from-restrai.b0ba50ba/README.md) `dailymirror.lk`
 * [Why Sri Lanka must appeal first—and never pay holdout upfront price tag](data/articles/why-sri-lanka-must-appea.b979e1dc/README.md) `ft.lk`
 * [Hamilton Reserve Bank verdict: Govt. must explain how Sri Lanka was left unprepared](data/articles/hamilton-reserve-bank-ve.eb055d41/README.md) `ft.lk`
 * [Can Sri Lanka afford to waste fuel?](data/articles/can-sri-lanka-afford-to.8a0f5585/README.md) `ft.lk`
@@ -21,6 +25,7 @@ Last Updated **2026-12-23 06:18:45**
 
 ## 2026-12-21
 
+* [When poverty becomes content: Protecting children from Social Media Exploitation in Sri Lanka](data/articles/when-poverty-becomes-con.71dde260/README.md) `dailymirror.lk`
 * [Taking Sri Lanka to the Next Level Choices That Can Turn Recovery into Lasting Progress](data/articles/taking-sri-lanka-to-the.976cce92/README.md) `dailymirror.lk`
 * [The Tamils need new political representatives](data/articles/the-tamils-need-new-poli.949c5bcb/README.md) `dailymirror.lk`
 * [Rural development beyond infrastructure is welcome!](data/articles/rural-development-beyond.776b2071/README.md) `dailymirror.lk`
