@@ -2,7 +2,15 @@
 
 *Long-Form Articles & Opinions*
 
-Last Updated **2026-12-23 18:11:01**
+Last Updated **2026-12-24 06:17:47**
+
+## 2026-12-24
+
+* [Hamilton Reserve Bank affair and multi-party economic crisis](data/articles/hamilton-reserve-bank-af.ac3a1f73/README.md) `ft.lk`
+* [Our Elephant in the room – Why we depart after learning](data/articles/our-elephant-in-the-room.011e84b2/README.md) `ft.lk`
+* [Homecoming for new era: Arindam Bagchi and promise of expanding India–Sri Lanka ties](data/articles/homecoming-for-new-era-a.31b32049/README.md) `ft.lk`
+* [From ‘blame the driver’ culture to accountable Safe System](data/articles/from-blame-the-driver-cu.23ba88c8/README.md) `ft.lk`
+* [Clean hands are not enough! 2027 – AKD Presidency at its midpoint](data/articles/clean-hands-are-not-enou.ec17b772/README.md) `ft.lk`
 
 ## 2026-12-23
 
