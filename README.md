@@ -2,10 +2,13 @@
 
 *Long-Form Articles & Opinions*
 
-Last Updated **2026-12-24 06:17:47**
+Last Updated **2026-12-24 18:10:09**
 
 ## 2026-12-24
 
+* [Why education without discipline fails society](data/articles/why-education-without-di.d9ed098f/README.md) `dailymirror.lk`
+* [Debt, Delivery, and 2029:  The Tests Ahead for the NPP](data/articles/debt-delivery-and-2029-t.7a9ce2ac/README.md) `dailymirror.lk`
+* [Rs. 4.26 Billion on Drones: Is This the Right Priority?](data/articles/rs-4-26-billion-on-drone.9c4febe3/README.md) `dailymirror.lk`
 * [Hamilton Reserve Bank affair and multi-party economic crisis](data/articles/hamilton-reserve-bank-af.ac3a1f73/README.md) `ft.lk`
 * [Our Elephant in the room – Why we depart after learning](data/articles/our-elephant-in-the-room.011e84b2/README.md) `ft.lk`
 * [Homecoming for new era: Arindam Bagchi and promise of expanding India–Sri Lanka ties](data/articles/homecoming-for-new-era-a.31b32049/README.md) `ft.lk`
