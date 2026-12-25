@@ -2,7 +2,15 @@
 
 *Long-Form Articles & Opinions*
 
-Last Updated **2026-12-25 06:18:27**
+Last Updated **2026-12-25 18:09:22**
+
+## 2026-12-25
+
+* [700 strangers and harmony at Christmas](data/articles/700-strangers-and-harmon.fff85679/README.md) `ft.lk`
+* [Life and legacy of ‘The Gem King’ Naleem Hajiar](data/articles/life-and-legacy-of-the-g.ceb9de00/README.md) `ft.lk`
+* [Appreciation: Kathirkamanathan alias Markandu appreciation (28 March 1951 – 17 December 2026)](data/articles/appreciation-kathirkaman.2d8a1e58/README.md) `ft.lk`
+* [A bridge between nations, a shared responsibility towards nature](data/articles/a-bridge-between-nations.46f8a6d3/README.md) `ft.lk`
+* [Beyond the Christmas lights](data/articles/beyond-the-christmas-lig.85df7dee/README.md) `ft.lk`
 
 ## 2026-12-24
 
