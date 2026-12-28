@@ -2,15 +2,23 @@
 
 *Long-Form Articles & Opinions*
 
-Last Updated **2026-12-28 06:20:08**
+Last Updated **2026-12-28 18:10:32**
 
 ## 2026-12-28
 
+* [Reconciliation Requires Sustained Commitment and Engagement](data/articles/reconciliation-requires.1937d8a6/README.md) `dailymirror.lk`
+* [Would AI Eventually Take Control of Its Creators?](data/articles/would-ai-eventually-take.2da96917/README.md) `dailymirror.lk`
+* [Attacks on journalists takes new twist - is foreign hand involved?](data/articles/attacks-on-journalists-t.4d344fd9/README.md) `dailymirror.lk`
+* [Who guarantees safety of amusement rides?](data/articles/who-guarantees-safety-of.dbfbf12f/README.md) `dailymirror.lk`
 * [Sri Lanka must be more obsessed with agriculture](data/articles/sri-lanka-must-be-more-o.c7411d2f/README.md) `ft.lk`
 * [Proposed Agni Fund: State should share risk outside Colombo](data/articles/proposed-agni-fund-state.16a216c1/README.md) `ft.lk`
 * [Life of bureaucrat beyond sixty: Last of Kanthi Wijetunge’s tri-autobiography](data/articles/life-of-bureaucrat-beyon.dc14797e/README.md) `ft.lk`
 * [One year after Ditwah, Malaiyaha Tamils still waiting](data/articles/one-year-after-ditwah-ma.ed93c8b8/README.md) `ft.lk`
 * [What happened to billions poured in to help Tsunami victims?](data/articles/what-happened-to-billion.dde7281c/README.md) `ft.lk`
+
+## 2026-12-26
+
+* [The Queen of the Sea: the morning the tsunami caught Train No. 50](data/articles/the-queen-of-the-sea-the.37a80745/README.md) `dailymirror.lk`
 
 ## 2026-12-25
 
