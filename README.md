@@ -2,7 +2,15 @@
 
 *Long-Form Articles & Opinions*
 
-Last Updated **2026-12-27 18:08:09**
+Last Updated **2026-12-28 06:20:08**
+
+## 2026-12-28
+
+* [Sri Lanka must be more obsessed with agriculture](data/articles/sri-lanka-must-be-more-o.c7411d2f/README.md) `ft.lk`
+* [Proposed Agni Fund: State should share risk outside Colombo](data/articles/proposed-agni-fund-state.16a216c1/README.md) `ft.lk`
+* [Life of bureaucrat beyond sixty: Last of Kanthi Wijetunge’s tri-autobiography](data/articles/life-of-bureaucrat-beyon.dc14797e/README.md) `ft.lk`
+* [One year after Ditwah, Malaiyaha Tamils still waiting](data/articles/one-year-after-ditwah-ma.ed93c8b8/README.md) `ft.lk`
+* [What happened to billions poured in to help Tsunami victims?](data/articles/what-happened-to-billion.dde7281c/README.md) `ft.lk`
 
 ## 2026-12-25
 
