@@ -2,10 +2,12 @@
 
 *Long-Form Articles & Opinions*
 
-Last Updated **2026-12-29 06:28:19**
+Last Updated **2026-12-29 18:09:55**
 
 ## 2026-12-29
 
+* [Remembering the Tsunami of 26 December 2004  A Personal  Recollection  from SLAF Base  China Bay](data/articles/remembering-the-tsunami.0f5a73f2/README.md) `dailymirror.lk`
+* [How Buddhist scholar-Governor Robert Chalmers  ended up alienating  Ceylonese Buddhists](data/articles/how-buddhist-scholar-gov.ba25301c/README.md) `dailymirror.lk`
 * [Your staff training records are personal data. Are you ready for 1 January?](data/articles/your-staff-training-reco.41ab8cc7/README.md) `ft.lk`
 * [Digital finance without  the fear factor](data/articles/digital-finance-without.ffdd1751/README.md) `ft.lk`
 * [From left movement to market credibility](data/articles/from-left-movement-to-ma.8e45219e/README.md) `ft.lk`
