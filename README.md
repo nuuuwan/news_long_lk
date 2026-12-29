@@ -2,7 +2,15 @@
 
 *Long-Form Articles & Opinions*
 
-Last Updated **2026-12-28 18:10:32**
+Last Updated **2026-12-29 06:28:19**
+
+## 2026-12-29
+
+* [Your staff training records are personal data. Are you ready for 1 January?](data/articles/your-staff-training-reco.41ab8cc7/README.md) `ft.lk`
+* [Digital finance without  the fear factor](data/articles/digital-finance-without.ffdd1751/README.md) `ft.lk`
+* [From left movement to market credibility](data/articles/from-left-movement-to-ma.8e45219e/README.md) `ft.lk`
+* [A most political FTA](data/articles/a-most-political-fta.96ef800c/README.md) `ft.lk`
+* [Judge India deal by clauses, not title](data/articles/judge-india-deal-by-clau.87f42cf4/README.md) `ft.lk`
 
 ## 2026-12-28
 
