@@ -2,7 +2,15 @@
 
 *Long-Form Articles & Opinions*
 
-Last Updated **2026-12-29 18:09:55**
+Last Updated **2026-12-30 06:17:58**
+
+## 2026-12-30
+
+* [Human Capital as Statecraft:  How investing in people can power Sri Lanka’s economic renaissance](data/articles/human-capital-as-statecr.831bc371/README.md) `ft.lk`
+* [Forget the IMF after March 2027, but never forget lessons learned](data/articles/forget-the-imf-after-mar.c3a75817/README.md) `ft.lk`
+* [A bridge over troubled waters](data/articles/a-bridge-over-troubled-w.b8786d70/README.md) `ft.lk`
+* [The greatest investment a company can make](data/articles/the-greatest-investment.0dc57471/README.md) `ft.lk`
+* [An integrated data and investment framework to support Sri Lanka’s development goal](data/articles/an-integrated-data-and-i.8cb5a726/README.md) `ft.lk`
 
 ## 2026-12-29
 
