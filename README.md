@@ -2,10 +2,14 @@
 
 *Long-Form Articles & Opinions*
 
-Last Updated **2026-12-30 06:17:58**
+Last Updated **2026-12-30 18:09:50**
 
 ## 2026-12-30
 
+* [Pakistan seeks closer naval ties with Sri Lanka amid Indian Ocean security challenges](data/articles/pakistan-seeks-closer-na.8b1a945d/README.md) `dailymirror.lk`
+* [American attack on Cuba A double blow to international law and a crumbling socialist utopia](data/articles/american-attack-on-cuba.fcae7a8f/README.md) `dailymirror.lk`
+* [Individuals should not be penalized for systemic flaws](data/articles/individuals-should-not-b.537ea1fc/README.md) `dailymirror.lk`
+* [Worrisome plight of  Sri Lankans living overseas](data/articles/worrisome-plight-of-sri.7cf47f90/README.md) `dailymirror.lk`
 * [Human Capital as Statecraft:  How investing in people can power Sri Lanka’s economic renaissance](data/articles/human-capital-as-statecr.831bc371/README.md) `ft.lk`
 * [Forget the IMF after March 2027, but never forget lessons learned](data/articles/forget-the-imf-after-mar.c3a75817/README.md) `ft.lk`
 * [A bridge over troubled waters](data/articles/a-bridge-over-troubled-w.b8786d70/README.md) `ft.lk`
