@@ -2,7 +2,15 @@
 
 *Long-Form Articles & Opinions*
 
-Last Updated **2026-12-30 18:09:50**
+Last Updated **2026-12-31 06:15:34**
+
+## 2026-12-31
+
+* [GSP+ and US tariff: Effective road map for winning markets](data/articles/gsp-and-us-tariff-effect.becb2e53/README.md) `ft.lk`
+* [Sri Lanka’s economic trajectory in 2026](data/articles/sri-lanka-s-economic-tra.1eeb298e/README.md) `ft.lk`
+* [Indo-Lanka bridge unbalances East, expands Tamil Nadu, bifurcates island, annexes Lanka](data/articles/indo-lanka-bridge-unbala.a5b9f22c/README.md) `ft.lk`
+* [WHO leadership and Sri Lankan forced cremation controversy](data/articles/who-leadership-and-sri-l.813eaa63/README.md) `ft.lk`
+* [Chathuranga lists how NPP has proven critics wrong; Rehan checkmates](data/articles/chathuranga-lists-how-np.06bf18ff/README.md) `ft.lk`
 
 ## 2026-12-30
 
