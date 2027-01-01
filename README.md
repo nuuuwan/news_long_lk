@@ -2,7 +2,12 @@
 
 *Long-Form Articles & Opinions*
 
-Last Updated **2026-12-31 18:09:16**
+Last Updated **2027-01-01 06:22:08**
+
+## 2027-01-01
+
+* [Cyber risk and AI advances will recalibrate banking in Sri Lanka in 2027](data/articles/cyber-risk-and-ai-advanc.c5f9d2a1/README.md) `ft.lk`
+* [Beyond the speeches: The man behind ‘Voice of a Nation’](data/articles/beyond-the-speeches-the.704b4337/README.md) `ft.lk`
 
 ## 2026-12-31
 
