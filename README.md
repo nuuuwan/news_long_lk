@@ -2,10 +2,19 @@
 
 *Long-Form Articles & Opinions*
 
-Last Updated **2027-01-01 06:22:08**
+Last Updated **2027-01-01 18:10:18**
 
 ## 2027-01-01
 
+* [Issuance of vehicle number plates](data/articles/issuance-of-vehicle-numb.5faa0c87/README.md) `dailymirror.lk`
+* [US attack on Cuba: If this is not outright imperialism, what is?](data/articles/us-attack-on-cuba-if-thi.3a173b08/README.md) `dailymirror.lk`
+* [LTTE revival attempts: Sri Lankan needs vigilance, not complacency](data/articles/ltte-revival-attempts-sr.a2cb5caa/README.md) `dailymirror.lk`
+* [Saving Elephants or Silencing Conservation? The Battle Over Sri Lanka’s Wildlife  Chief](data/articles/saving-elephants-or-sile.9cd8fdb1/README.md) `dailymirror.lk`
+* [India’s Republic Day invitation to AKD: Proud moment for Sri Lanka and opportunity to redefine our future](data/articles/india-s-republic-day-inv.36e812fa/README.md) `ft.lk`
+* [Before we blame India, let’s look at ourselves](data/articles/before-we-blame-india-le.3b351ee0/README.md) `ft.lk`
+* [Why 2027 will be a challenging year for Sri Lanka](data/articles/why-2027-will-be-a-chall.7f3b77ca/README.md) `ft.lk`
+* [Prospects for 2027](data/articles/prospects-for-2027.fa780faa/README.md) `ft.lk`
+* [A tax resolution for 2027:  Fix the system behind the tax](data/articles/a-tax-resolution-for-202.a85642fa/README.md) `ft.lk`
 * [Cyber risk and AI advances will recalibrate banking in Sri Lanka in 2027](data/articles/cyber-risk-and-ai-advanc.c5f9d2a1/README.md) `ft.lk`
 * [Beyond the speeches: The man behind ‘Voice of a Nation’](data/articles/beyond-the-speeches-the.704b4337/README.md) `ft.lk`
 
