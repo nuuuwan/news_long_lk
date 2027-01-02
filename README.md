@@ -2,10 +2,15 @@
 
 *Long-Form Articles & Opinions*
 
-Last Updated **2027-01-01 18:10:18**
+Last Updated **2027-01-02 06:16:45**
 
 ## 2027-01-01
 
+* [Sri Lankan economic vision: Expecting different results by doing same thing?](data/articles/sri-lankan-economic-visi.eb72948d/README.md) `ft.lk`
+* [One island, one Tamil political vision](data/articles/one-island-one-tamil-pol.b51b63aa/README.md) `ft.lk`
+* [“It takes women five years to ask for help”: Sri Lanka’s experts call for a united front against gender-based violence](data/articles/it-takes-women-five-yea.a3001065/README.md) `ft.lk`
+* [Sri Lanka needs India: This moment must not be lost](data/articles/sri-lanka-needs-india-th.c1b6d199/README.md) `ft.lk`
+* [The Maldives is thinking big: Is Sri Lanka missing another historic economic opportunity?](data/articles/the-maldives-is-thinking.83542ce9/README.md) `ft.lk`
 * [Issuance of vehicle number plates](data/articles/issuance-of-vehicle-numb.5faa0c87/README.md) `dailymirror.lk`
 * [US attack on Cuba: If this is not outright imperialism, what is?](data/articles/us-attack-on-cuba-if-thi.3a173b08/README.md) `dailymirror.lk`
 * [LTTE revival attempts: Sri Lankan needs vigilance, not complacency](data/articles/ltte-revival-attempts-sr.a2cb5caa/README.md) `dailymirror.lk`
