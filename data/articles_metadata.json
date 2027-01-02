@@ -1,5 +1,19 @@
 [
   {
+    "title": "Reflections on Cuba",
+    "url": "https://www.dailymirror.lk/opinion/Reflections-on-Cuba/231-358566",
+    "ut": 1798872144.0,
+    "dir_path_unix": "data/articles/reflections-on-cuba.1688e689",
+    "time_str_formatted": "12:12 PM, Saturday, January 02, 2027"
+  },
+  {
+    "title": "After two years of NPP rule there\u2019s much more to be done",
+    "url": "https://www.dailymirror.lk/opinion/After-two-years-of-NPP-rule-theres-much-more-to-be-done/231-358565",
+    "ut": 1798871776.0,
+    "dir_path_unix": "data/articles/after-two-years-of-npp-r.065c8d08",
+    "time_str_formatted": "12:06 PM, Saturday, January 02, 2027"
+  },
+  {
     "title": "Sri Lankan economic vision: Expecting different results by doing same thing?",
     "url": "https://www.ft.lk/columns/Sri-Lankan-economic-vision-Expecting-different-results-by-doing-same-thing/4-802311",
     "ut": 1798826807.0,
@@ -2980,6 +2994,13 @@
     "ut": 1793683472.0,
     "dir_path_unix": "data/articles/custodial-deaths-are-ini.4ed63b96",
     "time_str_formatted": "10:54 AM, Tuesday, November 03, 2026"
+  },
+  {
+    "title": "Artificial intelligence",
+    "url": "https://www.technologyreview.com/2026/11/03/1147934/reverse-game-theory-mechanism-design-ai-alignment/",
+    "ut": 1793664821.0,
+    "dir_path_unix": "data/articles/artificial-intelligence.5a465e18",
+    "time_str_formatted": "05:43 AM, Tuesday, November 03, 2026"
   },
   {
     "title": "Are Sri Lanka\u2019s corporates ready  to meet rising shareholder activism?",

@@ -2,7 +2,12 @@
 
 *Long-Form Articles & Opinions*
 
-Last Updated **2027-01-02 06:16:45**
+Last Updated **2027-01-02 18:07:50**
+
+## 2027-01-02
+
+* [Reflections on Cuba](data/articles/reflections-on-cuba.1688e689/README.md) `dailymirror.lk`
+* [After two years of NPP rule there’s much more to be done](data/articles/after-two-years-of-npp-r.065c8d08/README.md) `dailymirror.lk`
 
 ## 2027-01-01
 
@@ -588,6 +593,7 @@ Last Updated **2027-01-02 06:16:45**
 * [Ex-Presidency: A Promise We Keep Postponing](data/articles/ex-presidency-a-promise.83957fe7/README.md) `dailymirror.lk`
 * [Should Chief Prelates Intervene to Secure Gnanasara Thera’s Release?](data/articles/should-chief-prelates-in.d672f2f4/README.md) `dailymirror.lk`
 * [Custodial deaths are inimical to national interests](data/articles/custodial-deaths-are-ini.4ed63b96/README.md) `dailymirror.lk`
+* [Artificial intelligence](data/articles/artificial-intelligence.5a465e18/README.md) `technologyreview.com`
 * [Are Sri Lanka’s corporates ready  to meet rising shareholder activism?](data/articles/are-sri-lanka-s-corporat.965ce5d5/README.md) `ft.lk`
 * [Real relief is engineered, not announced](data/articles/real-relief-is-engineere.94aa2957/README.md) `ft.lk`
 * [Experienced graduates,  yes — but never at the cost of rigour](data/articles/experienced-graduates-ye.3e734625/README.md) `ft.lk`
